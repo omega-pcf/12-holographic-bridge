@@ -50,13 +50,37 @@ function regionOf(text: string): string {
   return text.slice(start, text.lastIndexOf('\n', end)).trim();
 }
 
-/** The static Received date of this repository: the publication_date of
- * the first Zenodo deposit (record 25304932). */
-const FIRST_DEPOSIT_DAY = '2026-12-16';
-/** The declared release date: what `metadata.dateReleased` carries after the
- * last release (v0.2.0 stamped 2026-12-16 from its SOURCE_DATE_EPOCH); the
- * next release overwrites it with its own instant. */
-const DATE_RELEASED_DAY = '2026-12-16';
+/** Blank on purpose: this repository has no Zenodo deposit yet, so page 1
+ * prints no `Received:` at all (DEC-002). */
+const FIRST_DEPOSIT_DAY = '';
+/** The declared release date: the value `metadata.dateReleased` must carry. */
+const DATE_RELEASED_DAY = '2026-12-20';
+
+/** The record store of a repository that has none yet (scaffold wave): the
+ * wall-clock claim needs a renderable CFF, and citation.ts cannot render one
+ * from fewer than two records — citation-js formats the FIRST CSL item as
+ * the CFF root (measured: 0 and 1 records both die at `references` with
+ * `minItems 1` in the vendored cff-schema.json). Two synthetic records keep
+ * the claim under test (no wall-clock date reaches the metadata) without
+ * inventing a citation of this manuscript. */
+const SYNTHETIC_RECORDS = [
+  {
+    id: 'scaffoldwallclock',
+    type: 'article-journal',
+    title: 'Wall-clock invariance fixture',
+    author: [{ given: 'Ada', family: 'Lovelace' }],
+    'container-title': 'Journal of Scaffold Fixtures',
+    issued: { 'date-parts': [[2026]] },
+  },
+  {
+    id: 'scaffoldwallclock2',
+    type: 'article-journal',
+    title: 'Second wall-clock fixture',
+    author: [{ given: 'Charles', family: 'Babbage' }],
+    'container-title': 'Journal of Scaffold Fixtures',
+    issued: { 'date-parts': [[2026]] },
+  },
+];
 
 /**
  * Point `new Date()` / `Date.now()` at a fixed instant and return the
@@ -113,7 +137,15 @@ test('(2) two metadata syncs on different wall-clock days are byte-identical', (
     mkdirSync(join(dir, 'src'), { recursive: true });
     mkdirSync(join(dir, 'build'), { recursive: true });
     cpSync(join(REPO, 'package.json'), join(dir, 'package.json'));
-    cpSync(join(REPO, 'citation.csl.json'), join(dir, 'citation.csl.json'));
+    // The record store: the repository's own when it can render a CFF, two
+    // synthetic records while it cannot (scaffold wave) — the wall-clock
+    // claim would otherwise lose its coverage exactly when the repository
+    // has no records yet.
+    const store = JSON.parse(repoFile('citation.csl.json')) as unknown[];
+    writeFileSync(
+      join(dir, 'citation.csl.json'),
+      JSON.stringify(store.length > 1 ? store : SYNTHETIC_RECORDS)
+    );
     cpSync(join(REPO, 'scripts', 'schemas'), join(dir, 'scripts', 'schemas'), { recursive: true });
     process.chdir(dir);
 
@@ -134,9 +166,12 @@ test('(2) two metadata syncs on different wall-clock days are byte-identical', (
     const first = syncOnce('2026-12-17T09:00:00Z');
     const second = syncOnce('2027-08-01T23:30:00Z');
 
-    assert.deepEqual(second.cff, first.cff, 'CITATION.cff must not move with the wall clock');
-    assert.deepEqual(second.zenodo, first.zenodo, '.zenodo.json must not move with the wall clock');
-    assert.deepEqual(second.bib, first.bib, 'the bibliography must not move with the wall clock');
+    // Byte-identity via Buffer.equals (never strict deepEqual on Buffers:
+    // node 26's assertion diff on a failing typed-array comparison allocates
+    // without bound — the OOM class found on 2026-12-20).
+    assert.ok(second.cff.equals(first.cff), 'CITATION.cff must not move with the wall clock');
+    assert.ok(second.zenodo.equals(first.zenodo), '.zenodo.json must not move with the wall clock');
+    assert.ok(second.bib.equals(first.bib), 'the bibliography must not move with the wall clock');
 
     const declared = (JSON.parse(readFileSync(join(REPO, 'package.json'), 'utf8')) as {
       metadata: { dateReleased: string };
