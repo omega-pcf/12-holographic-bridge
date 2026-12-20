@@ -1,7 +1,10 @@
-\documentclass[11pt]{article}
+\pdfoutput=1
+\documentclass[11pt,reqno]{amsart}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage[british]{babel}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
 \usepackage{booktabs,array,longtable}
 \usepackage{multicol}
 \setlength{\multicolsep}{2pt plus 1pt}
@@ -9,16 +12,18 @@
 \usepackage{graphicx,float,flafter,placeins}
 \renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.07}
 \renewcommand{\floatpagefraction}{0.8}\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
-\graphicspath{{figs/}}
-\usepackage[hidelinks]{hyperref}
+\graphicspath{{images/}}
+\usepackage{xcolor}\definecolor{linkred}{rgb}{0.78,0.08,0.12}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
 \setlength{\emergencystretch}{3em}
 
-\newtheorem{teorema}{Theorem}
-\newtheorem{proposicion}{Proposition}
-\newtheorem{lema}{Lemma}
-\newtheorem{corolario}{Corollary}
+\newtheorem{teorema}{Theorem}[section]
+\newtheorem{proposicion}[teorema]{Proposition}
+\newtheorem{lema}[teorema]{Lemma}
+\newtheorem{corolario}[teorema]{Corollary}
 \theoremstyle{definition}
-\newtheorem{definicion}{Definition}
+\newtheorem{definicion}[teorema]{Definition}
 
 \newcommand{\gold}{\varphi}
 \newcommand{\Z}{\mathbb{Z}}
@@ -32,14 +37,44 @@
 \newcommand{\rin}{r_{\mathrm{in}}}
 \newcommand{\rout}{r_{\mathrm{out}}}
 
-\title{The Holographic Bridge $K$, a dimension of dimensions\\[4pt] \large From the one-dimensional vector to the Monster group}
-\author{J.~A.~Gonz\'alez Garc\'ia \and V.~M.~Gonz\'alez Garc\'ia \and I.~M.~Dressler P\'erez
-\and L.~M.~Garc\'ia Ord\'o\~nez\\[2pt]
-\small TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.\\ \small PCF framework --- companion to \emph{The holographic celestial palace} v2}
-\date{December 17, 2026}
+\renewcommand{\keywords}[1]{\noindent\textbf{Keywords:} #1}
+
+% from \builddate, defined in build/builddate.tex by scripts/tasks/compile.ts
+\input{build/builddate}
+
+\title[The Holographic Bridge $K$]{The Holographic Bridge $K$, a dimension of dimensions\\[4pt]
+From the one-dimensional vector to the Monster group}
+% amsart prints the \address/\email blocks from \enddoc@text, i.e. at the end
+% of the document; the byline follows the manuscript's own order and keeps its
+% own form of the names (initials stay initials). The addresses and e-mails are
+% the family's canonical blocks: the three institutional e-mail addresses are
+% listed with the first author, the independent author keeps her own address and
+% e-mail. The delivered affiliation (institution plus the companion line) is
+% carried by the first author's address, so it prints once.
+\author[J. A. Gonz\'alez Garc\'ia et al.]{J.~A.~Gonz\'alez Garc\'ia}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.\\ PCF framework --- companion to \emph{The holographic celestial palace} v2}
+\email{jorge@ttamayo.com, victor@ttamayo.com, luz@ttamayo.com}
+\author[]{V.~M.~Gonz\'alez Garc\'ia}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.}
+\author[]{I.~M.~Dressler P\'erez}
+\address{Independent researcher}
+\email{itzel@omega-pcf.com}
+\author[]{L.~M.~Garc\'ia Ord\'o~nez}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.}
+% amsart prints the page-1 footnote as \datename\ \@date; the Received
+% label lives inside \receiveddate instead - the region below carries the
+% whole "Received: <date>; " prefix while metadata.receivedDate is
+% non-blank, and nothing while it is blank - so this slot stays empty: a
+% non-empty \datename would prefix the label a second time.
+\renewcommand{\datename}{}
+% selfcite:begin id="received"
+\def\receiveddate{}
+% selfcite:end id="received"
+% selfcite:begin id="version"
+\date{\receiveddate\textbf{Last modified:} \builddate; \textbf{Version:} \texttt{v0.1.0}}
+% selfcite:end id="version"
 
 \begin{document}
-\maketitle
 
 \begin{abstract}
 \noindent A single equation, $\sum_{k\ge0}\gold^{-k}/k!=e^{1/\gold}$, measures how a string over $\Z[\gold]$ passes from the commutative to the noncommutative. We call this passage the bridge $K$.
@@ -52,7 +87,12 @@ $K$ is the modular operator of a Poisson state, and its mode, the typical dimens
 The construction runs from the line to $5$D, where the string is $E_8$ and the chain returns to the line through $\mathbb F_5$, and continues to Leech in rank $12$ and, through the literature,
 to the Monster. The step $\log\gold$, the factor $\gold$ and the $\tfrac12$ are preserved; the symmetry and the arithmetic change at breaking points; and no lattice, from
 $E_8$ to the Monster, recovers $K$ from its symmetry, because their groups are finite and the step comes from the unit $\gold$.
+\medskip
+\keywords{string; bridge $K$; golden ratio; rings; periodic orbits; golden throat; dense foliation; Poisson state; $E_8$; Leech; Monster group}
 \end{abstract}
+
+\maketitle
+
 
 \setcounter{tocdepth}{2}
 \tableofcontents
@@ -1476,7 +1516,7 @@ their holders.}\label{fig:epilogo}
 \end{figure}
 
 %=====================================================================
-\begin{multicols}{2}[\section*{Status table}\addcontentsline{toc}{section}{Status table}][6cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt plus 1pt}
+\begin{multicols}{2}[\section*{Status table}][6cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt plus 1pt}
 \par\vspace{3pt}\emph{0. Tools}\par
 \hangindent=1em\hangafter=1 Corners in dimension $n$: radii, polynomial, norm and trace of $\lambda_n$\ \textbf{[P]}\ Lemma~\ref{lem:esquinas}\par
 \par\vspace{3pt}\emph{1D}\par
@@ -1560,7 +1600,7 @@ their holders.}\label{fig:epilogo}
 \hangindent=1em\hangafter=1 Ranks $8$, $10$; cyclotomic Leech\ \textbf{[open]}\ Open questions\par
 \end{multicols}
 
-\begin{multicols}{2}[\section*{References}\addcontentsline{toc}{section}{References}][5cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parskip}{1.5pt plus 1pt}
+\begin{multicols}{2}[\section*{References}][5cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parskip}{1.5pt plus 1pt}
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\leftmargin}{1em}
 \item \emph{The holographic celestial palace} (\emph{Palacio celeste} v2).
 \item J.~A.~Gonz\'alez Garc\'ia \emph{et al.}, \emph{The Hilbert--P\'olya Operator and the Primitive Structure of the Complex Plane} (HPPS), Zenodo, 10.5281/zenodo.17619486.
