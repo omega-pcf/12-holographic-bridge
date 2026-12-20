@@ -1,7 +1,6 @@
-# The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme
+# El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo
 
 <!-- selfcite:begin id="badge" -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25304931.svg)](https://doi.org/10.5281/zenodo.25304931)
 <!-- selfcite:end id="badge" -->
 
 ## Authors
@@ -15,23 +14,22 @@
 
 ## Abstract
 
-Celestial holography and Penrose's palatial twistor theory meet at one datum, the infinity twistor, and each lacks what the other has: the first has the celestial sphere and its symmetries in flat space, without the scale that a cosmological constant sets; the second has that scale, without an explicit algebra in which the two gluings of twistor space live. We propose an object that shows the two programmes two faces of itself, as the carved block on the cover of Gödel, Escher, Bach casts different letters in different directions. The object is one microstate of modulus 1/2 on the quantum torus at θ=φ^-1, read in levels z=φ^σ that form a throat, each level a de Sitter patch with Λ=6φ^-σ. Seen from palatial twistor theory, it is the infinity twistor of each level, I_n=diag(ε, φ^-n ε): the quantum torus is a palatial algebra that contains both gluings, that of the nonlinear graviton and that of the googly; the bracket of I_n is the deformation of w(1+∞) by the cosmological constant, its form is preserved by the gluing of the level, whose metric is Einstein, and the flat sphere of celestial holography is the limit of the levels. Seen from quantum gravity and holography, it is a single closed string wound in a torus a Fibonacci number of times at each level: the degrees of its windings act as the Frobenius lifts of Z[φ], the shadow transform of the sphere is the functional equation of ζ, its amplitude carries ζ through the product of its p-adic factors, the levels generate the tree of each prime and are glued to it by cyclotomic factors, and at the compressed end the tube of flux that is read as confinement is the same winding. The results are organised by dimension, from the string to the five-dimensional throat, and each is checked by a reproducible script of 319 tests; of 56 requirements collected from the two programmes and from their joining, all but three are met, and the three are stated as open.
+Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una órbita periódica, un nudo torico, un retículo); al subir de nivel los cierres tienden a un límite que no cierra, una foliación densa con álgebra no conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del término k en el nivel σ: suma log φ por nivel, la traslación de la garganta dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus grupos son finitos y el paso viene de la unidad φ.
 
-**Keywords:** twistor theory, palatial twistor theory, googly problem, celestial holography, w(1+∞), infinity twistor, de Sitter holography, golden ratio, p-adic numbers, Riemann zeta function, Crystalline Worldsheet.
+**Keywords:** cuerda, puente K, razón áurea, anillos, órbitas periódicas, garganta dorada, foliación densa, estado de Poisson, E₈, Leech, grupo monstruo.
 
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme*. Preprint. DOI: [10.5281/zenodo.25304931](https://doi.org/10.5281/zenodo.25304931).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo*. Preprint. Repository: [omega-pcf/12-holographic-bridge](https://github.com/omega-pcf/12-holographic-bridge).
 
 ```bibtex
-@article{Gonzalez2026HolographicPalace,
+@article{Gonzalez2026HolographicBridge,
   author  = {González García, J. A. and González García, V. M. and Dressler Pérez, I. M. and García Ordóñez, L. M.},
-  title   = {The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme},
+  title   = {El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo},
   journal = {Preprint},
   year    = {2026},
-  doi     = {10.5281/zenodo.25304931},
-  url     = {https://doi.org/10.5281/zenodo.25304931}
+  url     = {https://github.com/omega-pcf/12-holographic-bridge}
 }
 ```
 <!-- selfcite:end id="citation" -->
@@ -40,24 +38,26 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ### Manuscript
 
-- **`main.tex`**: the manuscript, a single file, in the English version of the delivered round.
-- **`reproduce_hcp_v1.py`**: the round's own verification script — the 319 checks (T1–T311 and R1–R8) that gate every figure it draws; folded into `tests/` as a pytest suite (`TST-001`), with the root script kept as the thin runner over it.
+- **`main.tex`**: the manuscript, in the Spanish version of the delivered round (the round's reference version: its package note compiles this file and takes the statement numbers from it).
+- **`main_en.tex`**: the English version of the same manuscript, delivered with it.
+- **`lean/GeometriaPuente.lean`**: the delivered Lean 4 file (core, no Mathlib, no `sorry`).
+- **`scripts/figures/figuras_puente.py`**: the delivered figure generator; not yet wired into `generate:figures` (figure wave).
 
 ### Author round
 
-- The round as delivered is not kept as a separate directory: its content was promoted to the build path (`main.tex`, `images/`) and authored into the citation records. Its provenance — the sha256 of each delivered file (`holographic_celestial_palace.tex`: `358574d465b6c55757387835e45e334e7cf66e67d05585f8edcd12c6e49f9cf0`) and the two commits that received and placed it — is recorded in [`SCF-001`](docs/reports/20261214_SCF-001_scaffold_and_gate_status.md).
+- The round as delivered is not kept as a separate directory: its content was promoted to the build path (`main.tex`, `main_en.tex`, `lean/`, `scripts/figures/`) and its package note was pruned with the scaffold. Its provenance — the sha256 of each delivered file and the two commits that received and placed it — is recorded in [`SCF-001`](docs/reports/20261220_SCF-001_scaffold_and_gate_status.md).
 
 ### Build and metadata pipeline
 
 - **`scripts/`**: the TypeScript tasks of the family build — citation, compile, checksums, self-citations, counts, manifest. Their chains are tabulated in [`docs/architecture.md`](docs/architecture.md).
-- **`scripts/figures/`**: the figure entry point. No generator is registered: the thirty figures of `images/` are committed assets delivered by round 261217-hcp (`reproduce_hcp_v1.py` draws each of them only after its own tests pass). See [`docs/figures.md`](docs/figures.md).
+- **`scripts/figures/`**: the figure entry point. No generator is registered yet; the delivered plates arrive with the figure wave.
 - **`docs/`**: the family documentation — index at [`docs/README.md`](docs/README.md).
 
 ## Verification Execution
 
 ```bash
 pnpm run validate     # = selfcitations:check + parity + counts:check + inventory:check + manifest:check + csl:check + verify
-pnpm run verify       # = type-check + test:build
+pnpm run verify       # = type-check + test:build + verify:py
 ```
 
 ## Build and Compilation

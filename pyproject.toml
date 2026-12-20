@@ -1,7 +1,7 @@
 [project]
-name = "09-hcp"
-version = "0.2.0"
-description = "The holographic celestial palace"
+name = "12-holographic-bridge"
+version = "0.1.0"
+description = "El puente holográfico K"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

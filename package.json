@@ -1,12 +1,12 @@
 {
-  "name": "@omega-pcf/09-hcp",
-  "version": "0.2.0",
-  "description": "The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme",
+  "name": "@omega-pcf/12-holographic-bridge",
+  "version": "0.1.0",
+  "description": "El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo",
   "metadata": {
-    "citationKey": "Gonzalez2026HolographicPalace",
-    "abstract": "Celestial holography and Penrose's palatial twistor theory meet at one datum, the infinity twistor, and each lacks what the other has: the first has the celestial sphere and its symmetries in flat space, without the scale that a cosmological constant sets; the second has that scale, without an explicit algebra in which the two gluings of twistor space live. We propose an object that shows the two programmes two faces of itself, as the carved block on the cover of Gödel, Escher, Bach casts different letters in different directions. The object is one microstate of modulus 1/2 on the quantum torus at θ=φ^-1, read in levels z=φ^σ that form a throat, each level a de Sitter patch with Λ=6φ^-σ. Seen from palatial twistor theory, it is the infinity twistor of each level, I_n=diag(ε, φ^-n ε): the quantum torus is a palatial algebra that contains both gluings, that of the nonlinear graviton and that of the googly; the bracket of I_n is the deformation of w(1+∞) by the cosmological constant, its form is preserved by the gluing of the level, whose metric is Einstein, and the flat sphere of celestial holography is the limit of the levels. Seen from quantum gravity and holography, it is a single closed string wound in a torus a Fibonacci number of times at each level: the degrees of its windings act as the Frobenius lifts of Z[φ], the shadow transform of the sphere is the functional equation of ζ, its amplitude carries ζ through the product of its p-adic factors, the levels generate the tree of each prime and are glued to it by cyclotomic factors, and at the compressed end the tube of flux that is read as confinement is the same winding. The results are organised by dimension, from the string to the five-dimensional throat, and each is checked by a reproducible script of 319 tests; of 56 requirements collected from the two programmes and from their joining, all but three are met, and the three are stated as open.",
-    "keywordsPrinted": "twistor theory; palatial twistor theory; googly problem; celestial holography; $w_{1+\\infty}$; infinity twistor; de~Sitter holography; golden ratio; $p$-adic numbers; Riemann zeta function; Crystalline Worldsheet",
-    "language": "eng",
+    "citationKey": "Gonzalez2026HolographicBridge",
+    "abstract": "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una órbita periódica, un nudo torico, un retículo); al subir de nivel los cierres tienden a un límite que no cierra, una foliación densa con álgebra no conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del término k en el nivel σ: suma log φ por nivel, la traslación de la garganta dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus grupos son finitos y el paso viene de la unidad φ.",
+    "keywordsPrinted": "cuerda; puente $K$; raz\\'on \\'aurea; anillos; \\'orbitas peri\\'odicas; garganta dorada; foliaci\\'on densa; estado de Poisson; $E_8$; Leech; grupo monstruo",
+    "language": "spa",
     "resourceType": "preprint",
     "dataverseSubject": "Mathematical Sciences",
     "accessRight": "open",
@@ -35,9 +35,8 @@
         "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
       }
     ],
-    "doi": "10.5281/zenodo.25304931",
-    "dateReleased": "2026-12-16",
-    "receivedDate": "2026-12-16"
+    "dateReleased": "2026-12-20",
+    "receivedDate": ""
   },
   "type": "module",
   "scripts": {
@@ -47,7 +46,7 @@
     "generate:figures:list": "uv run python scripts/figures/main.py --list",
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
     "verify": "pnpm run type-check && pnpm run test:build && pnpm run verify:py",
-    "verify:py": "if [ -d tests ]; then uv run pytest tests/ -q -m 'not slow'; else echo 'tests/ absent \u2014 verify:py skipped (F7)'; fi",
+    "verify:py": "if [ -d tests ]; then uv run pytest tests/ -q -m 'not slow'; else echo 'tests/ absent — verify:py skipped (F7)'; fi",
     "test": "uv run pytest tests/ -q",
     "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
     "metadata": "pnpm exec tsx scripts/metadata.ts",
@@ -103,20 +102,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/omega-pcf/09-hcp.git"
+    "url": "https://github.com/omega-pcf/12-holographic-bridge.git"
   },
   "keywords": [
-    "Twistor theory",
-    "Palatial twistor theory",
-    "Googly problem",
-    "Celestial holography",
-    "w(1+∞)",
-    "Infinity twistor",
-    "De Sitter holography",
-    "Golden ratio",
-    "p-adic numbers",
-    "Riemann zeta function",
-    "Crystalline Worldsheet"
+    "cuerda",
+    "puente K",
+    "razón áurea",
+    "anillos",
+    "órbitas periódicas",
+    "garganta dorada",
+    "foliación densa",
+    "estado de Poisson",
+    "E8",
+    "Leech",
+    "grupo monstruo"
   ],
   "license": "CC-BY-4.0"
 }
