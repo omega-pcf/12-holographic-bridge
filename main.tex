@@ -1,8 +1,10 @@
-\documentclass[11pt]{article}
-% \usepackage[spanish,es-noshorthands]{babel} % activar si babel-spanish est\'a instalado
+\pdfoutput=1
+\documentclass[11pt,reqno]{amsart}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
 \usepackage{booktabs,array,longtable}
 \usepackage{multicol}
 \setlength{\multicolsep}{2pt plus 1pt}
@@ -10,16 +12,18 @@
 \usepackage{graphicx,float,flafter,placeins}
 \renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.07}
 \renewcommand{\floatpagefraction}{0.8}\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
-\graphicspath{{figs/}}
-\usepackage[hidelinks]{hyperref}
+\graphicspath{{images/}}
+\usepackage{xcolor}\definecolor{linkred}{rgb}{0.78,0.08,0.12}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
 
 \renewcommand{\proofname}{Demostraci\'on}
-\newtheorem{teorema}{Teorema}
-\newtheorem{proposicion}{Proposici\'on}
-\newtheorem{lema}{Lema}
-\newtheorem{corolario}{Corolario}
+\newtheorem{teorema}{Teorema}[section]
+\newtheorem{proposicion}[teorema]{Proposici\'on}
+\newtheorem{lema}[teorema]{Lema}
+\newtheorem{corolario}[teorema]{Corolario}
 \theoremstyle{definition}
-\newtheorem{definicion}{Definici\'on}
+\newtheorem{definicion}[teorema]{Definici\'on}
 
 \newcommand{\gold}{\varphi}
 \newcommand{\Z}{\mathbb{Z}}
@@ -33,14 +37,44 @@
 \newcommand{\rin}{r_{\mathrm{in}}}
 \newcommand{\rout}{r_{\mathrm{out}}}
 
-\title{El puente hologr\'afico $K$, una dimensi\'on de dimensiones\\[4pt] \large Desde el vector unidimensional hasta el grupo monstruo}
-\author{J.~A.~Gonz\'alez Garc\'ia \and V.~M.~Gonz\'alez Garc\'ia \and I.~M.~Dressler P\'erez
-\and L.~M.~Garc\'ia Ord\'o\~nez\\[2pt]
-\small TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.\\ \small Marco PCF --- compa\~nero de \emph{Palacio celeste} v2}
-\date{17 de diciembre de 2026}
+\renewcommand{\keywords}[1]{\noindent\textbf{Palabras clave:} #1}
+
+% from \builddate, defined in build/builddate.tex by scripts/tasks/compile.ts
+\input{build/builddate}
+
+\title[El puente hologr\'afico $K$]{El puente hologr\'afico $K$, una dimensi\'on de dimensiones\\[4pt]
+Desde el vector unidimensional hasta el grupo monstruo}
+% amsart prints the \address/\email blocks from \enddoc@text, i.e. at the end
+% of the document; the byline follows the manuscript's own order and keeps its
+% own form of the names (initials stay initials). The addresses and e-mails are
+% the family's canonical blocks: the three institutional e-mail addresses are
+% listed with the first author, the independent author keeps her own address and
+% e-mail. The delivered affiliation (institution plus the companion line) is
+% carried by the first author's address, so it prints once.
+\author[J. A. Gonz\'alez Garc\'ia et al.]{J.~A.~Gonz\'alez Garc\'ia}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.\\ Marco PCF --- compa~nero de \emph{Palacio celeste} v2}
+\email{jorge@ttamayo.com, victor@ttamayo.com, luz@ttamayo.com}
+\author[]{V.~M.~Gonz\'alez Garc\'ia}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.}
+\author[]{I.~M.~Dressler P\'erez}
+\address{Independent researcher}
+\email{itzel@omega-pcf.com}
+\author[]{L.~M.~Garc\'ia Ord\'o~nez}
+\address{TTAMAYO PUNTO COM, S.A.P.I.\ de C.V.}
+% amsart prints the page-1 footnote as \datename\ \@date; the Received
+% label lives inside \receiveddate instead --- the region below carries the
+% whole "Received: <date>; " prefix while metadata.receivedDate is
+% non-blank, and nothing while it is blank --- so this slot stays empty: a
+% non-empty \datename would prefix the label a second time.
+\renewcommand{\datename}{}
+% selfcite:begin id="received"
+\def\receiveddate{}
+% selfcite:end id="received"
+% selfcite:begin id="version"
+\date{\receiveddate\textbf{Last modified:} \builddate; \textbf{Version:} \texttt{v0.1.0}}
+% selfcite:end id="version"
 
 \begin{document}
-\maketitle
 
 \renewcommand{\abstractname}{Resumen}
 \begin{abstract}
@@ -54,7 +88,12 @@ $K$ es el operador modular de un estado de Poisson, y su moda, la dimensi\'on t\
 Se construye desde la recta hasta $5$D, donde la cuerda es $E_8$ y la cadena vuelve a la recta por $\mathbb F_5$, y se sigue hasta Leech en rango $12$ y, por la literatura,
 el monstruo. Se conservan el paso $\log\gold$, el factor $\gold$ y el $\tfrac12$; cambian la simetr\'ia y la aritm\'etica en puntos de quiebre; y ning\'un ret\'iculo, de
 $E_8$ al monstruo, recupera $K$ desde su simetr\'ia, porque sus grupos son finitos y el paso viene de la unidad $\gold$.
+\medskip
+\keywords{cuerda; puente $K$; raz\'on \'aurea; anillos; \'orbitas peri\'odicas; garganta dorada; foliaci\'on densa; estado de Poisson; $E_8$; Leech; grupo monstruo}
 \end{abstract}
+
+\maketitle
+
 
 \setcounter{tocdepth}{2}
 \renewcommand{\contentsname}{\'Indice}
@@ -1478,7 +1517,7 @@ sus titulares.}\label{fig:epilogo}
 \end{figure}
 
 %=====================================================================
-\begin{multicols}{2}[\section*{Tabla de estado}\addcontentsline{toc}{section}{Tabla de estado}][6cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt plus 1pt}
+\begin{multicols}{2}[\section*{Tabla de estado}][6cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt plus 1pt}
 \par\vspace{3pt}\emph{0. Herramientas}\par
 \hangindent=1em\hangafter=1 Esquinas en dimensi\'on $n$: radios, polinomio, norma y traza de $\lambda_n$\ \textbf{[P]}\ Lema~\ref{lem:esquinas}\par
 \par\vspace{3pt}\emph{1D}\par
@@ -1562,7 +1601,7 @@ sus titulares.}\label{fig:epilogo}
 \hangindent=1em\hangafter=1 Rangos $8$, $10$; Leech ciclot\'omico\ \textbf{[abierto]}\ Preguntas abiertas\par
 \end{multicols}
 
-\begin{multicols}{2}[\section*{Referencias}\addcontentsline{toc}{section}{Referencias}][5cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parskip}{1.5pt plus 1pt}
+\begin{multicols}{2}[\section*{Referencias}][5cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parskip}{1.5pt plus 1pt}
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\leftmargin}{1em}
 \item \emph{The holographic celestial palace} (\emph{Palacio celeste} v2).
 \item J.~A.~Gonz\'alez Garc\'ia \emph{et al.}, \emph{The Hilbert--P\'olya Operator and the Primitive Structure of the Complex Plane} (HPPS), Zenodo, 10.5281/zenodo.17619486.

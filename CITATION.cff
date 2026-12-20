@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: For the manuscript, cite the preferred-citation entry below; for this
+  software, cite the metadata in this file.
+title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
+  unidimensional hasta el grupo monstruo"
+type: software
+version: 0.1.0
+date-released: 2026-12-20
+authors:
+  - family-names: González García
+    given-names: Jorge Armando
+    orcid: https://orcid.org/0009-0000-2845-5486
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: González García
+    given-names: Víctor Manuel
+    orcid: https://orcid.org/0009-0009-0935-2954
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: Dressler Pérez
+    given-names: Itzel Marion
+    affiliation: Independent Researcher
+  - family-names: García Ordóñez
+    given-names: Luz María
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+repository-code: https://github.com/omega-pcf/12-holographic-bridge
+license: CC-BY-4.0
+keywords:
+  - cuerda
+  - puente K
+  - razón áurea
+  - anillos
+  - órbitas periódicas
+  - garganta dorada
+  - foliación densa
+  - estado de Poisson
+  - E8
+  - Leech
+  - grupo monstruo
+abstract: "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda
+  sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo
+  llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la
+  frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la
+  recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un
+  retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En
+  cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una
+  órbita periódica, un nudo torico, un retículo); al subir de nivel los cierres
+  tienden a un límite que no cierra, una foliación densa con álgebra no
+  conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del
+  término k en el nivel σ: suma log φ por nivel, la traslación de la garganta
+  dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de
+  Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es
+  una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la
+  cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en
+  rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el
+  factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y
+  ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus
+  grupos son finitos y el paso viene de la unidad φ."
+preferred-citation:
+  type: article
+  title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
+    unidimensional hasta el grupo monstruo"
+  authors:
+    - family-names: González García
+      given-names: Jorge Armando
+      orcid: https://orcid.org/0009-0000-2845-5486
+      affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+        Division, Naucalpan de Juárez, State of Mexico, Mexico
+    - family-names: González García
+      given-names: Víctor Manuel
+      orcid: https://orcid.org/0009-0009-0935-2954
+      affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+        Division, Naucalpan de Juárez, State of Mexico, Mexico
+    - family-names: Dressler Pérez
+      given-names: Itzel Marion
+      affiliation: Independent Researcher
+    - family-names: García Ordóñez
+      given-names: Luz María
+      affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+        Division, Naucalpan de Juárez, State of Mexico, Mexico
+  year: 2026
+  url: https://github.com/omega-pcf/12-holographic-bridge

@@ -1,0 +1,121 @@
+{
+  "name": "@omega-pcf/12-holographic-bridge",
+  "version": "0.1.0",
+  "description": "El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo",
+  "metadata": {
+    "citationKey": "Gonzalez2026HolographicBridge",
+    "abstract": "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una órbita periódica, un nudo torico, un retículo); al subir de nivel los cierres tienden a un límite que no cierra, una foliación densa con álgebra no conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del término k en el nivel σ: suma log φ por nivel, la traslación de la garganta dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus grupos son finitos y el paso viene de la unidad φ.",
+    "keywordsPrinted": "cuerda; puente $K$; raz\\'on \\'aurea; anillos; \\'orbitas peri\\'odicas; garganta dorada; foliaci\\'on densa; estado de Poisson; $E_8$; Leech; grupo monstruo",
+    "language": "spa",
+    "resourceType": "preprint",
+    "dataverseSubject": "Mathematical Sciences",
+    "accessRight": "open",
+    "contactEmail": "victor@ttamayo.com",
+    "authors": [
+      {
+        "family-names": "González García",
+        "given-names": "Jorge Armando",
+        "orcid": "https://orcid.org/0009-0000-2845-5486",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "González García",
+        "given-names": "Víctor Manuel",
+        "orcid": "https://orcid.org/0009-0009-0935-2954",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "Dressler Pérez",
+        "given-names": "Itzel Marion",
+        "affiliation": "Independent Researcher"
+      },
+      {
+        "family-names": "García Ordóñez",
+        "given-names": "Luz María",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      }
+    ],
+    "dateReleased": "2026-12-20",
+    "receivedDate": ""
+  },
+  "type": "module",
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "figures": "pnpm run generate:figures",
+    "generate:figures": "uv run python scripts/figures/main.py",
+    "generate:figures:list": "uv run python scripts/figures/main.py --list",
+    "generate:types": "pnpm exec tsx scripts/generate_types.ts",
+    "verify": "pnpm run type-check && pnpm run test:build && pnpm run verify:py",
+    "verify:py": "if [ -d tests ]; then uv run pytest tests/ -q -m 'not slow'; else echo 'tests/ absent — verify:py skipped (F7)'; fi",
+    "test": "uv run pytest tests/ -q",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
+    "metadata": "pnpm exec tsx scripts/metadata.ts",
+    "deposit": "pnpm exec tsx scripts/deposit/index.ts",
+    "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
+    "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
+    "counts": "pnpm exec tsx scripts/tasks/counts.ts",
+    "counts:check": "pnpm exec tsx scripts/tasks/counts.ts --check",
+    "witness:inventory": "pnpm exec tsx scripts/tasks/witness-inventory.ts",
+    "inventory:check": "pnpm exec tsx scripts/tasks/witness-inventory.ts --check",
+    "manifest": "pnpm exec tsx scripts/tasks/manifest.ts",
+    "manifest:check": "pnpm exec tsx scripts/tasks/manifest.ts --check",
+    "csl:check": "pnpm exec tsx scripts/tasks/csl-validate.ts --strict",
+    "preprint-notes": "pnpm exec tsx scripts/tasks/preprint-notes.ts",
+    "preprint-notes:check": "pnpm exec tsx scripts/tasks/preprint-notes.ts --check",
+    "validate": "pnpm run selfcitations:check && pnpm exec tsx scripts/tasks/parity.ts && pnpm run counts:check && pnpm run inventory:check && pnpm run manifest:check && pnpm run csl:check && pnpm run verify",
+    "build": "pnpm exec tsx scripts/build.ts",
+    "build:cleanup": "pnpm exec tsx scripts/tasks/cleanup.ts",
+    "build:full": "pnpm run generate:figures && pnpm run build",
+    "release": "pnpm exec tsx scripts/release.ts",
+    "release:dry-run": "pnpm run build:full && pnpm exec tsx scripts/release.ts --dry-run --no-git.requireCleanWorkingDir"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "private": true,
+  "devDependencies": {
+    "@citation-js/core": "^0.7.21",
+    "@citation-js/plugin-bibtex": "^0.7.21",
+    "@citation-js/plugin-cff": "^0.6.2",
+    "@citation-js/plugin-csl": "^0.7.22",
+    "@citation-js/plugin-zenodo": "^0.6.2",
+    "@citestyle/bibtex": "^1.0.0",
+    "@citestyle/core": "^1.0.0",
+    "@citestyle/types": "^1.0.0",
+    "@iarna/toml": "^2.2.5",
+    "@release-it/bumper": "^7.0.0",
+    "@release-it/conventional-changelog": "^10.0.6",
+    "@types/escape-latex": "^0.1.36",
+    "@types/node": "^20.0.0",
+    "ajv": "^8.18.0",
+    "ajv-draft-04": "^1.0.0",
+    "ajv-formats": "^3.0.1",
+    "conventional-changelog-conventionalcommits": "^9.3.1",
+    "conventional-commits-parser": "^6.4.0",
+    "dotenv-cli": "^11.0.0",
+    "escape-latex": "^1.2.0",
+    "json-schema-to-typescript": "^15.0.4",
+    "release-it": "^19.2.4",
+    "striptags": "^3.2.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "unicode2latex": "^7.0.30",
+    "yaml": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omega-pcf/12-holographic-bridge.git"
+  },
+  "keywords": [
+    "cuerda",
+    "puente K",
+    "razón áurea",
+    "anillos",
+    "órbitas periódicas",
+    "garganta dorada",
+    "foliación densa",
+    "estado de Poisson",
+    "E8",
+    "Leech",
+    "grupo monstruo"
+  ],
+  "license": "CC-BY-4.0"
+}
