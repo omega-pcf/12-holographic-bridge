@@ -99,3 +99,4 @@ evidence and the method.>
 
 | id | title | status | date | file |
 |---|---|---|---|---|
+| `SCF-001` | Scaffold of 12-holographic-bridge: donor, decisions, census, script run and gate status | applied | 2026-12-20 | [20261220_SCF-001_scaffold_and_gate_status.md](20261220_SCF-001_scaffold_and_gate_status.md) |
