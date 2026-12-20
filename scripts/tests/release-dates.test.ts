@@ -137,6 +137,12 @@ test('(2) two metadata syncs on different wall-clock days are byte-identical', (
     mkdirSync(join(dir, 'src'), { recursive: true });
     mkdirSync(join(dir, 'build'), { recursive: true });
     cpSync(join(REPO, 'package.json'), join(dir, 'package.json'));
+    // The artifact contract resolves against paths relative to this cwd: the
+    // sources (assertExistingSources) and every declared plate on disk
+    // (assertFigures) must exist here for the sync to resolve the declaration.
+    for (const name of ['main.tex', 'main_en.tex', 'images', 'images_en']) {
+      cpSync(join(REPO, name), join(dir, name), { recursive: true });
+    }
     // The record store: the repository's own when it can render a CFF, two
     // synthetic records while it cannot (scaffold wave) — the wall-clock
     // claim would otherwise lose its coverage exactly when the repository
@@ -222,8 +228,13 @@ test('(3) the printed Received matches metadata.receivedDate', () => {
 test('(3b) selfcitations --check fails when the printed Received and package.json disagree', () => {
   const dir = mkdtempSync(join(tmpdir(), 'pcf-received-check-'));
   try {
-    for (const file of ['README.md', 'CITATION.cff', 'main.tex', 'package.json']) {
+    for (const file of ['README.md', 'CITATION.cff', 'main.tex', 'main_en.tex', 'package.json']) {
       cpSync(join(REPO, file), join(dir, file));
+    }
+    // The declaration resolves its plates relative to this cwd as well
+    // (assertFigures), so the two plate directories ride along.
+    for (const name of ['images', 'images_en']) {
+      cpSync(join(REPO, name), join(dir, name), { recursive: true });
     }
     const check = (): number =>
       spawnSync(join(REPO, 'node_modules', '.bin', 'tsx'), [join(REPO, 'scripts', 'tasks', 'selfcitations.ts'), '--check'], {
