@@ -4,7 +4,7 @@
 > this file from the working tree; `pnpm run inventory:check` (inside `validate`) fails with
 > a diff when it drifts. Do not edit by hand.
 
-Measured over the tracked manuscript sources (`main.tex` and `src/**/*.tex`) — 1 files. TeX comments (a line whose first non-space character is `%`) and the lines that *define* a counted macro are excluded; nothing here is copied from an older document. The form taxonomy is the one of `docs/witness-contract.md` §6.1.
+Measured over the tracked manuscript sources (`main.tex`, `main_en.tex` and `src/**/*.tex`) — 2 files. TeX comments (a line whose first non-space character is `%`) and the lines that *define* a counted macro are excluded; nothing here is copied from an older document. The form taxonomy is the one of `docs/witness-contract.md` §6.1.
 
 ## Marks
 
