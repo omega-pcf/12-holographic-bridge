@@ -1,0 +1,32 @@
+[project]
+name = "09-hcp"
+version = "0.2.0"
+description = "The holographic celestial palace"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mpmath>=1.3.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+]
+
+# sympy and cairocffi were supplied ephemerally at the scaffold
+# (`uv run --with sympy --with cairocffi`, SCF-001 §5) because the round's
+# checks need them: sympy for the symbolic sprints, cairocffi for the
+# palace plate of T310. Declared here beside pytest, in the group `uv run`
+# installs by default, so `uv run pytest tests/ -q` needs no --with.
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "cairocffi>=1.6.0",
+    "sympy>=1.14.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests/src"]
+addopts = "--tb=short -p no:cacheprovider"
+markers = [
+    "slow: marks tests that take >10 s (deselect with '-m \"not slow\"')",
+]

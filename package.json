@@ -1,0 +1,122 @@
+{
+  "name": "@omega-pcf/09-hcp",
+  "version": "0.2.0",
+  "description": "The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the 𝔽₁ Programme",
+  "metadata": {
+    "citationKey": "Gonzalez2026HolographicPalace",
+    "abstract": "Celestial holography and Penrose's palatial twistor theory meet at one datum, the infinity twistor, and each lacks what the other has: the first has the celestial sphere and its symmetries in flat space, without the scale that a cosmological constant sets; the second has that scale, without an explicit algebra in which the two gluings of twistor space live. We propose an object that shows the two programmes two faces of itself, as the carved block on the cover of Gödel, Escher, Bach casts different letters in different directions. The object is one microstate of modulus 1/2 on the quantum torus at θ=φ^-1, read in levels z=φ^σ that form a throat, each level a de Sitter patch with Λ=6φ^-σ. Seen from palatial twistor theory, it is the infinity twistor of each level, I_n=diag(ε, φ^-n ε): the quantum torus is a palatial algebra that contains both gluings, that of the nonlinear graviton and that of the googly; the bracket of I_n is the deformation of w(1+∞) by the cosmological constant, its form is preserved by the gluing of the level, whose metric is Einstein, and the flat sphere of celestial holography is the limit of the levels. Seen from quantum gravity and holography, it is a single closed string wound in a torus a Fibonacci number of times at each level: the degrees of its windings act as the Frobenius lifts of Z[φ], the shadow transform of the sphere is the functional equation of ζ, its amplitude carries ζ through the product of its p-adic factors, the levels generate the tree of each prime and are glued to it by cyclotomic factors, and at the compressed end the tube of flux that is read as confinement is the same winding. The results are organised by dimension, from the string to the five-dimensional throat, and each is checked by a reproducible script of 319 tests; of 56 requirements collected from the two programmes and from their joining, all but three are met, and the three are stated as open.",
+    "keywordsPrinted": "twistor theory; palatial twistor theory; googly problem; celestial holography; $w_{1+\\infty}$; infinity twistor; de~Sitter holography; golden ratio; $p$-adic numbers; Riemann zeta function; Crystalline Worldsheet",
+    "language": "eng",
+    "resourceType": "preprint",
+    "dataverseSubject": "Mathematical Sciences",
+    "accessRight": "open",
+    "contactEmail": "victor@ttamayo.com",
+    "authors": [
+      {
+        "family-names": "González García",
+        "given-names": "Jorge Armando",
+        "orcid": "https://orcid.org/0009-0000-2845-5486",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "González García",
+        "given-names": "Víctor Manuel",
+        "orcid": "https://orcid.org/0009-0009-0935-2954",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "Dressler Pérez",
+        "given-names": "Itzel Marion",
+        "affiliation": "Independent Researcher"
+      },
+      {
+        "family-names": "García Ordóñez",
+        "given-names": "Luz María",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      }
+    ],
+    "doi": "10.5281/zenodo.25304931",
+    "dateReleased": "2026-12-16",
+    "receivedDate": "2026-12-16"
+  },
+  "type": "module",
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "figures": "pnpm run generate:figures",
+    "generate:figures": "uv run python scripts/figures/main.py",
+    "generate:figures:list": "uv run python scripts/figures/main.py --list",
+    "generate:types": "pnpm exec tsx scripts/generate_types.ts",
+    "verify": "pnpm run type-check && pnpm run test:build && pnpm run verify:py",
+    "verify:py": "if [ -d tests ]; then uv run pytest tests/ -q -m 'not slow'; else echo 'tests/ absent \u2014 verify:py skipped (F7)'; fi",
+    "test": "uv run pytest tests/ -q",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
+    "metadata": "pnpm exec tsx scripts/metadata.ts",
+    "deposit": "pnpm exec tsx scripts/deposit/index.ts",
+    "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
+    "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
+    "counts": "pnpm exec tsx scripts/tasks/counts.ts",
+    "counts:check": "pnpm exec tsx scripts/tasks/counts.ts --check",
+    "witness:inventory": "pnpm exec tsx scripts/tasks/witness-inventory.ts",
+    "inventory:check": "pnpm exec tsx scripts/tasks/witness-inventory.ts --check",
+    "manifest": "pnpm exec tsx scripts/tasks/manifest.ts",
+    "manifest:check": "pnpm exec tsx scripts/tasks/manifest.ts --check",
+    "csl:check": "pnpm exec tsx scripts/tasks/csl-validate.ts --strict",
+    "preprint-notes": "pnpm exec tsx scripts/tasks/preprint-notes.ts",
+    "preprint-notes:check": "pnpm exec tsx scripts/tasks/preprint-notes.ts --check",
+    "validate": "pnpm run selfcitations:check && pnpm exec tsx scripts/tasks/parity.ts && pnpm run counts:check && pnpm run inventory:check && pnpm run manifest:check && pnpm run csl:check && pnpm run verify",
+    "build": "pnpm exec tsx scripts/build.ts",
+    "build:cleanup": "pnpm exec tsx scripts/tasks/cleanup.ts",
+    "build:full": "pnpm run generate:figures && pnpm run build",
+    "release": "pnpm exec tsx scripts/release.ts",
+    "release:dry-run": "pnpm run build:full && pnpm exec tsx scripts/release.ts --dry-run --no-git.requireCleanWorkingDir"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "private": true,
+  "devDependencies": {
+    "@citation-js/core": "^0.7.21",
+    "@citation-js/plugin-bibtex": "^0.7.21",
+    "@citation-js/plugin-cff": "^0.6.2",
+    "@citation-js/plugin-csl": "^0.7.22",
+    "@citation-js/plugin-zenodo": "^0.6.2",
+    "@citestyle/bibtex": "^1.0.0",
+    "@citestyle/core": "^1.0.0",
+    "@citestyle/types": "^1.0.0",
+    "@iarna/toml": "^2.2.5",
+    "@release-it/bumper": "^7.0.0",
+    "@release-it/conventional-changelog": "^10.0.6",
+    "@types/escape-latex": "^0.1.36",
+    "@types/node": "^20.0.0",
+    "ajv": "^8.18.0",
+    "ajv-draft-04": "^1.0.0",
+    "ajv-formats": "^3.0.1",
+    "conventional-changelog-conventionalcommits": "^9.3.1",
+    "conventional-commits-parser": "^6.4.0",
+    "dotenv-cli": "^11.0.0",
+    "escape-latex": "^1.2.0",
+    "json-schema-to-typescript": "^15.0.4",
+    "release-it": "^19.2.4",
+    "striptags": "^3.2.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "unicode2latex": "^7.0.30",
+    "yaml": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omega-pcf/09-hcp.git"
+  },
+  "keywords": [
+    "Twistor theory",
+    "Palatial twistor theory",
+    "Googly problem",
+    "Celestial holography",
+    "w(1+∞)",
+    "Infinity twistor",
+    "De Sitter holography",
+    "Golden ratio",
+    "p-adic numbers",
+    "Riemann zeta function",
+    "Crystalline Worldsheet"
+  ],
+  "license": "CC-BY-4.0"
+}
