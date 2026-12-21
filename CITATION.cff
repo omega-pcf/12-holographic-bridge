@@ -57,6 +57,613 @@ abstract: "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo un
   factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y
   ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus
   grupos son finitos y el paso viene de la unidad φ."
+references:
+  - type: article
+    title: "The holographic celestial palace: Between Palatial Twistor Theory,
+      Celestial Holography and the ℱ₁ Programme"
+    authors:
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
+    year: 2026
+    journal: Zenodo
+    doi: 10.5281/zenodo.25304931
+  - authors:
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
+      - family-names: Moreno
+        given-names: M.
+    doi: 10.5281/zenodo.17619486
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.17619486
+    title: "The Hilbert–Pólya Operator and the Primitive Structure of the Complex
+      Plane: Between 𝔽₁, String Theory, and Ancient Geometry"
+    date-published: 2026-01-01
+    year: 2026
+    journal: Zenodo
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+    type: article
+  - authors:
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
+    doi: 10.5281/zenodo.19492791
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.19492791
+    title: Odd Zeta Values from Pentagonal 𝔽₁-Descent
+    date-published: 2026-01-01
+    year: 2026
+    journal: Zenodo
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
+    type: article
+  - authors:
+      - family-names: Busemann
+        given-names: H.
+    title: The Geometry of Geodesics
+    date-published: 1955-01-01
+    year: 1955
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
+    publisher:
+      name: Academic Press
+    type: book
+  - authors:
+      - family-names: Connes
+        given-names: A.
+    title: Noncommutative Geometry
+    date-published: 1994-01-01
+    year: 1994
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
+    publisher:
+      name: Academic Press
+    type: book
+  - authors:
+      - family-names: Conway
+        given-names: J. H.
+    doi: 10.1016/0021-8693(83)90025-x
+    identifiers:
+      - type: doi
+        value: 10.1016/0021-8693(83)90025-x
+    title: The automorphism group of the 26-dimensional even unimodular Lorentzian
+      lattice
+    date-published: 1983-01-01
+    year: 1983
+    issue: "1"
+    journal: Journal of Algebra
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "159"
+    end: "163"
+    type: article
+    volume: "80"
+  - authors:
+      - family-names: Conway
+        given-names: J. H.
+      - family-names: Sloane
+        given-names: N. J. A.
+    doi: 10.1007/978-1-4757-6568-7
+    identifiers:
+      - type: doi
+        value: 10.1007/978-1-4757-6568-7
+    title: Sphere Packings, Lattices and Groups
+    date-published: 1999-01-01
+    year: 1999
+    edition: "3"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - family-names: Coxeter
+        given-names: H. S. M.
+    title: Regular Polytopes
+    date-published: 1973-01-01
+    year: 1973
+    notes: "First published by Methuen, 1948. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
+    publisher:
+      name: Dover
+    type: book
+  - authors:
+      - family-names: Effros
+        given-names: E. G.
+      - family-names: Shen
+        given-names: C. L.
+    doi: 10.1512/iumj.1980.29.29013
+    identifiers:
+      - type: doi
+        value: 10.1512/iumj.1980.29.29013
+    title: Approximately finite C∗-algebras and continued fractions
+    date-published: 1980-01-01
+    year: 1980
+    issue: "2"
+    journal: Indiana University Mathematics Journal
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "191"
+    end: "204"
+    type: article
+    volume: "29"
+  - authors:
+      - family-names: Elser
+        given-names: V.
+      - family-names: Sloane
+        given-names: N. J. A.
+    doi: 10.1088/0305-4470/20/18/016
+    identifiers:
+      - type: doi
+        value: 10.1088/0305-4470/20/18/016
+    title: A highly symmetric four-dimensional quasicrystal
+    date-published: 1987-01-01
+    year: 1987
+    issue: "18"
+    journal: "Journal of Physics A: Mathematical and General"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "6161"
+    end: "6167"
+    type: article
+    volume: "20"
+  - authors:
+      - family-names: Hatcher
+        given-names: A.
+    title: Algebraic Topology
+    date-published: 2002-01-01
+    year: 2002
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Moody
+        given-names: R. V.
+      - family-names: Patera
+        given-names: J.
+    doi: 10.1088/0305-4470/26/12/022
+    identifiers:
+      - type: doi
+        value: 10.1088/0305-4470/26/12/022
+    title: Quasicrystals and icosians
+    date-published: 1993-01-01
+    year: 1993
+    issue: "12"
+    journal: "Journal of Physics A: Mathematical and General"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "2829"
+    end: "2853"
+    type: article
+    volume: "26"
+  - authors:
+      - family-names: Morton
+        given-names: H. R.
+    doi: 10.1017/s0305004100041256
+    identifiers:
+      - type: doi
+        value: 10.1017/s0305004100041256
+    title: Symmetric products of the circle
+    date-published: 1967-01-01
+    year: 1967
+    issue: "2"
+    journal: Mathematical Proceedings of the Cambridge Philosophical Society
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "349"
+    end: "352"
+    type: article
+    volume: "63"
+  - authors:
+      - family-names: Niemeier
+        given-names: H.-V.
+    doi: 10.1016/0022-314x(73)90068-1
+    identifiers:
+      - type: doi
+        value: 10.1016/0022-314x(73)90068-1
+    title: Definite quadratische Formen der Dimension 24 und Diskriminante 1
+    date-published: 1973-01-01
+    year: 1973
+    issue: "2"
+    journal: Journal of Number Theory
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "142"
+    end: "178"
+    type: article
+    volume: "5"
+  - authors:
+      - family-names: Pimsner
+        given-names: M.
+      - family-names: Voiculescu
+        given-names: D.
+    title: Imbedding the irrational rotation C∗-algebra into an AF-algebra
+    date-published: 1980-01-01
+    year: 1980
+    issue: "2"
+    journal: Journal of Operator Theory
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
+    start: "201"
+    end: "210"
+    type: article
+    volume: "4"
+  - authors:
+      - family-names: Rieffel
+        given-names: M. A.
+    doi: 10.2140/pjm.1981.93.415
+    identifiers:
+      - type: doi
+        value: 10.2140/pjm.1981.93.415
+    title: C∗-algebras associated with irrational rotations
+    date-published: 1981-01-01
+    year: 1981
+    issue: "2"
+    journal: Pacific Journal of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "415"
+    end: "429"
+    type: article
+    volume: "93"
+  - authors:
+      - family-names: Rolfsen
+        given-names: D.
+    title: Knots and Links
+    date-published: 1976-01-01
+    year: 1976
+    notes: "The only DOI candidate, 10.1090/chel/346, is the 2003 AMS Chelsea
+      reprint of this book. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
+    publisher:
+      name: Publish or Perish
+    type: book
+  - authors:
+      - family-names: Shcherbak
+        given-names: O. P.
+    doi: 10.1070/rm1988v043n03abeh001741
+    identifiers:
+      - type: doi
+        value: 10.1070/rm1988v043n03abeh001741
+    title: Wavefronts and reflection groups
+    date-published: 1988-01-01
+    year: 1988
+    issue: "3"
+    journal: Russian Mathematical Surveys
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "149"
+    end: "194"
+    type: article
+    volume: "43"
+  - authors:
+      - family-names: Serre
+        given-names: J.-P.
+    doi: 10.1007/978-3-642-61856-7
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-642-61856-7
+    title: Trees
+    date-published: 1980-01-01
+    year: 1980
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    publisher:
+      name: Springer
+    type: book
+  - authors:
+      - family-names: González García
+        given-names: Jorge Armando
+      - family-names: González García
+        given-names: Víctor Manuel
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
+      - family-names: García Ordóñez
+        given-names: Luz María
+    doi: 10.5281/zenodo.21343602
+    identifiers:
+      - type: doi
+        value: 10.5281/zenodo.21343602
+      - type: url
+        value: https://doi.org/10.5281/zenodo.21343602
+    title: "The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁
+      for the de Sitter observer problem"
+    url: https://doi.org/10.5281/zenodo.21343602
+    date-published: 2026-01-01
+    year: 2026
+    journal: Zenodo
+    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+    type: article
+  - authors:
+      - family-names: Conway
+        given-names: John H.
+      - family-names: Smith
+        given-names: Derek A.
+    doi: 10.1201/9781439864180
+    identifiers:
+      - type: doi
+        value: 10.1201/9781439864180
+    title: On Quaternions and Octonions
+    date-published: 2003-01-01
+    year: 2003
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+    publisher:
+      name: A K Peters
+    type: book
+  - authors:
+      - family-names: Conway
+        given-names: J. H.
+      - family-names: Norton
+        given-names: S. P.
+    doi: 10.1112/blms/11.3.308
+    identifiers:
+      - type: doi
+        value: 10.1112/blms/11.3.308
+    title: Monstrous Moonshine
+    date-published: 1979-01-01
+    year: 1979
+    issue: "3"
+    journal: Bulletin of the London Mathematical Society
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "308"
+    end: "339"
+    type: article
+    volume: "11"
+  - authors:
+      - family-names: Frenkel
+        given-names: I.
+      - family-names: Lepowsky
+        given-names: J.
+      - family-names: Meurman
+        given-names: A.
+    title: Vertex Operator Algebras and the Monster
+    date-published: 1988-01-01
+    year: 1988
+    notes: "The book carries no DOI; its chapters do
+      (10.1016/S0079-8169(08)62324-7). Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
+    publisher:
+      name: Academic Press
+    type: book
+  - authors:
+      - family-names: Griess
+        given-names: R. L.
+    doi: 10.1007/bf01389186
+    identifiers:
+      - type: doi
+        value: 10.1007/bf01389186
+    title: The friendly giant
+    date-published: 1982-01-01
+    year: 1982
+    issue: "1"
+    journal: Inventiones mathematicae
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "1"
+    end: "102"
+    type: article
+    volume: "69"
+  - authors:
+      - family-names: McKay
+        given-names: J.
+    doi: 10.1090/pspum/037/604577
+    identifiers:
+      - type: doi
+        value: 10.1090/pspum/037/604577
+    title: Graphs, singularities, and finite groups
+    collection-title: Proc. Sympos. Pure Math.
+    date-published: 1981-01-01
+    year: 1981
+    journal: The Santa Cruz Conference on Finite Groups
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    publisher:
+      name: Amer. Math. Soc.
+    start: "183"
+    end: "186"
+    type: generic
+    volume: "37"
+  - authors:
+      - family-names: Ford
+        given-names: L. R.
+    doi: 10.1080/00029890.1938.11990863
+    identifiers:
+      - type: doi
+        value: 10.1080/00029890.1938.11990863
+    title: Fractions
+    date-published: 1938-01-01
+    year: 1938
+    issue: "9"
+    journal: The American Mathematical Monthly
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "586"
+    end: "601"
+    type: article
+    volume: "45"
+  - authors:
+      - family-names: Klein
+        given-names: F.
+    title: Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom
+      fünften Grade
+    date-published: 1884-01-01
+    year: 1884
+    notes: "The only DOI candidate, 10.1007/978-3-0348-8594-2, is the 1993 Springer
+      reprint. Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
+    publisher:
+      name: Teubner
+    type: book
+  - authors:
+      - family-names: Duke
+        given-names: W.
+    doi: 10.1090/s0273-0979-05-01047-5
+    identifiers:
+      - type: doi
+        value: 10.1090/s0273-0979-05-01047-5
+    title: Continued fractions and modular functions
+    date-published: 2005-01-01
+    year: 2005
+    issue: "2"
+    journal: Bulletin of the American Mathematical Society
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "137"
+    end: "163"
+    type: article
+    volume: "42"
+  - authors:
+      - family-names: Pasterski
+        given-names: S.
+      - family-names: Puhm
+        given-names: A.
+      - family-names: Trevisani
+        given-names: E.
+    doi: 10.1007/JHEP11(2021)072
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP11(2021)072
+    title: "Celestial diamonds: conformal multiplets in celestial CFT"
+    date-published: 2021-01-01
+    year: 2021
+    journal: Journal of High Energy Physics
+    notes: "arXiv:2105.03516. Registry check: Crossref, 2026-12-20; fields match."
+    start: "072"
+    type: article
+    volume: "11"
+  - authors:
+      - family-names: Costello
+        given-names: K.
+      - family-names: Paquette
+        given-names: N. M.
+    doi: 10.1007/JHEP10(2022)193
+    identifiers:
+      - type: doi
+        value: 10.1007/JHEP10(2022)193
+    title: "Celestial holography meets twisted holography: 4d amplitudes from chiral
+      correlators"
+    date-published: 2022-01-01
+    year: 2022
+    journal: Journal of High Energy Physics
+    notes: "arXiv:2201.02595. Registry check: Crossref, 2026-12-20; fields match."
+    start: "193"
+    type: article
+    volume: "10"
+  - authors:
+      - family-names: Pratt
+        given-names: H.
+    title: The Pink Blueprint
+    date-published: 1966-01-01
+    year: 1966
+    notes: "Animated short of the Pink Panther series; directed by Hawley Pratt,
+      story by J. W. Dunn; DePatie-Freleng Enterprises. Registry check: Crossref
+      and DataCite, 2026-12-20; no DOI record (negative title search)."
+    type: film-broadcast
+  - authors:
+      - family-names: de Boer
+        given-names: J.
+      - family-names: Solodukhin
+        given-names: S. N.
+    doi: 10.1016/S0550-3213(03)00494-2
+    identifiers:
+      - type: doi
+        value: 10.1016/S0550-3213(03)00494-2
+    title: A holographic reduction of Minkowski space-time
+    date-published: 2003-01-01
+    year: 2003
+    journal: Nuclear Physics B
+    notes: "arXiv:hep-th/0303006. Registry check: Crossref, 2026-12-20; fields match."
+    start: "545"
+    end: "593"
+    type: article
+    volume: "665"
+  - authors:
+      - family-names: Chevalley
+        given-names: C.
+    doi: 10.2307/2372597
+    identifiers:
+      - type: doi
+        value: 10.2307/2372597
+    title: Invariants of Finite Groups Generated by Reflections
+    date-published: 1955-01-01
+    year: 1955
+    issue: "4"
+    journal: American Journal of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "778"
+    end: "782"
+    type: article
+    volume: "77"
+  - authors:
+      - family-names: Humphreys
+        given-names: J. E.
+    doi: 10.1017/cbo9780511623646
+    identifiers:
+      - type: doi
+        value: 10.1017/cbo9780511623646
+    title: Reflection Groups and Coxeter Groups
+    date-published: 1990-01-01
+    year: 1990
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    publisher:
+      name: Cambridge University Press
+    type: book
+  - authors:
+      - family-names: Kogelnik
+        given-names: H.
+      - family-names: Li
+        given-names: T.
+    doi: 10.1364/AO.5.001550
+    identifiers:
+      - type: doi
+        value: 10.1364/AO.5.001550
+    title: Laser Beams and Resonators
+    date-published: 1966-01-01
+    year: 1966
+    issue: "10"
+    journal: Applied Optics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "1550"
+    end: "1567"
+    type: article
+    volume: "5"
+  - authors:
+      - family-names: Springer
+        given-names: T. A.
+    doi: 10.1007/bf01390173
+    identifiers:
+      - type: doi
+        value: 10.1007/bf01390173
+    title: Regular elements of finite reflection groups
+    date-published: 1974-01-01
+    year: 1974
+    issue: "2"
+    journal: Inventiones mathematicae
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    start: "159"
+    end: "198"
+    type: article
+    volume: "25"
+  - authors:
+      - family-names: van der Geer
+        given-names: G.
+    doi: 10.1007/978-3-642-61553-5
+    identifiers:
+      - type: doi
+        value: 10.1007/978-3-642-61553-5
+    title: Hilbert Modular Surfaces
+    date-published: 1988-01-01
+    year: 1988
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
+    publisher:
+      name: Springer
+    type: book
 preferred-citation:
   type: article
   title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
