@@ -7,8 +7,8 @@
 
 | counter | value | measured from | quoted in |
 |---|---:|---|---|
-| `testref.occurrences` | 0 | occurrences of `\testref{` in `main.tex` | — |
-| `testref.distinct` | 0 | distinct ids inside `\testref{…}` in `main.tex` | — |
+| `testref.occurrences` | 59 | occurrences of `\testref{` in `main.tex` | — |
+| `testref.distinct` | 53 | distinct ids inside `\testref{…}` in `main.tex` | — |
 | `images.files` | 26 | file inventory of `images/` | — |
 
 No document of this repository states a measured number yet, so no region is marked. Regenerate everything with `pnpm run counts`; `validate` runs `pnpm run counts:check` after `parity`.
