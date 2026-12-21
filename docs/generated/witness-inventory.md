@@ -44,12 +44,8 @@ Ids carried by `N` marks: **0 ids over 0 distinct**.
 | stars (`\LeanStar` body uses) | **0** |
 | `Tier` column in a table | **0** |
 | `pending(D7)` markers | **0** |
-| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **2** |
+| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **0** |
 | open sites (`(open;`) | **0** |
-
-`\witness[…]` ids that are neither a `\testref`, a snake_case id nor a namespace-qualified declaration (2 occurrences, 1 distinct):
-
-- `psl2F5\_order` ×2
 
 ## Per-file marks
 

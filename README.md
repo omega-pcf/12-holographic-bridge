@@ -40,7 +40,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 - **`main.tex`**: the manuscript, in the Spanish version of the delivered round (the round's reference version: its package note compiles this file and takes the statement numbers from it).
 - **`main_en.tex`**: the English version of the same manuscript, delivered with it.
-- **`lean/GeometriaPuente.lean`**: the delivered Lean 4 file (core, no Mathlib, no `sorry`).
+- **`lean/holographic_bridge.lean`**: this article's Lean companion, the delivered Lean 4 file renamed to the family file-name standard (core, no Mathlib, no `sorry`); built by `pnpm run verify:lean` (`lake build holographic_bridge`) and named by the witness brackets that point at declarations.
 - **`scripts/figures/figuras_puente.py`**: the delivered figure generator, wired into `generate:figures` through `scripts/figures/generators/puente.py` (routing only — [`docs/figures.md`](docs/figures.md)).
 
 ### Author round
@@ -57,7 +57,8 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ```bash
 pnpm run validate     # = selfcitations:check + parity + counts:check + inventory:check + manifest:check + csl:check + verify
-pnpm run verify       # = type-check + test:build + verify:py
+pnpm run verify       # = type-check + test:build + verify:py (pytest) + verify:lean (lake)
+pnpm run verify:lean  # cd lean && lake build holographic_bridge
 ```
 
 ## Build and Compilation
