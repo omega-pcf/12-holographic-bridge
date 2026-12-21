@@ -13,10 +13,10 @@ Measured over the tracked manuscript sources (`main.tex`, `main_en.tex` and `src
 | own-line `\witness[ids]{P}` | 0 |
 | own-line `\witness[ids]{N}` | 0 |
 | own-line `\witness{P}` (bare) | 0 |
-| own-line `\witness{N}` (bare) | 0 |
-| inline `\witness[ids]{P}` | 0 |
+| own-line `\witness{N}` (bare) | 2 |
+| inline `\witness[ids]{P}` | 36 |
 | inline `\witness[ids]{N}` | 0 |
-| inline `\witness{P}` (bare) | 0 |
+| inline `\witness{P}` (bare) | 2 |
 | inline `\witness{N}` (bare) | 0 |
 | `\witness[\testref{…}]{N}` marks | 0 |
 
@@ -32,8 +32,8 @@ Ids carried by `N` marks: **0 ids over 0 distinct**.
 | `\LeanCW` | 0 |
 | `\leanline` | 0 |
 | `\code` | 0 |
-| `\testref` | 0 |
-| `\witness` | 0 |
+| `\testref` | 2 |
+| `\witness` | 42 |
 | `\witnessblock` | 0 |
 
 ## Gates measured here
@@ -44,12 +44,18 @@ Ids carried by `N` marks: **0 ids over 0 distinct**.
 | stars (`\LeanStar` body uses) | **0** |
 | `Tier` column in a table | **0** |
 | `pending(D7)` markers | **0** |
-| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **0** |
+| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **2** |
 | open sites (`(open;`) | **0** |
+
+`\witness[…]` ids that are neither a `\testref`, a snake_case id nor a namespace-qualified declaration (2 occurrences, 1 distinct):
+
+- `psl2F5\_order` ×2
 
 ## Per-file marks
 
 | file | `\witness` marks |
 |---|--:|
+| `main.tex` | 20 |
+| `main_en.tex` | 20 |
 
 Re-generate with `pnpm run witness:inventory`; a hand-edited figure is a defect.
