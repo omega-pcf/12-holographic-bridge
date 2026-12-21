@@ -21,17 +21,26 @@ propositions and is asserted once.
 from __future__ import annotations
 
 import math
+import re
 from fractions import Fraction as Fr
 
 import sympy as sp
 
 from holobridge import icos
-from holobridge.harness import count_short_vectors
+from holobridge.harness import count_short_vectors, read_manuscript
 
 
 def test_the_corner_ratio_is_a_unit_only_at_two_three_five() -> None:
     """p10 / p17: 2(n+1)/(n-1) has denominator 1 only for n = 2, 3, 5 (n <= 2000),
     equivalently (n-1) divides 4, equivalently {d+1 : d | 4} = {2,3,5}."""
+    # WIT-002: both ranges the marks' notes print are read back from main.tex.
+    tex = read_manuscript()
+    upto = re.search(r"\(hasta \$n=(\d+)\$\)", tex)
+    assert upto, "the manuscript no longer prints the p10 sweep"
+    assert int(upto.group(1)) == 2000, "the printed p10 sweep moved"
+    bounded = re.search(r"\(\$n\\le(\d+)\$\)", tex)
+    assert bounded, "the manuscript no longer prints the p17 range"
+    assert int(bounded.group(1)) <= int(upto.group(1)), "the printed p17 range is not swept"
     unit_ratio = [
         n
         for n in range(2, 2001)

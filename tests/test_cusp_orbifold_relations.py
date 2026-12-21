@@ -11,7 +11,11 @@ The elliptic orders of the golden throat (``p:elipticos``) are owned by
 """
 from __future__ import annotations
 
+import re
+
 import sympy as sp
+
+from holobridge.harness import read_manuscript
 
 
 def test_the_cusp_orbifold_relations() -> None:
@@ -22,6 +26,14 @@ def test_the_cusp_orbifold_relations() -> None:
     assert s**2 == -sp.eye(2)
     assert (s * t) ** 3 == -sp.eye(2)
     assert cat == sp.Matrix([[2, 1], [1, 1]])
+    # WIT-002: the area the proposition prints for this quotient — chi = -1/6
+    # and -2 pi chi = pi/3 — read from the manuscript, never retyped alone.
+    assert re.search(r"de \\'area \$\\pi/3\$", read_manuscript()), (
+        "the manuscript no longer prints the orbifold area"
+    )
+    chi = sp.Rational(2) - (1 - sp.Rational(1, 2)) - (1 - sp.Rational(1, 3)) - 1
+    assert chi == -sp.Rational(1, 6)
+    assert -2 * sp.pi * chi == sp.pi / 3
 
 
 def test_the_three_generators_by_trace() -> None:
