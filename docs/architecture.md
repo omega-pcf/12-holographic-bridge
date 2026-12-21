@@ -127,7 +127,7 @@ links them instead of repeating them.
 | 4 | README self-citation regions | `package.json` `metadata.citationKey` (and the freshly rendered `CITATION.cff`, read forward only — SPEC-006 §110; never edited by hand) | `scripts/tasks/selfcitations.ts` (idempotent: `f(f(x)) = f(x)`) | the `badge` and `citation` regions of `README.md` |
 | 5 | Printed version | `package.json` `version`, clean `X.Y.Z` | `selfcitations.ts` writes the token between the `id="version"` markers of `main.tex`; `scripts/build.ts` injects `vX.Y.Z-dev@<id>` for the render (the id is the leading hex of the content digest, `scripts/utils/git.ts`) and restores the source bytes; `@release-it/bumper` copies the value on release | `CITATION.cff` `version`, `pyproject.toml` `project.version`, the `Version:` token of the page-1 footnote |
 | 6 | Dates | the content of the render's sources (`scripts/utils/git.ts`) read in the project's fixed zone | `git.ts` → `SOURCE_DATE_EPOCH`; `compile.ts` writes `build/builddate.tex` from the same epoch and passes `TZ=CST6` to latexmk; `citation.ts` pins `process.env.TZ = 'CST6'` and formats with `todayInProjectZone()` | `CITATION.cff` `date-released`, `.zenodo.json` `publication_date`, the `\builddate` of the page-1 footnote |
-| 7 | Figures | the generators registered in `scripts/figures/` — none yet: the thirty figures of `images/` are committed assets delivered by round 261217-hcp (`docs/figures.md`) | `pnpm run figures` (`uv run python scripts/figures/main.py`) | the `images/*` of the registered generators, byte-stable across runs |
+| 7 | Figures | the generators registered in `scripts/figures/` — the delivered `figuras_puente.py` of round 261218-metak, all 26 callables of its `FIGS` wired through `generators/puente.py`, routing only (`docs/figures.md`) | `pnpm run figures` (`uv run python scripts/figures/main.py`) | the `images/*` and `images_en/*` the registered generators install, byte-stable across runs |
 | 8 | Counts | the measurements of the working tree (no editable origin) | `scripts/tasks/counts.ts`, the counter table of this repository by design (SPEC-004 §3.1) — `pnpm run counts`, `pnpm run counts:check` inside `validate`, and `build.ts` `syncCounts()` before every render | the marked regions of the living documents and `docs/counts.md` |
 | 9 | Shared files | `scripts/shared-files.json` — the family's byte-identity manifest: every file the repositories of the family must carry unchanged, pinned with its SHA-256 (SPEC-004 §3) | `scripts/tasks/manifest.ts` — `pnpm run manifest` rewrites the hashes from the working tree, `pnpm run manifest:check` runs inside `validate` after `counts:check` | the pinned hashes themselves; a listed file edited in one repository only fails `manifest:check`, naming the file and both digests |
 
@@ -152,5 +152,5 @@ strings anchored at UTC midnight, and moving them to the project zone would
 shift every reference by a day.
 
 **Tests verify, never generate.** `pnpm run figures` is the only writer of
-`images/`: a test never produces a figure, and a caption carries no witness
-label at all (SPEC-002 §1.1).
+`images/` and `images_en/`: a test never produces a figure, and a caption
+carries no witness label at all (SPEC-002 §1.1).
