@@ -12,6 +12,10 @@ One owner per figure; this module owns exactly ``p:anillo``:
   ``rho_k_e8.py`` asserted it too, conciled here, VER-001);
 * the image under the Rogers-Ramanujan map reaches ``5,10,10,10,10`` vertices
   and all 12 from ``sigma = 7`` — PARSED;
+* the cited bound ``3.14159 < pi < 3.14160`` printed beside ``c_max`` —
+  PARSED and asserted, the ONE owner of that interval (LEAN-002 O2: the one
+  check ``lean_espejo_puente.py`` carried and neither the corpus nor the
+  suite did);
 * the 12 Klein-sphere vertices are recognised exactly, and ``T`` and ``S``
   permute them as on ``P^1(F5)``.
 
@@ -122,6 +126,18 @@ def test_the_crossed_cusp_counts_match_the_printed_row() -> None:
         assert cmax == printed_cmax[offset]
         # cmax = floor(y^{-1/2}) iff 1/(cmax+1)^2 < y <= 1/cmax^2
         assert 1 / (cmax + 1) ** 2 < 5 * PHI ** (-sigma) / (2 * math.pi) <= 1 / cmax**2
+
+
+def test_the_cited_pi_interval_holds_for_the_printed_bounds() -> None:
+    """p:anillo: the cited bound ``3.14159 < pi < 3.14160`` printed beside
+    ``c_max`` (LEAN-002 O2) — the bounds are PARSED from the manuscript and
+    ``math.pi`` satisfies them."""
+    tex = read_manuscript()
+    bounds = re.search(r"([0-9.]+)<\\pi<([0-9.]+)", tex)
+    assert bounds, "the manuscript no longer prints the cited pi interval"
+    lo, hi = float(bounds.group(1)), float(bounds.group(2))
+    assert (lo, hi) == (3.14159, 3.14160)
+    assert lo < math.pi < hi
 
 
 def test_the_image_reaches_the_printed_number_of_vertices() -> None:
