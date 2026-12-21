@@ -432,7 +432,7 @@ $\Q(\sqrt5)$. $\mathsf a(\lambda)$ and $\mathsf n(c)$ are the dilation and the t
 Let $L_1=\Z[\gold]$, generated over $\Z[\gold]$ by the roots $\pm1$ of $H_1$, which live on $S^0$, the two points of the line. With the
 form $\operatorname{Tr}(\tfrac{2\gold}{\sqrt5}x^2)$, $L_1$ is the lattice $A_1\oplus A_1$ (even, determinant $4$), whose $4$ roots are
 $\pm1$ and $\pm\gold^{-1}$. It is a string of rank $1$ with torus $T^2$, and its step $\mu$ has, in the basis $1,\gold$, the matrix
-$\bigl(\begin{smallmatrix}0&1\\1&1\end{smallmatrix}\bigr)$, conjugate to $F$ by $J$. \tier{P} \tier{N}
+$\bigl(\begin{smallmatrix}0&1\\1&1\end{smallmatrix}\bigr)$, conjugate to $F$ by $J$. \tier{P} \witness[\testref{test\_the\_first\_three\_strings\_carry\_their\_root\_lattices}]{N}
 \end{proposicion}
 \begin{proof}
 In the basis $1,\gold$ the Gram matrix is $\bigl(\begin{smallmatrix}2&2\\2&4\end{smallmatrix}\bigr)$ (computed), equivalent to
@@ -445,7 +445,7 @@ $\{(\iota_1x,\iota_2x):x\in\Z[\gold]\}$ is a lattice in $\R^2$ of covolume $\sqr
 commutative), and $\iota_1(\Z[\gold])=\Z+\gold\Z$ is dense in $\R$ (with a single place it is a dense quotient). The algebra of the action
 of $\Z+\gold\Z$ on $\R$, which describes that quotient, is Morita equivalent to the noncommutative torus $A_{1/\gold}$. The two images of $\gold$,
 $\iota_1(\gold)=\gold$ and $\iota_2(\gold)=1-\gold$, add up to $\operatorname{Tr}\gold=1$: the second place is the reflection $x\mapsto1-x$ on the conjugates, and its fixed
-point is $\tfrac12$. \tier{P} \tier{N}
+point is $\tfrac12$. \witness[conj\_phi]{P} \witness[\testref{test\_the\_two\_places\_are\_positive\_and\_sum\_to\_the\_trace}]{N}
 \end{proposicion}
 \begin{proof}
 $\lvert\det\bigl(\begin{smallmatrix}1&\gold\\1&-\gold^{-1}\end{smallmatrix}\bigr)\rvert=\gold+\gold^{-1}=\sqrt5$. A subgroup $\Z+\theta\Z$ of $\R$ with
@@ -474,7 +474,7 @@ center. \emph{Abelian part.} On the line, the level is the orbit of the translat
 \subsubsection*{The string on $T^2$}
 
 \begin{lema}\label{lem:cassini}
-$\gcd(F_{m},F_{m+1})=1$ for every $m$. \tier{P} \tier{N} ($m<35$).
+$\gcd(F_{m},F_{m+1})=1$ for every $m$. \tier{P} \witness[\testref{test\_cassini\_identity\_holds\_below\_35}]{N} ($m<35$).
 \end{lema}
 \begin{proof}
 By Cassini, $F_{m+1}F_{m-1}-F_m^2=(-1)^m$; a common divisor of $F_m$ and $F_{m+1}$ divides $F_{m-1}=F_{m+1}-F_m$ and,
@@ -483,7 +483,7 @@ hence, $(-1)^m$.
 
 \begin{proposicion}[The algebra of the step]\label{p:alg}
 $F^2=F+I$ and $F^{s}=F_sF+F_{s-1}I$: the powers of the step commute and generate $\Q[F]\cong\Q(\sqrt5)$, which is the centralizer of $F$
-in $M_2(\Q)$, a maximal commutative subalgebra; its factors do not commute: $JY-YJ=\operatorname{diag}(1,-1)$. \tier{P} \tier{N}
+in $M_2(\Q)$, a maximal commutative subalgebra; its factors do not commute: $JY-YJ=\operatorname{diag}(1,-1)$. \tier{P} \witness[\testref{test\_the\_step\_algebra\_of\_the\_fibonacci\_matrix}]{N}
 \end{proposicion}
 \begin{proof}
 Cayley--Hamilton for $x^2-x-1$ and induction. Since $F$ has distinct eigenvalues $\gold,-\gold^{-1}$, its centralizer in $M_2(\Q)$
@@ -501,8 +501,8 @@ contains the noncommutative torus $A_{1/\gold}$.
 continuous field $\theta\mapsto A_\theta$; and
 $\lvert e^{2\pi i\theta_\sigma}-e^{2\pi i/\gold}\rvert\,\gold^{2\sigma}\longrightarrow 2\pi\sqrt5\,\gold^{-8}=0.299064\ldots$
 \end{enumerate}
-\tier{P} \tier{N} ($0.299199,\ 0.299067,\ 0.299064,\ 0.299064$ for
-$\sigma=4,8,12,16$).
+{\sloppy \leavevmode \tier{P} \witness[\testref{test\_the\_ring\_defect\_converges\_to\_the\_printed\_limit}]{N} ($0.299199,\ 0.299067,\ 0.299064,\ 0.299064$ for
+$\sigma=4,8,12,16$).\par}
 \end{proposicion}
 \begin{proof}
 (1) By (D3) the word closes after $q$ letters and $\theta_\sigma=F_{\sigma+3}/q$ is in lowest terms (Lemma~\ref{lem:cassini}).
@@ -538,7 +538,7 @@ eigenvalues of $F$ raised to the power $s$, the same as that of the defect in Pr
 \item The foliation of $T^2$ by lines parallel to $(\gold,1)$ has dense leaves, and its leaf space is $\R/(\Z+\gold\Z)$, the
 quotient of Prop.~\ref{p:lugares}. The noncommutative limit of the rings is the unstable foliation of the step of the string.
 \end{enumerate}
-\tier{P} \tier{N} ($s=4,8,12,16$: $0.617998,\ 0.618034,\ 0.618034,\ 0.618034$).
+{\sloppy \leavevmode \tier{P} \witness[\testref{test\_the\_ring\_direction\_converges\_to\_the\_unstable\_line}]{N} ($s=4,8,12,16$: $0.617998,\ 0.618034,\ 0.618034,\ 0.618034$).\par}
 \end{proposicion}
 \begin{proof}
 (1) By induction, $F(F_{s+1},F_s)=(F_{s+2},F_{s+1})$.
@@ -551,7 +551,7 @@ $\R/(\Z+\gold\Z)$.
 
 \begin{proposicion}[The closures of the step: periodic orbits]\label{p1c}
 The points of $T^2$ fixed by $F^p$ are torsion points, and there are $\lvert\det(F^p-I)\rvert=\lvert\Nm(\gold^p-1)\rvert=\lvert L_p-1-(-1)^p\rvert$ of
-them: $1,1,4,5,11,16$ for $p=1,\dots,6$. Each orbit is a finite set: a commutative closure. \tier{P} \tier{N}
+them: $1,1,4,5,11,16$ for $p=1,\dots,6$. Each orbit is a finite set: a commutative closure. \tier{P} \witness[\testref{test\_the\_periodic\_orbits\_are\_the\_phi\_norms}]{N}
 \end{proposicion}
 \begin{proof}
 $F^px\equiv x$ is equivalent to $(F^p-I)x\in\Z^2$, whose solutions modulo $\Z^2$ are $\lvert\det(F^p-I)\rvert$ rational points. The
@@ -572,7 +572,7 @@ For a segment of length $z$, $\operatorname{vol}\Sym^k([0,z])=z^k/k!$. At $\sigm
 \sum_{k\ge0}\operatorname{vol}\Sym^k=e^{1/\gold},\qquad K_k=\kappa_0-\log\operatorname{vol}\Sym^k .
 \]
 If the segment is closed into the ring, $\Sym^k(S^1)\to S^1$, $\{x_i\}\mapsto\sum x_i$, is a bundle with fiber the simplex $\Delta^{k-1}$
-whose monodromy cyclically permutes its $k$ vertices (Morton 1967). \tier{P} \tier{N} (Monte Carlo $k=2,3,4$).
+whose monodromy cyclically permutes its $k$ vertices (Morton 1967). \tier{P} \witness[\testref{test\_log\_factorial\_is\_the\_monte\_carlo\_volume}]{N} (Monte Carlo $k=2,3,4$).
 \end{proposicion}
 \begin{proof}
 $[0,z]^k$ has volume $z^k$ and $S_k$ divides it into $k!$ congruent chambers; $\Sym^k$ is one of them. The sum is the
@@ -596,7 +596,7 @@ K_{k+1}-K_k=\log\frac{k+1}{z},
 \]
 negative while $k+1<z$ (the ball gains volume as the dimension rises) and positive afterwards (the curse of dimensionality). At
 level $\sigma$, with $z=z(\sigma)$, the dimension of maximal volume, where $K_k(\sigma)$ is minimal, is $k^{*}=\lfloor\gold^{\sigma}\rfloor$, and it grows without
-bound with the level. \witness[floor\_phi\_pow\_formula]{P} \tier{N} ($V_{2k}=\gold^{-k}/k!$ exact; $k^{*}=1,2,4,6,11,17,29,46,76,122,199,\dots$ for $\sigma=1,2,\dots$).
+bound with the level. \witness[floor\_phi\_pow\_formula]{P} \witness[\testref{test\_the\_ball\_volumes\_and\_the\_typical\_dimension}]{N} ($V_{2k}=\gold^{-k}/k!$ exact; $k^{*}=1,2,4,6,11,17,29,46,76,122,199,\dots$ for $\sigma=1,2,\dots$).
 \end{proposicion}
 \begin{proof}
 $V_n(r)=\pi^{n/2}r^n/\Gamma(\tfrac n2+1)$, and for $n=2k$ it is $(\pi r^2)^k/k!$. The ratio of two consecutive terms is $z/(k+1)$.
@@ -614,7 +614,7 @@ In the half-plane, the horocycles $t=\gold^{-\sigma}$ lie at distance $\log\gold
 $\mathsf n(c)=\bigl(\begin{smallmatrix}1&c\\0&1\end{smallmatrix}\bigr)$, $\mathsf a(\gold)\mathsf n(c)\mathsf a(\gold)^{-1}=\mathsf n(\gold c)$: dilation and
 translation are each abelian and their commutator is a rescaling by $\gold$. $S$ takes the line $\operatorname{Im}z=t$ to the circle
 tangent to the boundary at $0$ with diameter $1/t$, $\langle T,S\rangle=SL(2,\Z)$ is not solvable, and $\Cat=TS^{-1}T^{-1}S$ is a commutator.
-\tier{P} \tier{N}
+\tier{P} \witness[\testref{test\_the\_half\_plane\_inversion\_bound}]{N}
 \end{proposicion}
 \begin{proof}
 On the vertical geodesic the distance between heights $y_1<y_2$ is $\log(y_2/y_1)$. The commutator is a direct computation.
@@ -631,7 +631,7 @@ with two cone points, of orders $2$ and $3$, and one cusp, of area $\pi/3$. An e
 it is the bit that is preserved; a hyperbolic one fixes no point of $H^2$ and translates along the geodesic between its two fixed points on the boundary,
 stretching by its eigenvalue ($\Cat$ by $\gold^2$): it is the string. For an optical system with an $ABCD$ matrix of determinant $1$ this is the
 stability condition, $\lvert A+D\rvert<2$ (Kogelnik--Li): the square and hexagonal systems of (D9)(ii) are stable and that of $\Cat$ is not (Serre; Gauss--Bonnet; Kogelnik--Li). \tier{P}
-\tier{N}
+\witness[\testref{test\_the\_cusp\_orbifold\_relations}, \testref{test\_the\_three\_generators\_by\_trace}]{N}
 \end{proposicion}
 \begin{proof}
 $S^2=-I$ and $(ST)^3=-I$ (computed); the free-product decomposition is that of the Serre tree of (D9)(ii). The characteristic polynomial is
@@ -660,7 +660,7 @@ unimodular of signature $(4,2)$, of signature $(2,1)$ at each real place: at eac
 step $\delta$ is an integral isometry that translates by $\log\gold$ toward the cusp, the distance between the horocycles of
 Prop.~\ref{p5a} and the Busemann increment of Prop.~\ref{p6}. The horosphere at each place is a line, and the translations of
 the cusp, $\Z[\gold]$, form a lattice in the product of the two lines and a dense subgroup of each
-(Prop.~\ref{p:lugares}; Hilbert cusps). \tier{P} \tier{N} (Gram $\bigl(\begin{smallmatrix}1&1\\1&2\end{smallmatrix}\bigr)$;
+(Prop.~\ref{p:lugares}; Hilbert cusps). \tier{P} \witness[\testref{test\_the\_line\_throat\_is\_unimodular\_of\_signature\_four\_two}]{N} (Gram $\bigl(\begin{smallmatrix}1&1\\1&2\end{smallmatrix}\bigr)$;
 total determinant $1$; signature $(4,2)$).
 \end{proposicion}
 \begin{proof}
@@ -675,7 +675,7 @@ $\ell\in\Z[\gold]$, and Prop.~\ref{p:lugares} gives the lattice and the density.
 \begin{proposicion}[The pentagon is the third elliptic point]\label{p:elipticos}
 $SL(2,\Z[\gold])$, which acts on the plane $H^2$ of each real place through $\iota_1$ and $\iota_2$, contains the elliptic elements
 $\bigl(\begin{smallmatrix}t&-1\\1&0\end{smallmatrix}\bigr)$ with $t=0,1,\gold$, of orders $2$, $3$ and $5$ in $PSL$. Besides the two bits of 2D, the
-pentagon is an elliptic point of the golden throat (Hilbert modular group of $\Q(\sqrt5)$). \tier{P} \tier{N}
+pentagon is an elliptic point of the golden throat (Hilbert modular group of $\Q(\sqrt5)$). \tier{P} \witness[\testref{test\_the\_three\_elliptic\_orders\_of\_the\_golden\_throat}]{N}
 \end{proposicion}
 \begin{proof}
 The polynomial is $x^2-tx+1$, with roots $e^{\pm i\pi/2}$, $e^{\pm i\pi/3}$ and $e^{\pm i\pi/5}$, because $2\cos(\pi/5)=\gold$; at the second place $t=\gold$ goes to
@@ -714,7 +714,7 @@ going up a level, the typical dimension of the state is multiplied by $\gold$.
 \item For fixed $k$, $K_{k+1}(\sigma)-K_k(\sigma)=-\sigma\log\gold+\log(k+1)$: the level enters $K$ as a multiple of $\log\gold$, the translation of $\delta$
 (Cor.~\ref{cor:K}), and the quantum as the logarithm of what is forgotten.
 \end{enumerate}
-\leavevmode\witness[poisson\_mode\_values, poisson\_mode\_bracket]{P} \tier{N} (\texttt{rho\_k\_e8})
+{\sloppy \leavevmode\witness[poisson\_mode\_values, poisson\_mode\_bracket]{P} \witness[\testref{test\_the\_equation\_state\_is\_poisson\_of\_mean\_inverse\_phi}, \testref{test\_the\_k\_operator\_is\_poisson\_with\_the\_computed\_mode}]{N} (\texttt{rho\_k\_e8})\par}
 \end{proposicion}
 \begin{proof}
 $\sum_k e^{-\gold^\sigma}\gold^{\sigma k}/k!=1$ is the exponential series, and $-\log\bigl(e^{-\gold^\sigma}\gold^{\sigma k}/k!\bigr)=K_k(\sigma)$. (1) The coherent state
@@ -728,7 +728,7 @@ an integer for $\sigma\neq0$), and the Poisson mean is its parameter. (3) Direct
 \begin{proposicion}[The string of rank $2$: $H_2\to A_4$]\label{p:2d}
 The $10$ roots $\pm\zeta_5^j$ of $H_2$ live on $S^1$ and generate $\Z[\zeta_5]$, a $\Z[\gold]$-module of rank $2$. With the form
 $\operatorname{Tr}(\tfrac{2\gold}{\sqrt5}\operatorname{Re}\langle x,y\rangle)$ it is the lattice $A_4$ (even, determinant $5$, $20$ roots: those of $H_2$ and their
-multiples by $\gold^{-1}$); folding $A_4\to H_2$). \tier{P} \tier{N}
+multiples by $\gold^{-1}$); folding $A_4\to H_2$). \tier{P} \witness[\testref{test\_the\_first\_three\_strings\_carry\_their\_root\_lattices}]{N}
 \end{proposicion}
 \begin{proof}
 The Gram matrix is integral and even, of determinant $5$, and there are $20$ vectors of norm $2$ (computed). An even lattice of rank $4$
@@ -764,7 +764,7 @@ produces the string of the pentagon}.
 hexagonal ball of radius $3$ in $\Z[\omega]$, $3\cdot4^2-3\cdot4+1$ nodes, which is the number of shadows of $\{0,\dots,3\}^3$ along the diagonal (D9)(i); the radius $1.9$ is a
 convention of the \emph{Palace} drawing, and the counts are exact.
 \end{enumerate}
-\leavevmode\witness[hex\_ball\_37]{P} \tier{N}
+\leavevmode\witness[hex\_ball\_37]{P} \witness[\testref{test\_the\_layer\_counts\_and\_the\_hexagonal\_ball}]{N}
 \end{proposicion}
 \begin{proof}
 (1) $\Z[\zeta_k]$ is a $\Z$-module of rank $[\Q(\zeta_k):\Q]$ that spans $\C$; a discrete subgroup of $\R^2$ has rank at most $2$, and for rank $2$ the
@@ -797,13 +797,13 @@ triangle and the measurement through the hexagonal face give the same number.
 \item $e^{i\varepsilon_0M}=-1$ is the eigenvalue of $S^2=(ST)^3=-I$ of Prop.~\ref{p:orbifold}: the half turn of the monodromy is the center by which
 $SL(2,\Z)$ is divided, the same at the square point and at the triangular one.
 \end{enumerate}
-\tier{P} \tier{N}
+\tier{P} \witness[\testref{test\_the\_six\_sqrt3\_factor}]{N}
 \end{proposicion}
 \begin{proof}
 (1) is CW6. (2) $\lvert\tfrac12-\tfrac12\omega\rvert=\tfrac12\lvert1-\omega\rvert=\tfrac{\sqrt3}{2}$ and $\operatorname{Im}\omega=\tfrac{\sqrt3}2$; the triangle with
 vertices $\tfrac12\omega^k$ is equilateral, with angle $\pi/3$, and $\tan(\pi/6)=1/\sqrt3$. (3) $d^2/\lVert v\rVert=9\cdot2/\sqrt3=6\sqrt3$; the regular hexagon of
 side $s$ has area $\tfrac{3\sqrt3}2s^2$, which for $s=2$ is $6\sqrt3$, and the covolume of $\Z[\omega]$ is $\sqrt3/2$. (4) $\varepsilon_0M=\pi$; $S^2=-I$ and
-$(ST)^3=-I$ (Prop.~\ref{p:orbifold}). All verified numerically \tier{N}.
+$(ST)^3=-I$ (Prop.~\ref{p:orbifold}). All verified numerically \witness[\testref{test\_the\_six\_sqrt3\_factor}]{N}.
 \end{proof}
 
 \begin{figure}[!htbp]\centering
@@ -827,7 +827,7 @@ $\operatorname{sgn}(k\text{-cycle})=(-1)^{k-1}=\det F^{\,k-1}$.
 \item The tower of the \emph{Palace}, the mapping torus of $F$ on $T^2$, is a nonorientable $3$-manifold; that of
 $\Cat=F^2$ is orientable (orientability of a mapping torus).
 \end{enumerate}
-\tier{P} \tier{N} ($k=1,\dots,8$).
+\tier{P} \witness[\testref{test\_symmetric\_power\_orientation\_is\_the\_cycle\_sign}]{N} ($k=1,\dots,8$).
 \end{proposicion}
 \begin{proof}
 By Prop.~\ref{p7}, $\Sym^k(S^1)$ is the mapping torus of the cyclic permutation $c$ of the vertices of $\Delta^{k-1}$, and a mapping torus
@@ -843,7 +843,7 @@ exactly $k-1$ T-dualities, and its sign is $(\det J)^{k-1}=\det F^{\,k-1}$. \tie
 \begin{proposicion}[The string of rank $3$: $H_3\to D_6$]\label{p:3d}
 The $30$ roots of $H_3$ (permutations of $(\pm1,0,0)$ and even permutations of $\tfrac12(\pm1,\pm\gold,\pm\gold^{-1})$) live on $S^2$ and
 generate a $\Z[\gold]$-module of rank $3$. With the form $\operatorname{Tr}(\tfrac{2\gold}{\sqrt5}\langle x,y\rangle)$ it is the lattice $D_6$ (even,
-determinant $4$, $60$ roots: those of $H_3$ and their multiples by $\gold^{-1}$); folding $D_6\to H_3$). \tier{P} \tier{N}
+determinant $4$, $60$ roots: those of $H_3$ and their multiples by $\gold^{-1}$); folding $D_6\to H_3$). \tier{P} \witness[\testref{test\_the\_first\_three\_strings\_carry\_their\_root\_lattices}]{N}
 \end{proposicion}
 \begin{proof}
 The Gram matrix is integral and even, of determinant $4$, with $60$ vectors of norm $2$ (computed). An even lattice of rank $6$ with
@@ -874,7 +874,7 @@ Let $\pi_H(z_1,z_2)=(\lvert z_1\rvert^2-\lvert z_2\rvert^2,\,2z_1\bar z_2)$ and 
 and $T_{-n}$ is $T_n$ with $a$ and $b$ exchanged: the exchange $(z_1,z_2)\mapsto(z_2,z_1)$, which is the $J$ of (D2) on $\C^2$, takes the parallel at height $\eta$ to
 that at height $-\eta$ and level $n$ to $-n$. $T_0$ is the Clifford torus, of area $4\pi^2/L_0=2\pi^2$; $T_{\pm1}$ has area $4\pi^2/3$, with $3=\operatorname{tr}\Cat=L_2$,
 and $\Cat$ reduced modulo $2$ has order $3$, conjugate in $SL(2,\mathbb F_2)\cong S_3$ to the image of $ST$, the triangular bit of Prop.~\ref{p:orbifold};
-$3=\gold^2+\gold^{-2}$ is also the degree of the tree of $\Q_2$ in the \emph{Palace} (Prop.~\emph{r3-padic}). \witness[cat\_mod2\_order3, lucas\_even]{P} \tier{N} ($n=-2,\dots,4$).
+$3=\gold^2+\gold^{-2}$ is also the degree of the tree of $\Q_2$ in the \emph{Palace} (Prop.~\emph{r3-padic}). \witness[cat\_mod2\_order3, lucas\_even]{P} \witness[\testref{test\_the\_hopf\_torus\_ratio\_and\_area}]{N} ($n=-2,\dots,4$).
 \end{proposicion}
 \begin{proof}
 On $S^3$, $a^2+b^2=1$ and $a^2-b^2=\eta$; with $\eta=\tanh(2n\log\gold)$, $a^2=\gold^{2n}/L_{2n}$ and $b^2=\gold^{-2n}/L_{2n}$. The area of the
@@ -901,7 +901,7 @@ logarithm of $\operatorname{tr}\Cat^{\,n}$. The area of the torus is $\operatorn
 of $x\mapsto1-x$ in Prop.~\ref{p:lugares}; its entropy is $\log2$ and $K_0=\log2\,\sigma_0$.
 \end{enumerate}
 As in Prop.~\ref{p:rho}, $\rho=e^{-K}$ and the level enters $K$ as a multiple of the translation length $\log\gold$ of $\delta$: there in the terms, here in the
-$\sigma_3$ component. \tier{P} \tier{N} (\texttt{rho\_k\_e8})
+$\sigma_3$ component. \tier{P} \witness[\testref{test\_the\_level\_state\_on\_the\_torus}]{N} (\texttt{rho\_k\_e8})
 \end{proposicion}
 \begin{proof}
 With $\lvert z_1\rvert^2+\lvert z_2\rvert^2=1$, $\lvert z\rangle\langle z\rvert$ has diagonal $(\lvert z_1\rvert^2,\lvert z_2\rvert^2)=\tfrac12(1\pm h)$ and off-diagonal entry $z_1\bar z_2=\tfrac12w$; averaging over $\alpha,\beta$ cancels $z_1\bar z_2$. By Prop.~\ref{p3}, $a^2=\gold^{2n}/L_{2n}$ and $b^2=\gold^{-2n}/L_{2n}$, so $a^2-b^2=\tanh\eta_n$ and
@@ -922,7 +922,7 @@ K(\sigma_+)\otimes1+1\otimes K(\sigma_-)=\bigl(\gold^{\sigma}L_{2n}-\sigma\log\g
 whose $\sigma_3$ component is that of $K_n$.
 \end{enumerate}
 Thus the two $K$'s are one: the $K$ of the terms in each mode, and the $K_n$ of the sphere in the one-quantum sector; the level difference between the modes, $4n$, is
-the rapidity $2\eta_n/\log\gold$. \witness[two\_mode\_levels]{P} \tier{N} (\texttt{rho\_k\_e8})
+the rapidity $2\eta_n/\log\gold$. \witness[two\_mode\_levels]{P} \witness[\testref{test\_the\_two\_mode\_weights\_reduce\_to\_the\_level\_state}]{N} (\texttt{rho\_k\_e8})
 \end{proposicion}
 \begin{proof}
 (1) The dephasing of a product by the torus $(e^{i\alpha},e^{i\beta})$ is the product of the dephasings (Prop.~\ref{p:rho}(1)), and the $\log$ of a tensor product is the sum.
@@ -935,7 +935,7 @@ $\gold^{\sigma_+}+\gold^{\sigma_-}-\sigma_\pm\log\gold$, with $\gold^{\sigma_+}+
 Let $q=F_{\sigma+4}$ and $p=F_{\sigma+3}$. On $T_n$, the curve $\gamma_\sigma(t)=\bigl(a\,e^{2\pi i q t},\ b\,e^{2\pi i p t}\bigr)$, $t\in[0,1]$,
 is the suspension of the rotation by $\theta_\sigma$, its coding is the word of the ring, and it is the torus knot $T(F_{\sigma+4},F_{\sigma+3})$.
 The knot type does not depend on $n$; with $\sigma=2n$ the curve is that of the ring of the same level as the torus. As $\sigma\to\infty$ the curves tend to the irrational, dense leaf, whose leaf space is that of Prop.~\ref{p1b}(3) (Rolfsen; Kronecker).
-\tier{P} \tier{N} (words for $\sigma=0,\dots,7$).
+\tier{P} \witness[\testref{test\_the\_ring\_word\_is\_the\_mechanical\_word}]{N} (words for $\sigma=0,\dots,7$).
 \end{proposicion}
 \begin{proof}
 The curve closes at $t=1$ and is simple because $\gcd(q,p)=1$ (Lemma~\ref{lem:cassini}). Cutting at $\arg z_1\in2\pi\Z$, the $q$ steps advance
@@ -962,7 +962,7 @@ $S^3$. With $Q(x)=\operatorname{Tr}\bigl(\tfrac{2\gold}{\sqrt5}\,\nu(x)\bigr)$, 
 \item multiplication by $\gold$ preserves $\mathcal I$, with determinant $1$, trace $4$ and eigenvalues $\gold$ and $-\gold^{-1}$ (four
 times each): a hyperbolic automorphism of the 8-torus, which is not an isometry of $Q$ (uniqueness of $E_8$; Conway--Sloane; Elser--Sloane).
 \end{enumerate}
-\tier{P} \tier{N}
+{\sloppy \leavevmode \tier{P} \witness[\testref{test\_e8\_is\_the\_icosian\_lattice\_with\_240\_roots}, \testref{test\_multiplication\_by\_phi\_preserves\_the\_icosian\_ring}]{N}\par}
 \end{proposicion}
 \begin{proof}
 (1) $\mathcal I$ is a free $\Z[\gold]$-module of rank $4$. The form with $c=1$ has determinant $625/256$ (computed); multiplying by
@@ -978,7 +978,7 @@ square bit) its polynomial is $\Phi_{20}$; with $u$ of order $5$ and $v$ of orde
 order $3$, $\Phi_{30}$, the polynomial of the Coxeter element of $E_8$; with $u$ of order $4$ and $v$ of order $6$, without $\gold$, $\Phi_{12}^2$. Thus $E_8$ is a
 module over $\Z[\zeta_{20}]$, $\Z[\zeta_{15}]$ and $\Z[\zeta_{30}]$, of degree $8$, whose fields ramify at $\{2,5\}$, $\{3,5\}$ and $\{2,3,5\}$; and without the
 pentagon the two bits only reach degree $4$. If $A$ is the isometry with $\Phi_{20}$, the step of the string is $\mu=-(A^4+A^{16})$: the string lives inside
-the symmetry $\zeta_{20}$ (Coxeter number of $E_8$; cyclotomic ramification). \tier{P} \tier{N}
+the symmetry $\zeta_{20}$ (Coxeter number of $E_8$; cyclotomic ramification). \tier{P} \witness[\testref{test\_the\_four\_cyclotomic\_actions\_are\_isometries}, \testref{test\_the\_step\_is\_a\_polynomial\_in\_the\_order\_twenty\_isometry}, \testref{test\_the\_three\_cyclotomic\_fields\_ramify\_where\_the\_level\_divides}]{N}
 \end{proposicion}
 \begin{proof}
 If $u,v$ are units of $\mathcal I$, $x\mapsto uxv$ preserves $\mathcal I$ and $\nu$, and hence $Q$. The polynomials are computed; since $\Phi_{20}$ is
@@ -1011,7 +1011,7 @@ of the dodecahedron. This is the part of Prop.~\ref{p:e8ciclo} that does not use
 \item (McKay) The irreducible representations of the group of the $120$ units have dimensions $1,2,3,4,5,6,4,2,3$, with $\sum\dim^2=120$, and the graph joining $\chi_i$ to
 $\chi_j$ when $\chi_j$ occurs in $V\otimes\chi_i$ ($V$ the one of dimension $2$) is the affine Dynkin diagram of $E_8$.
 \end{enumerate}
-\leavevmode\witness[e8\_fibres, five\_cubes, icosa\_euler, mckay\_sum\_squares, mckay\_eigen, mckay\_symmetric]{P} \tier{N} (\texttt{icosaedro\_e8\_monstruo})
+\leavevmode\witness[e8\_fibres, five\_cubes, icosa\_euler, mckay\_sum\_squares, mckay\_eigen, mckay\_symmetric]{P} \witness[\testref{test\_the\_hurwitz\_units\_and\_the\_cube\_orbit}, \testref{test\_the\_mckay\_graph\_is\_the\_affine\_e8\_diagram}]{N} (\texttt{icosaedro\_e8\_monstruo})
 \end{proposicion}
 \begin{proof}
 (1)--(3) are computed on the $120$ units. In (2), $\overline{gx}\,n\,gx=\bar x\,\bar g n g\,x=\bar x\,n\,x$ because $g$ commutes with its axis, and the product is
@@ -1056,7 +1056,7 @@ exponent, there is no invariant of degree $4$ other than $(\operatorname{tr}X^2)
 This is the identity with which Costello and Paquette cancel, with an axion, the anomaly of self-dual gauge theory on twistor space, on which it depends
 whether its celestial chiral algebra is associative; $\mathfrak e_8$ is among the gauge groups that satisfy it.
 \end{enumerate}
-{\sloppy \leavevmode\witness[e8\_exponents\_units30, shadow\_pairs\_exponents, no\_degree\_four, lambda\_e8\_sq]{P} \tier{N} (\texttt{diamante\_e8})\par}
+{\sloppy \leavevmode\witness[e8\_exponents\_units30, shadow\_pairs\_exponents, no\_degree\_four, lambda\_e8\_sq]{P} \witness[\testref{test\_the\_exponents\_are\_the\_units\_modulo\_thirty}, \testref{test\_the\_degrees\_skip\_four\_and\_the\_roots\_are\_integral}]{N} (\texttt{diamante\_e8})\par}
 \end{proposicion}
 \begin{proof}
 (1) With $\mathbb H=\C\oplus j\C$, left multiplication by $e^{i\theta}$ acts by $e^{i\theta}$ on $\C$ and by $e^{-i\theta}$ on $j\C$, and right multiplication by
@@ -1081,7 +1081,7 @@ $\Sym^k$ (Prop.~\ref{p7}) and does not depend on the lattice.
 \item \emph{What $E_8$ preserves} is the finite part: the order $30$ of the Coxeter element, its exponents and the identity $\operatorname{Tr}_{\mathrm{ad}}X^4=36\,(\operatorname{tr}X^2)^2$
 (Prop.~\ref{p:diamante}). The datum missing to obtain $K$ is the action of $\gold$, that is, the string.
 \end{enumerate}
-\leavevmode\witness[weyl\_e8\_order]{P} \tier{N} (\texttt{rho\_k\_e8})
+\leavevmode\witness[weyl\_e8\_order]{P} \witness[\testref{test\_multiplication\_by\_phi\_is\_not\_an\_isometry\_of\_e8}]{N} (\texttt{rho\_k\_e8})
 \end{corolario}
 \begin{proof}
 (1) is the sum of the cited propositions. (2) If $gQg^{\mathsf T}=Q$ with $Q\succ0$, then $Q^{-1/2}gQ^{1/2}$ is orthogonal. Multiplication by $\gold$ has
@@ -1125,7 +1125,7 @@ and the imaginary units of $\mathbb H'$ and of $\mathbb H'e_{111}$ on the two tr
 an even unimodular lattice of rank $8$: the $E_8$ of Prop.~\ref{p11}, by uniqueness, and that of the Cayley integers of the octonions.
 \end{enumerate}
 The same parity of the cube separates, in dimension $2$, the corners of the diamond; in $3$, the stella octangula; in the octonions, $\mathbb H$ and its coset; and in $8$, the
-half-cube of $E_8$ (Artin; uniqueness of $E_8$; Conway--Smith). \witness[diamond\_corners\_parity, hex\_growth, fano\_seven, half\_cube\_128]{P} \tier{N} (\texttt{diamante\_e8})
+half-cube of $E_8$ (Artin; uniqueness of $E_8$; Conway--Smith). \witness[diamond\_corners\_parity, hex\_growth, fano\_seven, half\_cube\_128]{P} \witness[\testref{test\_the\_fano\_plane\_of\_the\_even\_subgroups}, \testref{test\_the\_root\_system\_splits\_into\_half\_cube\_and\_pairs}]{N} (\texttt{diamante\_e8})
 \end{proposicion}
 \begin{proof}
 (1) This is Prop.~\ref{p:diamante}(1) with $(m,\bar m)$ in $\{\pm\tfrac s2\}^2$. The sphere with center $(1,1,1)$ and radius $\sqrt3$ passes through the $8$ vertices of $\{0,2\}^3$ and through $O=0$,
@@ -1186,7 +1186,7 @@ isometry that translates by $\log\gold$.
 step is not a symmetry: multiplication by $\gold$ is not an isometry of $E_8$, and in a discrete group of finite covolume the
 stabilizer of a cusp has no loxodromic elements (Conway; Dirichlet).
 \end{enumerate}
-\tier{P} \tier{N}
+\tier{P} \witness[\testref{test\_the\_e8\_throat\_is\_even\_unimodular\_of\_signature\_ten\_two}]{N}
 \end{proposicion}
 \begin{proof}
 (1) The form on $U$ is even and unimodular because $\tfrac{\gold}{\sqrt5}$ generates the inverse different; the sum with $\mathcal I$ inherits evenness and
@@ -1203,7 +1203,7 @@ $SL(2,\mathbb H)/Sp(2)$, and in it $\iota_1$ embeds the icosians as a dense subg
 \begin{proposicion}[The triangular bit fixes a point of the throat]\label{p:punto}
 Let $\omega$ be an icosian unit of order $3$. $x\mapsto\omega x$ fixes no nonzero vector of $E_8$; extended by the identity on $U$ it is an integral isometry of the
 throat of Prop.~\ref{p13a} that commutes with $\delta$ and whose fixed set, at each place, is the geodesic of $U$: it cuts each horosphere $\R^4$ in a single point, and $\delta$
-runs through those points with step $\log\gold$. The orbits of $\omega$ on the roots are the $40$ hexagons of Prop.~\ref{p:ico}(2). \witness[omega\_no\_fixed, omega\_order\_three]{P} \tier{N}
+runs through those points with step $\log\gold$. The orbits of $\omega$ on the roots are the $40$ hexagons of Prop.~\ref{p:ico}(2). \witness[omega\_no\_fixed, omega\_order\_three]{P} \witness[\testref{test\_the\_three\_hopf\_fibres\_fibration\_of\_the\_roots}]{N}
 \end{proposicion}
 \begin{proof}
 At each place the eigenvalues of $x\mapsto\omega x$ are $e^{\pm2\pi i/3}$, twice each, and $\det(\omega-1)=9$ (computed). The fixed subspace of the extension is
@@ -1221,7 +1221,7 @@ null rays of $M_j$, is a celestial sphere: its isometry group is $SO^+(3,1)$, th
 angle of its plane: in the stereographic coordinate with $f$ at $0$ and $e$ at $\infty$, $z\mapsto \exp(2\pi i\,n_j/30)\,z$, with $n_j$ the exponent of its plane in Prop.~\ref{p:diamante}(2).
 \item At $\iota_2$, $P_1$, rotated by $\tfrac{2\pi}{30}$, is the Coxeter plane of $E_8$: the $240$ roots project onto it in eight rings of $30$.
 \end{enumerate}
-\leavevmode\witness[minkowski\_signature, coxeter\_rings]{P} \tier{N} (\texttt{diamante\_e8})
+{\sloppy \leavevmode\witness[minkowski\_signature, coxeter\_rings]{P} \witness[\testref{test\_the\_coxeter\_plane\_lies\_in\_one\_place\_and\_projects\_in\_eight\_rings}]{N} (\texttt{diamante\_e8})\par}
 \end{proposicion}
 \begin{proof}
 $\Phi\oplus1$ preserves the form and fixes $U$; it commutes with $\delta$, which acts only on $U$; $\Phi$ fixes no nonzero vectors of $\mathcal I$ (Prop.~\ref{p:diamante}(3)), so its
@@ -1239,7 +1239,7 @@ and $SO(5,1)$ with the inversion $S$ is the ambient group.
 \begin{proposicion}[Corners for $n=5$: self-duality]\label{p9}
 The following are equivalent: (a) $n=5$; (b) $\rin\,\rout=1$; (c) $\rout^2=\rout+1$, that is, $\rout=\gold$ and $\rin=\gold^{-1}=z(-1)$; (d)
 $\lambda_n=\gold^2$, the largest eigenvalue of $\Cat$. Moreover, $5$ is the discriminant of $x^2-x-1$, and the balls of Prop.~\ref{p9v} have
-disk area $\pi r^2=z(-1)=\rin(5)$. \tier{P} \tier{N}
+disk area $\pi r^2=z(-1)=\rin(5)$. \witness[phi\_sq]{P} \witness[\testref{test\_the\_corner\_product\_is\_one\_only\_at\_five}]{N}
 \end{proposicion}
 \begin{proof}
 By Lemma~\ref{lem:esquinas}, $\rout-\rin=1$, so (b) is equivalent to $\rout(\rout-1)=1$, which is (c); $\rout=\gold$ is equivalent to
@@ -1251,7 +1251,7 @@ last statement is Lemma~\ref{lem:nivel}.
 If $n$ is not a square, $\lambda_n$ is a unit if and only if $n\in\{2,3,5\}$; if $n=m^2$, $\lambda_n$ is rational, an integer only for $n=4,9$, and
 never a unit. \emph{With respect to the string:} a real number $\lambda>1$ is the stretch factor of a hyperbolic automorphism of $T^2$ if and only if it is
 a quadratic unit; hence only for $n=2,3,5$ does the string compactify into a torus with the step of the corners, and for $n=5$ that step is
-$\Cat$. \witness[corners\_unit\_only\_235]{P} \tier{N} (up to $n=2000$).
+$\Cat$. \witness[corners\_unit\_only\_235]{P} \witness[\testref{test\_the\_corner\_ratio\_is\_a\_unit\_only\_at\_two\_three\_five}]{N} (up to $n=2000$).
 \end{proposicion}
 \begin{proof}
 By Lemma~\ref{lem:esquinas}, $\lambda_n$ has norm $1$ and trace $2+4/(n-1)$; with norm $1$, it is a unit if and only if the trace is an integer,
@@ -1279,7 +1279,7 @@ modulo $5$ has order $20=4\cdot5$: the $4$ of the square bit and the $5$ of the 
 the symmetry $\zeta_{20}$ of $E_8$, pentagon times square bit (Prop.~\ref{p:e8ciclo}).
 \end{enumerate}
 Thus the throat, whose group is generated by $T$ and $S$ (Prop.~\ref{p:orbifold}), is read on the icosahedron; the icosahedron, on $P^1(\mathbb F_5)$; and $\mathbb F_5$ is $\Z[\gold]$ reduced at its
-ramified prime, the ring of the line of Prop.~\ref{p:1d}: the chain from 1D to 5D closes. \witness[gamma5\_width, three\_sq\_neg\_one, fib\_mod5\_order20, phi\_root, phi\_is\_half, double\_root, psl2\_f5\_order, cat\_order\_five, cat\_fixes\_phi]{P} \tier{N}
+ramified prime, the ring of the line of Prop.~\ref{p:1d}: the chain from 1D to 5D closes. \witness[gamma5\_width, three\_sq\_neg\_one, fib\_mod5\_order20, phi\_root, phi\_is\_half, double\_root, psl2\_f5\_order, cat\_order\_five, cat\_fixes\_phi]{P} \witness[\testref{test\_phi\_mod\_five\_is\_the\_fixed\_point\_of\_the\_cusp}, \testref{test\_the\_two\_generators\_make\_the\_icosahedral\_group}]{N}
 \end{proposicion}
 \begin{proof}
 (1) $\sqrt5=2\gold-1$, so $\gold\equiv\tfrac12\equiv3$; $x^2-x-1\equiv(x-3)^2$. (2) and (3) are computed (\texttt{icosaedro\_e8\_monstruo}, \texttt{fig22}); the isomorphism with $A_5$ is
@@ -1325,7 +1325,7 @@ $0\le a<5c$, and for $\sigma=2,\dots,10$ the ring crosses $5,10,10,20,30,60,90,1
 \item since $\sum_{c\le N}\varphi(c)\sim3N^2/\pi^2$, the cusps crossed grow like $(6/\pi)\gold^\sigma$: a factor $\gold$ per level, the step of $K$ in
 Cor.~\ref{cor:K}. The ring, which closes at every level, winds ever more densely on the sphere.
 \end{enumerate}
-\leavevmode\witness[cusps\_per\_c, cusps\_crossed, cmax\_values\_lower, cmax\_values\_upper]{P} \tier{N} (\texttt{anillo\_densifica})
+{\sloppy \leavevmode\witness[cusps\_per\_c, cusps\_crossed, cmax\_values\_lower, cmax\_values\_upper]{P} \witness[\testref{test\_the\_crossed\_cusp\_counts\_match\_the\_printed\_row}, \testref{test\_the\_image\_reaches\_the\_printed\_number\_of\_vertices}]{N} (\texttt{anillo\_densifica})\par}
 \end{proposicion}
 \begin{figure}[p]\centering
 \includegraphics[width=1\textwidth]{fig26_compacta.png}
@@ -1353,7 +1353,7 @@ above (computed). (3) This is Mertens' estimate with $N^2\sim1/y_\sigma=2\pi\gol
 The central sphere touches the faces of the cube at $n=9$ and leaves it from $n=10$ on. For $n$ not a square let $d_n=(n-1)/\gcd(4,n-1)$: $\lambda_n$ is
 a unit of $\Z[1/d_n][\sqrt n]$ and its companion matrix lies in $SL_2(\Z[1/d_n])$, a hyperbolic automorphism of the solenoid
 $\bigl(\R\times\prod_{p\mid d_n}\Q_p\bigr)^2/\Z[1/d_n]^2$. $d_n=1$ only for $n=2,3,5$ (the torus); for $n=6,7,8,10,11,\dots$ the primes
-$5,3,7,3,5,\dots$ enter. The string of the corners closes in every dimension. \witness[corners\_unit\_only\_235]{P} \tier{N} ($n\le20$).
+$5,3,7,3,5,\dots$ enter. The string of the corners closes in every dimension. \witness[corners\_unit\_only\_235]{P} \witness[\testref{test\_the\_corner\_ratio\_is\_a\_unit\_only\_at\_two\_three\_five}]{N} ($n\le20$).
 \end{proposicion}
 \begin{proof}
 $(\sqrt9-1)/2=1$, half the side. The trace $2+4/(n-1)$ has denominator $d_n$ and the norm is $1$, so $x^2-\operatorname{tr}x+1$ has
@@ -1368,7 +1368,7 @@ another prime is $n=8$, which needs the $7$. Moreover, $\operatorname{tr}\lambda
 dimension and tends to the parabolic $T$ of the cusp. The primes for $n=6$ and $n=7$ are $d_6=5$, the conductor of $\Q(\sqrt5)$, and $d_7=3$, the arity. At each $p\mid d_n$
 the companion matrix acts on the Bruhat--Tits tree of $SL(2,\Q_p)$, in which the disks of $\Z_p$, the tree that the \emph{Palace} draws (Prop.~\emph{r3-padic}(1)),
 form a subtree (Serre); since $v_p(\operatorname{tr}\lambda_n)<0$, it is hyperbolic on that tree, with translation length $-2v_p(\operatorname{tr}\lambda_n)$, which equals
-$2$ or $4$ for $n\le26$: at each $p$-adic place the step of the corners stretches like the step $\delta$ in the throat. \witness[corners\_glued\_235]{P} \tier{N} ($n<70$)
+$2$ or $4$ for $n\le26$: at each $p$-adic place the step of the corners stretches like the step $\delta$ in the throat. \witness[corners\_glued\_235]{P} \witness[\testref{test\_the\_glued\_corners\_are\_exactly\_the\_smooth\_conductors}, \testref{test\_the\_corner\_trace\_stays\_hyperbolic\_and\_tends\_to\_two}]{N} ($n<70$)
 \end{proposicion}
 \begin{proof}
 Prop.~\ref{p17} and the factorization of $d_n$; the trace is that of Lemma~\ref{lem:esquinas}, and the classification by trace is that of Prop.~\ref{p:orbifold}. An element
@@ -1394,7 +1394,7 @@ An orthogonal sum of strings is a string; its form is totally positive and contr
 Let $\operatorname{tot}$ be Euler's totient function. A string has irreducible reflection symmetry of type $H$ only in the ranks $m\le4$, and a golden
 cyclotomic ring ($\Z[\zeta_N]$ with $5\mid N$ and $\operatorname{tot}(N)=2m$) only for $m\in\{2,4,8,10,12,\dots\}$: $N=5,10$; $15,20,30$; $40,60$; $25,50$;
 $35,45,70,90$. Between these two kinds of symmetry, the ranks that only admit sums are $m=5,6,7,9,11$; and since $14$ is not a value of $\operatorname{tot}$,
-there is no cyclotomic ring at all in rank $7$. For $m=2$ and $m=4$ the two kinds coincide: $A_4$ and $E_8$. \tier{P} \tier{N}
+there is no cyclotomic ring at all in rank $7$. For $m=2$ and $m=4$ the two kinds coincide: $A_4$ and $E_8$. \tier{P} \witness[\testref{test\_the\_goldic\_cyclotomic\_ranks\_match\_the\_printed\_table}, \testref{test\_fourteen\_is\_not\_a\_value\_of\_the\_totient}]{N}
 \end{proposicion}
 \begin{proof}
 The first part is Prop.~\ref{p16}. The values of $\operatorname{tot}$ at multiples of $5$ are computed (up to $N<500$), and $\operatorname{tot}(N)\ge\sqrt{N/2}$
@@ -1407,7 +1407,7 @@ Let $h=\tfrac12(-\sqrt5+i+j+k)\in\mathcal I$, with $\nu(h)=2$, and
 $\Lambda=\{(x,y,z)\in\mathcal I^3: x\equiv y\equiv z\ (\mathrm{mod}\ \mathcal Ih),\ x+y+z\equiv0\ (\mathrm{mod}\ \mathcal I\bar h)\}$ with
 $Q_\Lambda=\operatorname{Tr}\bigl(\tfrac{\gold}{\sqrt5}(\nu(x)+\nu(y)+\nu(z))\bigr)$. Then $\Lambda$ is even, unimodular, of rank $24$, with no vectors of
 norm $2$ and with $196\,560$ of norm $4$: it is Leech. Multiplication by $\gold$ preserves it, with polynomial $(x^2-x-1)^{12}$ (Niemeier; Conway--Sloane).
-\tier{P} \tier{N}
+\tier{P} \witness[\testref{test\_the\_leech\_lattice\_is\_even\_unimodular\_of\_rank\_twenty\_four}, \testref{test\_the\_leech\_vector\_counts}]{N}
 \end{proposicion}
 \begin{proof}
 $h\bar h=2$ gives $2\mathcal I\subset\mathcal Ih,\mathcal I\bar h$; the congruences cut out $12$ dimensions of $\mathcal I^3/2\mathcal I^3\cong\mathbb F_2^{24}$, and
@@ -1418,7 +1418,7 @@ and respects the congruences.
 
 \begin{proposicion}[The throat of Leech]\label{p13b}
 $\Lambda\oplus U_{\Z[\gold]}$ is even, unimodular, of signature $(26,2)$ and $(13,1)$ at each place: $H^{13}$, with $\delta$ translating by $\log\gold$. In the
-rational version $\Lambda\oplus U_\Z=\mathrm{II}_{25,1}$ (Conway) the level step is not a symmetry. \tier{P} \tier{N}
+rational version $\Lambda\oplus U_\Z=\mathrm{II}_{25,1}$ (Conway) the level step is not a symmetry. \tier{P} \witness[\testref{test\_the\_leech\_throat\_is\_even\_unimodular\_of\_signature\_twenty\_six\_two}]{N}
 \end{proposicion}
 \begin{proof}
 As in Prop.~\ref{p13a}.
@@ -1431,7 +1431,7 @@ Its weight-$2$ part has dimension
 \tfrac12\cdot196\,560+\tfrac{24\cdot25}{2}+2^{12}\cdot24=98\,280+300+98\,304=196\,884=196\,883+1,
 \]
 where $196\,560$ is the number of minimal vectors of Prop.~\ref{p12}, $196\,883$ the dimension of the smallest nontrivial representation of the Monster and $196\,884$ the coefficient of $q$ in the
-$j$ function, the same one that colors Klein's sphere in Fig.~\ref{fig:anillo} (Conway; Griess; Frenkel--Lepowsky--Meurman; Conway--Norton). \tier{N} (the sum). What is proved here reaches up to Leech. \texttt{Lean}: \texttt{leech\_to\_monster}, \texttt{leech\_min\_pairs}.
+$j$ function, the same one that colors Klein's sphere in Fig.~\ref{fig:anillo} (Conway; Griess; Frenkel--Lepowsky--Meurman; Conway--Norton). \witness[\testref{test\_the\_weight\_two\_dimension\_is\_the\_j\_coefficient}]{N} (the sum). What is proved here reaches up to Leech. \texttt{Lean}: \texttt{leech\_to\_monster}, \texttt{leech\_min\_pairs}.
 \end{proposicion}
 
 \begin{corolario}[Neither Leech nor the Monster recovers $K$]\label{cor:monstruoK}
@@ -1448,7 +1448,7 @@ An element of a finite group satisfies $g^N=1$. The rest is Prop.~\ref{p12} and 
 $\Sym^k(S^1)\cong\Sym^k(\R P^1)$ is the domain of maximal dimension in $\R P^k$ formed by the real binary forms of degree $k$ with
 all their roots real; $\R P^k$ is the real part of $\C P^k=\Sym^k(\C P^1)$, the base of the Hopf fibration $S^1\to S^{2k+1}\to\C P^k$. Then
 $\Sym^k(S^1)$ is orientable $\iff$ $\R P^k$ is $\iff$ $k$ is odd $\iff$ $n=2k+1\equiv3\pmod4$: parity acts on the dimensions
-of the Hopf tower with period $4$ ($3,7,11,\dots$ orientable; $5,9,13,\dots$ not). \witness[parity\_throat]{P} \tier{N}
+of the Hopf tower with period $4$ ($3,7,11,\dots$ orientable; $5,9,13,\dots$ not). \witness[parity\_throat]{P} \witness[\testref{test\_symmetric\_power\_orientation\_is\_the\_cycle\_sign}]{N}
 \end{proposicion}
 \begin{proof}
 A real binary form of degree $k$, up to a scalar, is a point of $\R P^k$ and is determined by its $k$ roots in $\C P^1$; those with
@@ -1503,7 +1503,7 @@ one.
 each place, and on that $H^2$ the step $\delta$ and the Busemann function are those of Props.~\ref{p6} and~\ref{p6b}.
 \item $(L,\operatorname{Tr}(c\nu))$ is positive definite, so its isometry group is finite and its eigenvalues have modulus $1$; $\mu$ is not an isometry, and no isometry of the lattice translates by $\log\gold$ (linear foliations: Rieffel, Connes).
 \end{enumerate}
-\tier{P} \tier{N} ($m=1,4$: determinants $-1$ and $1$; periods $1,1,4,5,11,16$ and their fourth
+\tier{P} \witness[\testref{test\_the\_eight\_torus\_action\_of\_phi}, \testref{test\_the\_periodic\_orbits\_are\_the\_phi\_norms}]{N} ($m=1,4$: determinants $-1$ and $1$; periods $1,1,4,5,11,16$ and their fourth
 powers; rate in $E_8$: distance$\cdot\gold^{2s}\to1.477056$).
 \end{proposicion}
 \begin{proof}
