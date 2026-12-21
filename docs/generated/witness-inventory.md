@@ -14,7 +14,7 @@ Measured over the tracked manuscript sources (`main.tex`, `main_en.tex` and `src
 | own-line `\witness[ids]{N}` | 0 |
 | own-line `\witness{P}` (bare) | 0 |
 | own-line `\witness{N}` (bare) | 2 |
-| inline `\witness[ids]{P}` | 42 |
+| inline `\witness[ids]{P}` | 44 |
 | inline `\witness[ids]{N}` | 90 |
 | inline `\witness{P}` (bare) | 92 |
 | inline `\witness{N}` (bare) | 0 |
@@ -33,7 +33,7 @@ Ids carried by `N` marks: **118 ids over 53 distinct**.
 | `\leanline` | 0 |
 | `\code` | 0 |
 | `\testref` | 120 |
-| `\witness` | 228 |
+| `\witness` | 230 |
 | `\witnessblock` | 0 |
 
 ## Gates measured here
@@ -44,14 +44,21 @@ Ids carried by `N` marks: **118 ids over 53 distinct**.
 | stars (`\LeanStar` body uses) | **0** |
 | `Tier` column in a table | **0** |
 | `pending(D7)` markers | **0** |
-| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **0** |
+| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **4** |
 | open sites (`(open;`) | **0** |
+
+`\witness[…]` ids that are neither a `\testref`, a snake_case id nor a namespace-qualified declaration (4 occurrences, 4 distinct):
+
+- `M8\_\allowbreak{}epsilon0\_\allowbreak{}from\_\allowbreak{}projection` ×1
+- `M8\_epsilon0\_from\_projection` ×1
+- `M\_PCF\_eq\_pi\_div\_eps0` ×1
+- `M\_\allowbreak{}PCF\_\allowbreak{}eq\_\allowbreak{}pi\_\allowbreak{}div\_\allowbreak{}eps0` ×1
 
 ## Per-file marks
 
 | file | `\witness` marks |
 |---|--:|
-| `main.tex` | 113 |
-| `main_en.tex` | 113 |
+| `main.tex` | 114 |
+| `main_en.tex` | 114 |
 
 Re-generate with `pnpm run witness:inventory`; a hand-edited figure is a defect.
