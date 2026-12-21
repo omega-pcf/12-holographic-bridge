@@ -23,6 +23,7 @@ Short vectors are counted by the suite's own Fincke-Pohst enumeration
 from __future__ import annotations
 
 import itertools
+import re
 from fractions import Fraction as Fr
 
 import sympy as sp
@@ -31,7 +32,7 @@ from sympy.matrices.normalforms import hermite_normal_form
 
 from holobridge import icos
 from holobridge.constants import PHI
-from holobridge.harness import count_short_vectors
+from holobridge.harness import count_short_vectors, read_manuscript
 
 HALF = Fr(1, 2)
 
@@ -131,6 +132,23 @@ def test_the_first_three_strings_carry_their_root_lattices() -> None:
         assert gram.det() == determinant, f"H{m} det"
         assert all(gram[i, i] % 2 == 0 for i in range(rank)), f"H{m} even"
         assert count_short_vectors(gram, 2.5) == root_count, f"H{m} roots"
+    # WIT-002: the step matrix the proposition prints in the basis 1, phi, and
+    # its conjugacy with the step F of (D2) — the figure no test read before.
+    printed = re.search(
+        r"\\bigl\(\\begin\{smallmatrix\}(\d+)&(\d+)\\\\(\d+)&(\d+)"
+        r"\\end\{smallmatrix\}\\bigr\)\$, conjugada de \$F\$ por \$J\$",
+        read_manuscript(),
+    )
+    assert printed, "the manuscript no longer prints the step matrix"
+    mu = sp.Matrix(
+        [
+            [int(printed.group(1)), int(printed.group(2))],
+            [int(printed.group(3)), int(printed.group(4))],
+        ]
+    )
+    step, swap = sp.Matrix([[1, 1], [1, 0]]), sp.Matrix([[0, 1], [1, 0]])
+    assert mu == sp.Matrix([[0, 1], [1, 1]])
+    assert swap * step * swap == mu
 
 
 def test_the_roots_of_every_string_lie_on_its_sphere() -> None:

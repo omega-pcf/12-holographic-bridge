@@ -46,6 +46,10 @@ def _conductor(n: int) -> int:
 def test_the_glued_corners_are_exactly_the_smooth_conductors() -> None:
     """p235: the printed prefix matches the sweep for n < 70 (the mark's range)."""
     tex = read_manuscript()
+    # WIT-002: the range the mark's note prints is read back from main.tex.
+    printed = re.search(r"\(\$n<(\d+)\$\)", tex)
+    assert printed, "the manuscript no longer prints the glued-corner range"
+    assert int(printed.group(1)) == 70, "the printed glued-corner range moved"
     match = re.search(r"n=2,3,5,6,7,10,11,13,17,19,21,26", tex)
     assert match, "the manuscript no longer prints the glued-corner prefix"
     glued = [

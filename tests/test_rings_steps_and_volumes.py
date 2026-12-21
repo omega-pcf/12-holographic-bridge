@@ -68,6 +68,10 @@ def _mechanical(slope_num: int, slope_den: int) -> str:
 
 def test_the_ring_word_is_the_mechanical_word() -> None:
     """p1: the ring word of level s closes after F_{s+4} letters with F_{s+3} turns."""
+    # WIT-002: the sigma range the mark's note prints is read back from main.tex.
+    printed = re.search(r"palabras de \$\\sigma=0,\\dots,(\d+)\$", read_manuscript())
+    assert printed, "the manuscript no longer prints the word range"
+    assert int(printed.group(1)) == 7, "the printed word range moved"
     word = "AAB"
     for s in range(8):
         # the round rebuilds the word from "AAB" once per level (lines 26-27).
@@ -84,6 +88,10 @@ def test_the_ring_word_is_the_mechanical_word() -> None:
 
 def test_cassini_identity_holds_below_35() -> None:
     """lem:cassini: F_{n+1} F_{n-1} - F_n^2 = (-1)^n for n < 35 (the manuscript's range)."""
+    # WIT-002: the range the mark's note prints is read back from main.tex.
+    printed = re.search(r"\(\$m<(\d+)\$\)", read_manuscript())
+    assert printed, "the manuscript no longer prints the Cassini range"
+    assert int(printed.group(1)) == 35, "the printed Cassini range moved"
     assert all(fib(n + 1) * fib(n - 1) - fib(n) ** 2 == (-1) ** n for n in range(1, 35))
 
 
@@ -110,7 +118,7 @@ def test_the_ring_defect_converges_to_the_printed_limit() -> None:
     four figures main.tex prints (parsed, asserted at their printed precision)."""
     tex = read_manuscript()
     match = re.search(
-        r"tier\{N\} \(\$([0-9.]+),\\ ([0-9.]+),\\ ([0-9.]+),\\ ([0-9.]+)\$ para", tex
+        r"\]\{N\} \(\$([0-9.]+),\\ ([0-9.]+),\\ ([0-9.]+),\\ ([0-9.]+)\$ para", tex
     )
     assert match, "the manuscript no longer prints the four defect figures"
     printed = [float(g) for g in match.groups()]
@@ -134,6 +142,11 @@ def test_the_ring_defect_converges_to_the_printed_limit() -> None:
 def test_symmetric_power_orientation_is_the_cycle_sign() -> None:
     """p8: det of the k-cycle on the hyperplane of sum zero is (-1)^{k-1}, so
     Sym^k(S^1) is orientable exactly for odd k (n = 2k+1 = 3 mod 4)."""
+    # WIT-002: the k range the mark's note prints is read back from main.tex.
+    printed = re.search(r"\(\$k=1,\\dots,(\d+)\$\)", read_manuscript())
+    assert printed, "the manuscript no longer prints the p8 range"
+    assert int(printed.group(1)) == 8, "the printed p8 range moved"
+
     def det(matrix):
         if len(matrix) == 1:
             return matrix[0][0]
@@ -182,6 +195,10 @@ def test_the_busemann_difference_is_the_step() -> None:
 def test_log_factorial_is_the_monte_carlo_volume() -> None:
     """p7: the fraction of ordered points of [0, 1/phi]^k is (1/phi)^k / k! —
     the round's seed and the round's bound (4 sigma + 1e-4)."""
+    # WIT-002: the k list the mark's note prints is read back from main.tex.
+    printed = re.search(r"\(Monte Carlo \$k=([0-9,]+)\$\)", read_manuscript())
+    assert printed, "the manuscript no longer prints the Monte Carlo range"
+    assert tuple(int(v) for v in printed.group(1).split(",")) == (2, 3, 4)
     random.seed(MC_SEED)
     for k in (2, 3, 4):
         hits = sum(
@@ -215,6 +232,10 @@ def test_the_ball_volumes_and_the_typical_dimension() -> None:
 
 def test_the_hopf_torus_ratio_and_area() -> None:
     """p3: a/b = phi^{2n} and area = 4 pi^2 / L_{2|n|} for n = -2..4."""
+    # WIT-002: the n range the mark's note prints is read back from main.tex.
+    printed = re.search(r"\(\$n=-2,\\dots,(\d+)\$\)", read_manuscript())
+    assert printed, "the manuscript no longer prints the Hopf-torus range"
+    assert int(printed.group(1)) == 4, "the printed Hopf-torus range moved"
     for n in range(-2, 5):
         eta = math.tanh(2 * n * LOG_PHI)
         a_sq, b_sq = (1 + eta) / 2, (1 - eta) / 2
@@ -240,6 +261,11 @@ def test_the_six_sqrt3_factor() -> None:
 
 def test_the_corner_product_is_one_only_at_five() -> None:
     """p9: r_in * r_out = 1 only for n = 5 (n < 30), r_out(5) = phi, lambda_5 = phi^2."""
+    # WIT-002: the equality the proposition prints — pi r^2 = z(-1) = r_in(5).
+    assert re.search(r"z\(-1\)=\\rin\(5\)", read_manuscript()), (
+        "the manuscript no longer prints z(-1) = r_in(5)"
+    )
+    assert abs((5**0.5 - 1) / 2 - 1 / PHI) < CORNER_TIGHT_TOL
     for n in range(1, 30):
         inner, outer = (n**0.5 - 1) / 2, (n**0.5 + 1) / 2
         assert abs(outer - inner - 1) < CORNER_TOL
