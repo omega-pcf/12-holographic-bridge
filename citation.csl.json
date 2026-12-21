@@ -1,1 +1,485 @@
-[]
+[
+  {
+    "id": "gonzalez26hcp",
+    "type": "article",
+    "title": "The holographic celestial palace: Between Palatial Twistor Theory, Celestial Holography and the ℱ₁ Programme",
+    "container-title": "Zenodo",
+    "author": [
+      { "given": "Jorge Armando", "family": "González García" },
+      { "given": "Víctor Manuel", "family": "González García" },
+      { "given": "Itzel Marion", "family": "Dressler Pérez" },
+      { "given": "Luz María", "family": "García Ordóñez" }
+    ],
+    "issued": { "date-parts": [[2026]] },
+    "DOI": "10.5281/zenodo.25304931",
+    "note": "Preprint. The bibitem cites the work by its short title \"The holographic celestial palace (Palacio celeste v2)\". Registry check: DataCite, 2026-12-20; fields match."
+  },
+  {
+    "id": "gonzalez25hp",
+    "type": "article",
+    "title": "The Hilbert–Pólya Operator and the Primitive Structure of the Complex Plane: Between 𝔽₁, String Theory, and Ancient Geometry",
+    "container-title": "Zenodo",
+    "author": [
+      { "given": "Jorge Armando", "family": "González García" },
+      { "given": "Víctor Manuel", "family": "González García" },
+      { "given": "Itzel Marion", "family": "Dressler Pérez" },
+      { "given": "Luz María", "family": "García Ordóñez" },
+      { "given": "M.", "family": "Moreno" }
+    ],
+    "issued": { "date-parts": [[2026]] },
+    "DOI": "10.5281/zenodo.17619486",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+  },
+  {
+    "id": "gonzalez26oddzeta",
+    "type": "article",
+    "title": "Odd Zeta Values from Pentagonal 𝔽₁-Descent",
+    "container-title": "Zenodo",
+    "author": [
+      { "given": "Jorge Armando", "family": "González García" },
+      { "given": "Víctor Manuel", "family": "González García" },
+      { "given": "Itzel Marion", "family": "Dressler Pérez" },
+      { "given": "Luz María", "family": "García Ordóñez" }
+    ],
+    "issued": { "date-parts": [[2026]] },
+    "DOI": "10.5281/zenodo.19492791",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; discrepancy reported (CIT-001)."
+  },
+  {
+    "id": "busemann1955",
+    "type": "book",
+    "title": "The Geometry of Geodesics",
+    "author": [{ "given": "H.", "family": "Busemann" }],
+    "issued": { "date-parts": [[1955]] },
+    "publisher": "Academic Press",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "connes1994",
+    "type": "book",
+    "title": "Noncommutative Geometry",
+    "author": [{ "given": "A.", "family": "Connes" }],
+    "issued": { "date-parts": [[1994]] },
+    "publisher": "Academic Press",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "conway1983",
+    "type": "article-journal",
+    "title": "The automorphism group of the 26-dimensional even unimodular Lorentzian lattice",
+    "author": [{ "given": "J. H.", "family": "Conway" }],
+    "issued": { "date-parts": [[1983]] },
+    "container-title": "Journal of Algebra",
+    "volume": "80",
+    "issue": "1",
+    "page": "159-163",
+    "DOI": "10.1016/0021-8693(83)90025-x",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "conwaysloane1999",
+    "type": "book",
+    "title": "Sphere Packings, Lattices and Groups",
+    "author": [
+      { "given": "J. H.", "family": "Conway" },
+      { "given": "N. J. A.", "family": "Sloane" }
+    ],
+    "issued": { "date-parts": [[1999]] },
+    "edition": "3",
+    "publisher": "Springer",
+    "publisher-place": "New York",
+    "DOI": "10.1007/978-1-4757-6568-7",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "coxeter1973",
+    "type": "book",
+    "title": "Regular Polytopes",
+    "author": [{ "given": "H. S. M.", "family": "Coxeter" }],
+    "issued": { "date-parts": [[1973]] },
+    "publisher": "Dover",
+    "note": "First published by Methuen, 1948. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "effrosshen1980",
+    "type": "article-journal",
+    "title": "Approximately finite C∗-algebras and continued fractions",
+    "author": [
+      { "given": "E. G.", "family": "Effros" },
+      { "given": "C. L.", "family": "Shen" }
+    ],
+    "issued": { "date-parts": [[1980]] },
+    "container-title": "Indiana University Mathematics Journal",
+    "volume": "29",
+    "issue": "2",
+    "page": "191-204",
+    "DOI": "10.1512/iumj.1980.29.29013",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "elser1987",
+    "type": "article-journal",
+    "title": "A highly symmetric four-dimensional quasicrystal",
+    "author": [
+      { "given": "V.", "family": "Elser" },
+      { "given": "N. J. A.", "family": "Sloane" }
+    ],
+    "issued": { "date-parts": [[1987]] },
+    "container-title": "Journal of Physics A: Mathematical and General",
+    "volume": "20",
+    "issue": "18",
+    "page": "6161-6167",
+    "DOI": "10.1088/0305-4470/20/18/016",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "hatcher2002",
+    "type": "book",
+    "title": "Algebraic Topology",
+    "author": [{ "given": "A.", "family": "Hatcher" }],
+    "issued": { "date-parts": [[2002]] },
+    "publisher": "Cambridge University Press",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "moodypatera1993",
+    "type": "article-journal",
+    "title": "Quasicrystals and icosians",
+    "author": [
+      { "given": "R. V.", "family": "Moody" },
+      { "given": "J.", "family": "Patera" }
+    ],
+    "issued": { "date-parts": [[1993]] },
+    "container-title": "Journal of Physics A: Mathematical and General",
+    "volume": "26",
+    "issue": "12",
+    "page": "2829-2853",
+    "DOI": "10.1088/0305-4470/26/12/022",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "morton1967",
+    "type": "article-journal",
+    "title": "Symmetric products of the circle",
+    "author": [{ "given": "H. R.", "family": "Morton" }],
+    "issued": { "date-parts": [[1967]] },
+    "container-title": "Mathematical Proceedings of the Cambridge Philosophical Society",
+    "volume": "63",
+    "issue": "2",
+    "page": "349-352",
+    "DOI": "10.1017/s0305004100041256",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "niemeier1973",
+    "type": "article-journal",
+    "title": "Definite quadratische Formen der Dimension 24 und Diskriminante 1",
+    "author": [{ "given": "H.-V.", "family": "Niemeier" }],
+    "issued": { "date-parts": [[1973]] },
+    "container-title": "Journal of Number Theory",
+    "volume": "5",
+    "issue": "2",
+    "page": "142-178",
+    "DOI": "10.1016/0022-314x(73)90068-1",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "pimsvoi1980",
+    "type": "article-journal",
+    "title": "Imbedding the irrational rotation C∗-algebra into an AF-algebra",
+    "author": [
+      { "given": "M.", "family": "Pimsner" },
+      { "given": "D.", "family": "Voiculescu" }
+    ],
+    "issued": { "date-parts": [[1980]] },
+    "container-title": "Journal of Operator Theory",
+    "volume": "4",
+    "issue": "2",
+    "page": "201-210",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "rieffel1981",
+    "type": "article-journal",
+    "title": "C∗-algebras associated with irrational rotations",
+    "author": [{ "given": "M. A.", "family": "Rieffel" }],
+    "issued": { "date-parts": [[1981]] },
+    "container-title": "Pacific Journal of Mathematics",
+    "volume": "93",
+    "issue": "2",
+    "page": "415-429",
+    "DOI": "10.2140/pjm.1981.93.415",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "rolfsen1976",
+    "type": "book",
+    "title": "Knots and Links",
+    "author": [{ "given": "D.", "family": "Rolfsen" }],
+    "issued": { "date-parts": [[1976]] },
+    "publisher": "Publish or Perish",
+    "note": "The only DOI candidate, 10.1090/chel/346, is the 2003 AMS Chelsea reprint of this book. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "shcherbak1988",
+    "type": "article-journal",
+    "title": "Wavefronts and reflection groups",
+    "author": [{ "given": "O. P.", "family": "Shcherbak" }],
+    "issued": { "date-parts": [[1988]] },
+    "container-title": "Russian Mathematical Surveys",
+    "volume": "43",
+    "issue": "3",
+    "page": "149-194",
+    "DOI": "10.1070/rm1988v043n03abeh001741",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "serre1980",
+    "type": "book",
+    "title": "Trees",
+    "author": [{ "given": "J.-P.", "family": "Serre" }],
+    "issued": { "date-parts": [[1980]] },
+    "publisher": "Springer",
+    "publisher-place": "Berlin",
+    "DOI": "10.1007/978-3-642-61856-7",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "gonzalez26cw",
+    "type": "article",
+    "title": "The Crystalline Worldsheet: A String Theoretical Framework based on 𝔽₁ for the de Sitter observer problem",
+    "container-title": "Zenodo",
+    "author": [
+      { "given": "Jorge Armando", "family": "González García" },
+      { "given": "Víctor Manuel", "family": "González García" },
+      { "given": "Itzel Marion", "family": "Dressler Pérez" },
+      { "given": "Luz María", "family": "García Ordóñez" }
+    ],
+    "issued": { "date-parts": [[2026]] },
+    "DOI": "10.5281/zenodo.21343602",
+    "URL": "https://doi.org/10.5281/zenodo.21343602",
+    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+  },
+  {
+    "id": "conwaysmith2003",
+    "type": "book",
+    "title": "On Quaternions and Octonions",
+    "author": [
+      { "given": "John H.", "family": "Conway" },
+      { "given": "Derek A.", "family": "Smith" }
+    ],
+    "issued": { "date-parts": [[2003]] },
+    "publisher": "A K Peters",
+    "publisher-place": "Natick",
+    "DOI": "10.1201/9781439864180",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
+  },
+  {
+    "id": "conwaynorton1979",
+    "type": "article-journal",
+    "title": "Monstrous Moonshine",
+    "author": [
+      { "given": "J. H.", "family": "Conway" },
+      { "given": "S. P.", "family": "Norton" }
+    ],
+    "issued": { "date-parts": [[1979]] },
+    "container-title": "Bulletin of the London Mathematical Society",
+    "volume": "11",
+    "issue": "3",
+    "page": "308-339",
+    "DOI": "10.1112/blms/11.3.308",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "frenkel1988",
+    "type": "book",
+    "title": "Vertex Operator Algebras and the Monster",
+    "author": [
+      { "given": "I.", "family": "Frenkel" },
+      { "given": "J.", "family": "Lepowsky" },
+      { "given": "A.", "family": "Meurman" }
+    ],
+    "issued": { "date-parts": [[1988]] },
+    "publisher": "Academic Press",
+    "note": "The book carries no DOI; its chapters do (10.1016/S0079-8169(08)62324-7). Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "griess1982",
+    "type": "article-journal",
+    "title": "The friendly giant",
+    "author": [{ "given": "R. L.", "family": "Griess" }],
+    "issued": { "date-parts": [[1982]] },
+    "container-title": "Inventiones mathematicae",
+    "volume": "69",
+    "issue": "1",
+    "page": "1-102",
+    "DOI": "10.1007/bf01389186",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "mckay1981",
+    "type": "chapter",
+    "title": "Graphs, singularities, and finite groups",
+    "author": [{ "given": "J.", "family": "McKay" }],
+    "issued": { "date-parts": [[1981]] },
+    "container-title": "The Santa Cruz Conference on Finite Groups",
+    "collection-title": "Proc. Sympos. Pure Math.",
+    "volume": "37",
+    "page": "183-186",
+    "publisher": "Amer. Math. Soc.",
+    "DOI": "10.1090/pspum/037/604577",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "ford1938",
+    "type": "article-journal",
+    "title": "Fractions",
+    "author": [{ "given": "L. R.", "family": "Ford" }],
+    "issued": { "date-parts": [[1938]] },
+    "container-title": "The American Mathematical Monthly",
+    "volume": "45",
+    "issue": "9",
+    "page": "586-601",
+    "DOI": "10.1080/00029890.1938.11990863",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "klein1884",
+    "type": "book",
+    "title": "Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade",
+    "author": [{ "given": "F.", "family": "Klein" }],
+    "issued": { "date-parts": [[1884]] },
+    "publisher": "Teubner",
+    "publisher-place": "Leipzig",
+    "note": "The only DOI candidate, 10.1007/978-3-0348-8594-2, is the 1993 Springer reprint. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "duke2005",
+    "type": "article-journal",
+    "title": "Continued fractions and modular functions",
+    "author": [{ "given": "W.", "family": "Duke" }],
+    "issued": { "date-parts": [[2005]] },
+    "container-title": "Bulletin of the American Mathematical Society",
+    "volume": "42",
+    "issue": "2",
+    "page": "137-163",
+    "DOI": "10.1090/s0273-0979-05-01047-5",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "pasterski2021",
+    "type": "article-journal",
+    "title": "Celestial diamonds: conformal multiplets in celestial CFT",
+    "author": [
+      { "given": "S.", "family": "Pasterski" },
+      { "given": "A.", "family": "Puhm" },
+      { "given": "E.", "family": "Trevisani" }
+    ],
+    "issued": { "date-parts": [[2021]] },
+    "container-title": "Journal of High Energy Physics",
+    "volume": "11",
+    "page": "072",
+    "DOI": "10.1007/JHEP11(2021)072",
+    "note": "arXiv:2105.03516. Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "costello2022",
+    "type": "article-journal",
+    "title": "Celestial holography meets twisted holography: 4d amplitudes from chiral correlators",
+    "author": [
+      { "given": "K.", "family": "Costello" },
+      { "given": "N. M.", "family": "Paquette" }
+    ],
+    "issued": { "date-parts": [[2022]] },
+    "container-title": "Journal of High Energy Physics",
+    "volume": "10",
+    "page": "193",
+    "DOI": "10.1007/JHEP10(2022)193",
+    "note": "arXiv:2201.02595. Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "pratt1966",
+    "type": "motion_picture",
+    "title": "The Pink Blueprint",
+    "author": [{ "given": "H.", "family": "Pratt" }],
+    "issued": { "date-parts": [[1966]] },
+    "note": "Animated short of the Pink Panther series; directed by Hawley Pratt, story by J. W. Dunn; DePatie-Freleng Enterprises. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
+  },
+  {
+    "id": "deboer2003",
+    "type": "article-journal",
+    "title": "A holographic reduction of Minkowski space-time",
+    "author": [
+      { "given": "J.", "family": "de Boer" },
+      { "given": "S. N.", "family": "Solodukhin" }
+    ],
+    "issued": { "date-parts": [[2003]] },
+    "container-title": "Nuclear Physics B",
+    "volume": "665",
+    "page": "545-593",
+    "DOI": "10.1016/S0550-3213(03)00494-2",
+    "note": "arXiv:hep-th/0303006. Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "chevalley1955",
+    "type": "article-journal",
+    "title": "Invariants of Finite Groups Generated by Reflections",
+    "author": [{ "given": "C.", "family": "Chevalley" }],
+    "issued": { "date-parts": [[1955]] },
+    "container-title": "American Journal of Mathematics",
+    "volume": "77",
+    "issue": "4",
+    "page": "778-782",
+    "DOI": "10.2307/2372597",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "humphreys1990",
+    "type": "book",
+    "title": "Reflection Groups and Coxeter Groups",
+    "author": [{ "given": "J. E.", "family": "Humphreys" }],
+    "issued": { "date-parts": [[1990]] },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/cbo9780511623646",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "kogelnik1966",
+    "type": "article-journal",
+    "title": "Laser Beams and Resonators",
+    "author": [
+      { "given": "H.", "family": "Kogelnik" },
+      { "given": "T.", "family": "Li" }
+    ],
+    "issued": { "date-parts": [[1966]] },
+    "container-title": "Applied Optics",
+    "volume": "5",
+    "issue": "10",
+    "page": "1550-1567",
+    "DOI": "10.1364/AO.5.001550",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "springer1974",
+    "type": "article-journal",
+    "title": "Regular elements of finite reflection groups",
+    "author": [{ "given": "T. A.", "family": "Springer" }],
+    "issued": { "date-parts": [[1974]] },
+    "container-title": "Inventiones mathematicae",
+    "volume": "25",
+    "issue": "2",
+    "page": "159-198",
+    "DOI": "10.1007/bf01390173",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  },
+  {
+    "id": "vandergeer1988",
+    "type": "book",
+    "title": "Hilbert Modular Surfaces",
+    "author": [{ "given": "G.", "family": "van der Geer" }],
+    "issued": { "date-parts": [[1988]] },
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-642-61553-5",
+    "note": "Registry check: Crossref, 2026-12-20; fields match."
+  }
+]
