@@ -109,19 +109,37 @@ covers both files, exactly as WIT-002 §3 counted them.
    by CIT-002's test in `tests/test_klein_sphere_densification.py`, so
    the header claim can now be dropped or re-pointed at the suite:
    author's call, with the duplication proof at LEAN-002 §4.
-3. **Citation rows (CIT-002).** Three records stay uncited in both
-   manuscripts while remaining in `citation.csl.json` and in both printed
-   bibliographies: `coxeter1973` (all six CIT-001 candidate sites read —
-   term-of-art uses whose sourced statement is computed here or
-   attributed to Springer), `moodypatera1993` and `shcherbak1988` (no
-   candidate; the icosian/quasicrystal and 3D reflection-group claims
-   were read and none leans on those works). Each row carries the claim
-   context read and the sites considered — **pending for the principal
-   author**, who may cite one at a site this wave did not earn, or rule
-   that the register stays uncited for this version. One row for the
-   four sibling-side divergences reported by CIT-001 (`03`
-   Conway–Sloane year, `01` Connes year, `08` CW6 creator order, `09`
-   PPT volume): zero siblings touched, report-only, left with their
+3. **Citation rows (CIT-002 §3 carries the full read; the context is
+   here).** Three records stay uncited in both manuscripts while
+   remaining in `citation.csl.json` and in both printed bibliographies:
+   * `coxeter1973` — all six CIT-001 candidate sites read: the *plano de
+     Coxeter* of E₈ (fig00b caption), *Su elemento de Coxeter* (intro),
+     *el elemento de Coxeter de E₈, de orden 30* (intro *Contraste*),
+     *Φ₃₀, el polinomio del elemento de Coxeter* and *(número de Coxeter
+     de E₈; ramificación ciclotómica)* (p:e8ciclo), *el elemento de
+     Coxeter … tiene orden 30* (its proof) — every one a term-of-art use
+     whose statement is computed here or attributed to Springer. The two
+     contexts that could carry the book were read too: p11's *los120
+     unidades icosianas … son los vértices de la 600-celdas* (proved in
+     p11's own proof) and p16's *H₂, H₃, H₄, y no hay H₅*, which is
+     cited to `humphreys1990`, whose subject that classification is.
+   * `moodypatera1993` — read: p11's icosian lattice → E₈ (proved in
+     its own proof), p13a's *los icosianos como un subgrupo denso* (an
+     internal cross-reference to Prop. `p6b`), p:cristal(4)'s
+     Ewald-sphere node counts (*las cuentas son exactas*) — the
+     manuscript never mentions quasicrystals and no sentence's claim is
+     carried by *Quasicrystals and icosians*.
+   * `shcherbak1988` — read: `p:3d` in full (*las 30 raíces de H₃ … es
+     el retículo D₆ (par, determinante 4, 60 raíces: las de H₃ y sus
+     múltiplos por φ⁻¹)* with its all-computed proof) and fig15's
+     caption; the word *wavefront* appears nowhere in either
+     manuscript.
+
+   **Pending for the principal author:** cite one at a site this wave
+   did not earn, or rule that they stay uncited for this version. One
+   row also holds the four sibling-side divergences reported by CIT-001
+   (`03` Conway–Sloane year, `01` Connes year, `08` CW6 creator order,
+   `09` PPT volume): zero siblings touched, report-only, left with their
    owners.
 4. **Deferred to the next major version.** The R4 per-artifact shape of
    `docs/citations.md` §1 — each artifact `\addbibresource`-ing only its
