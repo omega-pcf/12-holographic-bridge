@@ -94,7 +94,7 @@ def compose (p q : List Nat) : List Nat := q.map (fun i => p.getD i 0)
 def closure : Nat → List (List Nat) → List (List Nat)
   | 0, G => G
   | n + 1, G =>
-    let new := (G.bind (fun g => [compose (asList T) g, compose (asList S) g])).filter (fun h => !G.contains h)
+    let new := (G.flatMap (fun g => [compose (asList T) g, compose (asList S) g])).filter (fun h => !G.contains h)
     closure n (G ++ new.eraseDups)
 theorem psl2F5_order : (closure 12 [[0, 1, 2, 3, 4, 5]]).length = 60 := by native_decide
 
@@ -133,8 +133,8 @@ theorem translation_lengths :
 /-- Prop. cristalográfica (4): la bola hexagonal de radio 3 de ℤ[ω] tiene 3·4² − 3·4 + 1 = 37 nodos -/
 def hexd (i j : Int) : Int := max (max i.natAbs j.natAbs) (i + j).natAbs
 theorem hex_ball_37 :
-    (((List.range 13).map (fun i => (i : Int) - 6)).bind (fun i =>
-      ((List.range 13).map (fun j => (j : Int) - 6)).filter (fun j => hexd i j ≤ 3))).length = 37 := by native_decide
+    (((List.range 13).map (fun i : Nat => (i : Int) - 6)).flatMap (fun i =>
+      ((List.range 13).map (fun j : Nat => (j : Int) - 6)).filter (fun j => hexd i j ≤ 3))).length = 37 := by native_decide
 end Cierres
 
 
@@ -167,7 +167,7 @@ theorem hex_growth : (List.range 6).all (fun n => (n + 1) ^ 3 == (n + 1) + ((Lis
 def f2 : List (Nat × Nat × Nat) := [(0,0,0),(0,0,1),(0,1,0),(0,1,1),(1,0,0),(1,0,1),(1,1,0),(1,1,1)]
 def addF (a b : Nat × Nat × Nat) : Nat × Nat × Nat := ((a.1 + b.1) % 2, (a.2.1 + b.2.1) % 2, (a.2.2 + b.2.2) % 2)
 theorem fano_seven :
-    ((f2.filter (· ≠ (0,0,0))).bind (fun a => (f2.filter (· ≠ (0,0,0))).filter (fun b => a ≠ b) |>.map (fun b => [a, b, addF a b]))).length / 6 = 7 := by native_decide
+    ((f2.filter (· ≠ (0,0,0))).flatMap (fun a => (f2.filter (· ≠ (0,0,0))).filter (fun b => a ≠ b) |>.map (fun b => [a, b, addF a b]))).length / 6 = 7 := by native_decide
 /-- (6): 128 vértices pares de {±½}^8 y 112 = 4·28 vectores (±1,±1,0⁶): 240 -/
 theorem half_cube_128 : 2 ^ 8 / 2 = 128 ∧ 4 * (8 * 7 / 2) = 112 ∧ 128 + 112 = 240 := by decide
 end Diamante
@@ -207,12 +207,12 @@ theorem mckay_symmetric : ∀ i j : Fin 9, (mckayAdj.getD i.val []).getD j.val 0
 def leftMul (a b c d : Int) : List (List Int) :=
   [[a, -b, -c, -d], [b, a, -d, c], [c, d, a, -b], [d, -c, b, a]]
 def minor (M : List (List Int)) (j : Nat) : List (List Int) :=
-  (M.drop 1).map (fun row => (row.enum.filter (fun p => p.1 ≠ j)).map (·.2))
+  (M.drop 1).map (fun row => (row.zipIdx.filter (fun p => p.2 ≠ j)).map (·.1))
 def det : Nat → List (List Int) → Int
   | 0, _ => 1
-  | n + 1, M => ((M.headD []).enum.map (fun (j, x) => (if j % 2 = 0 then x else -x) * det n (minor M j))).foldl (· + ·) 0
+  | n + 1, M => ((M.headD []).zipIdx.map (fun (x, j) => (if j % 2 = 0 then x else -x) * det n (minor M j))).foldl (· + ·) 0
 def subDiag (M : List (List Int)) (t : Int) : List (List Int) :=
-  M.enum.map (fun (i, row) => row.enum.map (fun (j, x) => if i = j then x - t else x))
+  M.zipIdx.map (fun (row, i) => row.zipIdx.map (fun (x, j) => if i = j then x - t else x))
 /-- 2ω = −1 + i + j + k; det(2ω − 2) = 2⁴ · det(ω − 1) = 16 · 9 -/
 theorem omega_no_fixed : det 4 (subDiag (leftMul (-1) 1 1 1) 2) = 144 := by native_decide
 /-- ω³ = 1: (2ω)³ = 8 -/
@@ -274,7 +274,7 @@ def floorPhiPow (σ : Nat) : Nat := if σ % 2 == 0 then lucas σ - 1 else lucas 
 def isFloor (m σ : Nat) : Bool := ltPhiPow m σ && !ltPhiPow (m + 1) σ
 
 theorem floor_phi_pow_formula : (List.range 40).all (fun i => isFloor (floorPhiPow (i + 1)) (i + 1)) = true := by
-  native_decide
+  decide
 
 /-- Prop. de las bolas y Prop. de la ecuación como matriz de densidad (2): el cociente de dos términos
     consecutivos de Poisson(φ^σ) es φ^σ/(k+1); es > 1 exactamente cuando k + 1 < φ^σ, así que la moda es
@@ -284,8 +284,8 @@ theorem poisson_mode_values :
   native_decide
 /-- y para cada σ = 1..11 el término k* + 1 ya no crece: k* + 1 < φ^σ es falso, k* < φ^σ es verdadero -/
 theorem poisson_mode_bracket :
-    ((List.range 11).map (fun i => floorPhiPow (i + 1))).zip ((List.range 11).map (· + 1))
-      |>.all (fun p => ltPhiPow p.1 p.2 && !ltPhiPow (p.1 + 1) p.2) = true := by
+    (((List.range 11).map (fun i => floorPhiPow (i + 1))).zip ((List.range 11).map (· + 1))).all
+      (fun p => ltPhiPow p.1 p.2 && !ltPhiPow (p.1 + 1) p.2) = true := by
   native_decide
 
 /-- Prop. del anillo (1): el anillo de nivel σ cruza el horodisco de a/c sii c² < 1/y_σ = 2πφ^σ/5 = π(L_σ + F_σ√5)/5.
