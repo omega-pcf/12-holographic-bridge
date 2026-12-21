@@ -62,5 +62,9 @@ _parent_dir = Path(__file__).resolve().parent.parent
 if str(_parent_dir) not in sys.path:
     sys.path.insert(0, str(_parent_dir))
 
-# No generator is registered: the manuscript's figures are committed assets.
-# The round's reproduce_hcp_v1.py joins this registry when it is folded in.
+# The delivered `figuras_puente.py` of round 261218-metak joins this
+# registry through its routing entry (docs/figures.md): the 26 callables
+# of its `FIGS`, which install the 25 plates of `images/` (24 of them
+# also into `images_en/`) plus the join intermediates it keeps in its
+# own working directory.
+from generators import puente  # noqa: E402,F401

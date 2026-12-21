@@ -41,7 +41,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 - **`main.tex`**: the manuscript, in the Spanish version of the delivered round (the round's reference version: its package note compiles this file and takes the statement numbers from it).
 - **`main_en.tex`**: the English version of the same manuscript, delivered with it.
 - **`lean/GeometriaPuente.lean`**: the delivered Lean 4 file (core, no Mathlib, no `sorry`).
-- **`scripts/figures/figuras_puente.py`**: the delivered figure generator; not yet wired into `generate:figures` (figure wave).
+- **`scripts/figures/figuras_puente.py`**: the delivered figure generator, wired into `generate:figures` through `scripts/figures/generators/puente.py` (routing only — [`docs/figures.md`](docs/figures.md)).
 
 ### Author round
 
@@ -50,7 +50,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 ### Build and metadata pipeline
 
 - **`scripts/`**: the TypeScript tasks of the family build — citation, compile, checksums, self-citations, counts, manifest. Their chains are tabulated in [`docs/architecture.md`](docs/architecture.md).
-- **`scripts/figures/`**: the figure entry point. No generator is registered yet; the delivered plates arrive with the figure wave.
+- **`scripts/figures/`**: the figure entry point — the delivered generator's 26 `FIGS` callables are registered there and install the plates of `images/` and `images_en/` ([`docs/figures.md`](docs/figures.md)).
 - **`docs/`**: the family documentation — index at [`docs/README.md`](docs/README.md).
 
 ## Verification Execution
