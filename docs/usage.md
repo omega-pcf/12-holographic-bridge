@@ -12,12 +12,17 @@ pnpm run build
 pnpm run metadata      # metadata only: re-render CITATION.cff + .zenodo.json, no LaTeX
 ```
 
-The build never writes the versioned PDF in place: it renders `build/main.pdf`,
-verifies the result (latexmk exit 0, non-empty file, non-empty `pdftotext`) and
-renames it atomically onto `build/document-vX.Y.Z.pdf`, pruning the earlier
-versions only afterwards. A failed build therefore leaves the committed PDF
-byte-identical instead of deleting it; `scripts/tests/atomic-pdf-swap.test.ts`
-pins that property (`pnpm run test:build`).
+The build never writes a versioned PDF in place: it renders each artifact's
+own source PDF (`build/main.pdf` for ES, `build/main_en.pdf` for EN),
+verifies each result (latexmk exit 0, non-empty file, non-empty
+`pdftotext`) and renames them atomically onto
+`build/bridge-vX.Y.Z.pdf` (ES, `main.tex`) and `build/bridge_en-vX.Y.Z.pdf`
+(EN, `main_en.tex`), pruning the earlier versions only afterwards; the merged
+reading edition lands as `build/merged-vX.Y.Z.pdf` (the `artifacts` array of
+`package.json` is the only declaration of these stems). A failed build
+therefore leaves the committed PDFs byte-identical instead of deleting them;
+`scripts/tests/atomic-pdf-swap.test.ts` pins that property
+(`pnpm run test:build`).
 
 The date printed on page 1 derives from the commit epoch of the last change to
 the sources, not the wall clock: the build writes `build/builddate.tex` from the
@@ -28,7 +33,7 @@ the last source change together (`scripts/tests/build-date.test.ts`).
 
 The numbers the documentation states about the repository — the census size,
 the `\testref{...}` anchors and the figure inventory — are **measured, never
-typed** (follow-up of `docs/reports/20261120_CVR-001_build_standardization_coverage_review.md` §5):
+typed**:
 
 ```bash
 pnpm run counts         # rewrite the marked regions and regenerate docs/counts.md
@@ -180,8 +185,16 @@ from these subjects at each release.
   table in §Commits, not from a hand-written mapping.
 - **Single source:** the `version` field of `package.json`.
 - **Synchronization chain:** `release-it` bumps `package.json` →
-  `@release-it/bumper` writes the same value into `CITATION.cff` →
-  `citation.ts` regenerates `.zenodo.json` from the ReleaseMetadata IR (package.json + citation.csl.json) → the GitHub release
+  `@release-it/bumper` writes the same value into `CITATION.cff` and
+  `pyproject.toml` →
+  the `after:bump` hook `scripts/tasks/release-date.ts` stamps
+  `metadata.dateReleased` with the UTC date of the same release instant
+  `release.ts` exported as `SOURCE_DATE_EPOCH` (DEC-002; before the next
+  release the field holds the last release's date) →
+  `citation.ts` regenerates `CITATION.cff` (including `date-released`) and
+  `.zenodo.json` (including `publication_date`) from the ReleaseMetadata IR
+  — those two dates being projections of `metadata.dateReleased`, never
+  recomputed by a build → the GitHub release
   carries the tag → **Zenodo archives exactly this version** under the
   repository's Concept DOI (one DOI per version, one Concept DOI for all of
   them). Zenodo therefore consumes the same string the repository declares;
@@ -196,9 +209,10 @@ from these subjects at each release.
   touching that same set; `scripts/utils/git.ts`), so it follows the content,
   not the commit, and is display-only —
   it never enters `package.json`, `CITATION.cff`, `.zenodo.json`, the
-  changelog, any tag, **nor `main.tex` in git**: `scripts/build.ts` injects it
-  for the render and restores the original bytes, so the committed token is
-  always the clean `vX.Y.Z` of `package.json`. `selfcitations:check` fails
+  changelog, any tag, **nor either artifact source in git**:
+  `scripts/build.ts` injects it for the render and restores the original bytes,
+  so the committed token of `main.tex` and `main_en.tex` is always the clean
+  `vX.Y.Z` of `package.json`. `selfcitations:check` fails
   when the committed token is not that clean form (a wrong base such as
   `v9.9.9`, or any `-dev@<sha>` suffix in git), so a committed tree stays
   green at rest. `.release-it.ts` guards the release side with a `before:init`
@@ -276,9 +290,9 @@ If a guard fails, or a GitHub step was retried after a delay, the tag is the
 release: re-upload it from git, never from a rebuilt working tree.
 
 ```bash
-git show vX.Y.Z:build/document-vX.Y.Z.pdf > /tmp/document-vX.Y.Z.pdf
+git show vX.Y.Z:build/bridge-vX.Y.Z.pdf > /tmp/bridge-vX.Y.Z.pdf
 git show vX.Y.Z:checksums.txt > /tmp/checksums.txt
-gh release upload vX.Y.Z /tmp/document-vX.Y.Z.pdf /tmp/checksums.txt --clobber
+gh release upload vX.Y.Z /tmp/bridge-vX.Y.Z.pdf /tmp/checksums.txt --clobber
 ```
 
 The native release-it equivalent for an existing tag is
