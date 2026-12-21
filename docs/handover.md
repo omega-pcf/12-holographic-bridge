@@ -10,7 +10,8 @@
 
 `docs/` stays generic, so this file is the one document of the directory
 that is tied to a repository state; the per-site *evidence* for each row
-lives in `docs/reports/` (WIT-001 §4, WIT-002 §3 and WIT-003 §3), and the
+lives in `docs/reports/` (WIT-001 §4, WIT-002 §3, WIT-003 §3 and
+CIT-002 §2), and the
 generated census of the marks lives in `docs/generated/witness-inventory.md`.
 Nothing here is a rule: the rules are `docs/witness-contract.md` §6.
 
@@ -44,7 +45,7 @@ every one of them has its proof in the manuscript or in the cited source.
 | 16 | 693 / 691 — `cor:K` | the increments of $K$ | no declaration | a declaration of the increments |
 | 17 | 731 / 729 — `p:2d` | the $A_4$ lattice, determinant $5$, $20$ roots | no lattice material in the corpus | a declaration of the lattice data |
 | 18 | 744 / 742 — `lem:plano` | the monodromy and the $\mathbb Z[\zeta_k]$ plane lemma | no declaration | a declaration of the plane lemma |
-| 19 | 800 / 798 — `p:seisraiz` | the $6\sqrt3$ hexagon identities | no declaration of the hexagon identities; the two Lean names of the sentence sit **inside the citation** of CW6 (`M8_epsilon0_from_projection`, `M_PCF_eq_pi_div_eps0`, which exist in `03-crystalline-worldsheet/lean/CW6_complete_v2.lean`) and are external names, so contract §6.5 keeps them with their `\cite`, not in this repository's tag | the author's call: `\witness[M8\_epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{CW6}` beside the claim |
+| 19 | 800 / 798 — `p:seisraiz` | the $6\sqrt3$ hexagon identities (items (2)–(4); item (1) now carries its own tag) | no declaration of the hexagon identities; the two external Lean names were sitting **inside the citation** of CW6, and contract §6.5 wants them in a tag beside the claim — **executed by CIT-002**: `\witness[M8\_epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}` at item (1), statement untouched | what remains: a declaration of the hexagon identities (items (2)–(4) keep the class-pure `[P]`), or the author splits the mark; see the name-verification note in *Rows left to the author* |
 | 20 | 830 / 828 — `p8` | the orientation character $\operatorname{sgn}=(-1)^{k-1}=\det F^{k-1}$ | `state.parity_throat` is the mod-4 restatement, cited at `p18` | a declaration of the sign character |
 | 21 | 841 / 839 — `p8` | the sign $(\det J)^{k-1}$ | no declaration | a declaration of the sign |
 | 22 | 846 / 844 — `p:3d` | the $D_6$ lattice, determinant $4$, $60$ roots | no lattice material in the corpus | a declaration of the lattice data |
@@ -78,19 +79,65 @@ covers both files, exactly as WIT-002 §3 counted them.
 
 ## Rows left to the author
 
-1. **The external Lean names of `p:seisraiz`** still print inside the
-   citation's parenthesis instead of inside a tag beside it (row 19). The
-   contract's form is `\witness[name]{P}~in~\cite{CW6}`; converting it is a
-   statement-guarded edit of a citation sentence, so it waits for a GO.
-2. **The figure parentheticals** `(\texttt{fig00})` … `(\texttt{fig26})`
+1. **The external Lean names of `p:seisraiz` are converted (CIT-002,
+   GO executed).** Item (1) now carries
+   `\witness[M8\_epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}`
+   beside the claim CW6 carries, the names are out of the citation
+   parenthesis, and the sentence's mathematics is unchanged. What remains
+   of row 19: the proposition's own mark (800 / 798) stays class-pure,
+   because items (2)–(4) still have no declaration.
+   **Name-verification note (open):** of the two names,
+   `M_PCF_eq_pi_div_eps0` does exist in
+   `03-crystalline-worldsheet/lean/CW6_complete_v2.lean` (line 1638,
+   inside `namespace PaperS2`); `M8_epsilon0_from_projection` does **not**
+   exist under that name in any tracked file of the family — the `[M8]`
+   theorem there is `epsilon0_from_projection` (lines 257–258), while
+   03's own `tmp/ledger_mapping.json` records the qualified form
+   `PaperS2.M8_epsilon0_from_projection`. The delivered names are
+   preserved verbatim (statement-guarded: CIT-002 did not rename a
+   sibling's declaration); which form the tag should print is the
+   author's call. The same two names are why `witness-inventory` now
+   reports **4 non-standard id parts** (an initial capital each, ×2
+   files): the family lint wants snake_case or a namespace-qualified
+   declaration. Not a gate — `inventory:check` only measures drift.
+2. **LEAN-002 open row O3 — the `lean_espejo_puente.py` mentions.** Two
+   remain after WIT-003 removed the manuscript glosses:
+   `lean/holographic_bridge.lean` L11 (the module header claim *Every
+   statement is checked with exact arithmetic in `lean_espejo_puente.py`*)
+   and `docs/figures.md:144` (documentation, not a claim). O2 — the one
+   check only that script owned, `3.14159 < π < 3.14160` — is **closed**
+   by CIT-002's test in `tests/test_klein_sphere_densification.py`, so
+   the header claim can now be dropped or re-pointed at the suite:
+   author's call, with the duplication proof at LEAN-002 §4.
+3. **Citation rows (CIT-002).** Three records stay uncited in both
+   manuscripts while remaining in `citation.csl.json` and in both printed
+   bibliographies: `coxeter1973` (all six CIT-001 candidate sites read —
+   term-of-art uses whose sourced statement is computed here or
+   attributed to Springer), `moodypatera1993` and `shcherbak1988` (no
+   candidate; the icosian/quasicrystal and 3D reflection-group claims
+   were read and none leans on those works). Each row carries the claim
+   context read and the sites considered — **pending for the principal
+   author**, who may cite one at a site this wave did not earn, or rule
+   that the register stays uncited for this version. One row for the
+   four sibling-side divergences reported by CIT-001 (`03`
+   Conway–Sloane year, `01` Connes year, `08` CW6 creator order, `09`
+   PPT volume): zero siblings touched, report-only, left with their
+   owners.
+4. **Deferred to the next major version.** The R4 per-artifact shape of
+   `docs/citations.md` §1 — each artifact `\addbibresource`-ing only its
+   own `src/bibliography/<id>.bib` and dropping `\nocite{*}` — still
+   needs an author ruling, because it would print the 34 cited records
+   instead of the full 37-entry register. The emissions themselves are
+   no longer empty (CIT-002): both hold 34 of the 37.
+5. **The figure parentheticals** `(\texttt{fig00})` … `(\texttt{fig26})`
    and `(\texttt{\_fig\_densifica})` were **kept**: they name figures, not
    superseded scripts, and rule 9 governs the filename *inside a tag*.
    WIT-002's open row 3 named only the four delivered scripts; those four
    are now gone from both manuscripts.
-3. **`p19`'s mark** (row 39) is the one gap that can be closed by an
+6. **`p19`'s mark** (row 39) is the one gap that can be closed by an
    editorial split rather than by Lean: the first clause already has its
    declaration.
-4. **The hedging pass** of WIT-003 found three hedges around statements
+7. **The hedging pass** of WIT-003 found three hedges around statements
    and fixed them (both files); nothing else in the manuscript hedges a
    claim — the scan and its word list are in WIT-003 §5.
 
