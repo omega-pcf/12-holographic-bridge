@@ -1,6 +1,14 @@
 \pdfoutput=1
 \documentclass[11pt,reqno]{amsart}
 \usepackage[utf8]{inputenc}
+% Glyphs the reference records print (CIT-001): the family's math
+% alphanumerics in the self-citation titles, their subscript, and the star of
+% the C*-algebra titles. Without a declaration pdflatex drops the character
+% silently, so the record and the declaration land together.
+\DeclareUnicodeCharacter{2217}{\ensuremath{*}}
+\DeclareUnicodeCharacter{1D53D}{\ensuremath{\mathbb{F}}}
+\DeclareUnicodeCharacter{2131}{\ensuremath{\mathcal{F}}}
+\DeclareUnicodeCharacter{2081}{\textsubscript{1}}
 \usepackage[T1]{fontenc}
 \usepackage[british]{babel}
 \usepackage{amsmath,amssymb,amsthm}
@@ -14,6 +22,14 @@
 \renewcommand{\floatpagefraction}{0.8}\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
 \graphicspath{{images_en/}}
 \usepackage{xcolor}\definecolor{linkred}{rgb}{0.78,0.08,0.12}
+% Family biblatex line (docs/citations.md §3): the reference list prints from
+% src/bibliography.bib, which `pnpm run build` regenerates from
+% citation.csl.json. No \cite site exists yet in either manuscript — placing
+% one is the principal author's editorial call — so \nocite{*} keeps all 37
+% delivered entries visible (CIT-001).
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true,doi=true,url=true,isbn=false]{biblatex}
+\addbibresource{src/bibliography.bib}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}}}
 \usepackage{hyperref}
 \hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
 \setlength{\emergencystretch}{3em}
@@ -1606,45 +1622,8 @@ their holders.}\label{fig:epilogo}
 \end{multicols}
 
 \begin{multicols}{2}[\section*{References}][5cm]\footnotesize\raggedright\clubpenalty=0\widowpenalty=0\interlinepenalty=0\setlength{\parskip}{1.5pt plus 1pt}
-\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\leftmargin}{1em}
-\item \emph{The holographic celestial palace} (\emph{Palacio celeste} v2).
-\item J.~A.~Gonz\'alez Garc\'ia \emph{et al.}, \emph{The Hilbert--P\'olya Operator and the Primitive Structure of the Complex Plane} (HPPS), Zenodo, 10.5281/zenodo.17619486.
-\item J.~A.~Gonz\'alez Garc\'ia \emph{et al.}, \emph{Odd Zeta Values from Pentagonal $\mathbb F_1$-Descent} (F1), Zenodo, 10.5281/zenodo.19492791.
-\item H.~Busemann, \emph{The Geometry of Geodesics}, Academic Press, 1955.
-\item A.~Connes, \emph{Noncommutative Geometry}, Academic Press, 1994.
-\item J.~H.~Conway, The automorphism group of the 26-dimensional even unimodular Lorentzian lattice, \emph{J.\ Algebra} 80 (1983) 159--163.
-\item J.~H.~Conway, N.~J.~A.~Sloane, \emph{Sphere Packings, Lattices and Groups}, Springer, 3rd ed., 1999.
-\item H.~S.~M.~Coxeter, \emph{Regular Polytopes}, Dover, 1973.
-\item E.~G.~Effros, C.~L.~Shen, Approximately finite C$^*$-algebras and continued fractions, \emph{Indiana Univ.\ Math.\ J.} 29 (1980) 191--204.
-\item V.~Elser, N.~J.~A.~Sloane, A highly symmetric four-dimensional quasicrystal, \emph{J.\ Phys.\ A} 20 (1987) 6161--6168.
-\item A.~Hatcher, \emph{Algebraic Topology}, Cambridge, 2002.
-\item R.~V.~Moody, J.~Patera, Quasicrystals and icosians, \emph{J.\ Phys.\ A} 26 (1993) 2829--2853.
-\item H.~R.~Morton, Symmetric products of the circle, \emph{Proc.\ Cambridge Philos.\ Soc.} 63 (1967) 349--352.
-\item H.-V.~Niemeier, Definite quadratische Formen der Dimension 24 und Diskriminante 1, \emph{J.\ Number Theory} 5 (1973) 142--178.
-\item M.~Pimsner, D.~Voiculescu, Imbedding the irrational rotation C$^*$-algebra into an AF-algebra, \emph{J.\ Operator Theory} 4 (1980) 201--210.
-\item M.~A.~Rieffel, C$^*$-algebras associated with irrational rotations, \emph{Pacific J.\ Math.} 93 (1981) 415--429.
-\item D.~Rolfsen, \emph{Knots and Links}, Publish or Perish, 1976.
-\item O.~P.~Shcherbak, Wavefronts and reflection groups, \emph{Russian Math.\ Surveys} 43 (1988) 149--194.
-\item J.-P.~Serre, \emph{Trees}, Springer, 1980.
-\item J.~A.~Gonz\'alez Garc\'ia \emph{et al.}, \emph{The Crystalline Worldsheet} (CW6), Zenodo, 10.5281/zenodo.21343602, with \texttt{CW6\_complete\_v2.lean}.
-\item J.~H.~Conway, D.~A.~Smith, \emph{On Quaternions and Octonions}, A K Peters, 2003.
-\item J.~H.~Conway, S.~P.~Norton, Monstrous moonshine, \emph{Bull.\ London Math.\ Soc.} 11 (1979) 308--339.
-\item I.~Frenkel, J.~Lepowsky, A.~Meurman, \emph{Vertex Operator Algebras and the Monster}, Academic Press, 1988.
-\item R.~L.~Griess, The friendly giant, \emph{Invent.\ Math.} 69 (1982) 1--102.
-\item J.~McKay, Graphs, singularities, and finite groups, \emph{Proc.\ Sympos.\ Pure Math.} 37 (1980) 183--186.
-\item L.~R.~Ford, Fractions, \emph{Amer.\ Math.\ Monthly} 45 (1938) 586--601.
-\item F.~Klein, \emph{Vorlesungen \"uber das Ikosaeder}, Teubner, 1884.
-\item W.~Duke, Continued fractions and modular functions, \emph{Bull.\ AMS} 42 (2005) 137--162.
-\item S.~Pasterski, A.~Puhm, E.~Trevisani, Celestial diamonds: conformal multiplets in celestial CFT, \emph{JHEP} 11 (2021) 072, arXiv:2105.03516.
-\item K.~Costello, N.~M.~Paquette, Celestial holography meets twisted holography: 4d amplitudes from chiral correlators, \emph{JHEP} 10 (2022) 193, arXiv:2201.02595.
-\item H.~Pratt (dir.), J.~W.~Dunn (story), \emph{The Pink Blueprint}, animated short of the Pink Panther series, DePatie--Freleng, United Artists, 1966.
-\item J.~de Boer, S.~N.~Solodukhin, A holographic reduction of Minkowski space-time, \emph{Nucl.\ Phys.\ B} 665 (2003) 545--593, arXiv:hep-th/0303006.
-\item C.~Chevalley, Invariants of finite groups generated by reflections, \emph{Amer.\ J.\ Math.} 77 (1955) 778--782.
-\item J.~E.~Humphreys, \emph{Reflection Groups and Coxeter Groups}, Cambridge, 1990.
-\item H.~Kogelnik, T.~Li, Laser beams and resonators, \emph{Appl.\ Opt.} 5 (1966) 1550--1567.
-\item T.~A.~Springer, Regular elements of finite reflection groups, \emph{Invent.\ Math.} 25 (1974) 159--198.
-\item G.~van der Geer, \emph{Hilbert Modular Surfaces}, Springer, 1988.
-\end{itemize}
+\nocite{*}
+\printbibliography[heading=none]
 \end{multicols}
 
 \end{document}
