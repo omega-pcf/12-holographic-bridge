@@ -15,8 +15,8 @@
 ## Setup
 
 ```bash
-git clone https://github.com/omega-pcf/09-hcp.git
-cd 09-hcp
+git clone https://github.com/omega-pcf/12-holographic-bridge.git
+cd 12-holographic-bridge
 pnpm install
 ```
 
