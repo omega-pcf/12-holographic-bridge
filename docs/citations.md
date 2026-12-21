@@ -277,18 +277,36 @@ unverifiable or blocked. Each record carries exactly one
   edited (`03` Conway–Sloane year, `01` Connes year, `08` CW6 creator
   order, `09` PPT volume).
 
-**The addressing row (open, the principal author's call).** Neither source
-carries a `\cite` site — every occurrence of the token in `main.tex` and
-`main_en.tex` is a comment or the witness macro's own token test — so the
-list prints from `\nocite{*}`: complete, but 37 of 37 entries uncited.
-Because nothing is cited, the per-artifact emissions of §1 are empty
-(`src/bibliography/bridge-es.bib` and `src/bibliography/bridge-en.bib`
-hold 0 of the 37 records) while `src/bibliography.bib` holds all 37. The
-proposal — candidate sites where each work is already named in the prose,
-29 of 37 records with at least one candidate and the 8 with none listed —
-is CIT-001 §Author row; what that row asks for is the `\cite` sites
-themselves, or an explicit ruling to keep the list uncited for the current
-version. This document does not decide it.
+**The addressing layer (applied; CIT-002).** Neither source carried a
+`\cite` site at CIT-001 — every occurrence of the token was a comment or
+the witness macro's own token test. Both now do: **60 `\cite` tokens per
+file, identical key order across the mirror (asserted before the applier
+wrote), 34 of the 37 records cited**, each one placed only where the
+claim sentence earns the reference, read site by site rather than taken
+from CIT-001's proposal table (CIT-002 §2). The list still prints from
+`\nocite{*}`: **37 entries in both PDFs**, nothing dropped from
+`citation.csl.json`. The per-artifact emissions of §1 are no longer
+empty: the build now writes the cited subset — `src/bibliography/bridge-es.bib`
+and `src/bibliography/bridge-en.bib` each hold **34 of
+the 37 records** (0 while nothing was cited), while
+`src/bibliography.bib` holds all 37.
+
+**What stays uncited (3 of 37).** `coxeter1973`, `moodypatera1993`,
+`shcherbak1988`. CIT-001's six candidate sites for Coxeter were read
+against the sentences: every one is a term-of-art use whose sourced
+statement is either computed in the manuscript or attributed to Springer,
+so no site was forced. Moody–Patera and Shcherbak had no candidate: the
+icosian/quasicrystal claims and the 3D reflection-group claims were read
+in full and none leans on those two works. All three records stay in
+`citation.csl.json` and print in both bibliographies; each is a
+pending-for-author row in `docs/handover.md` carrying the claim context
+that was read.
+
+**The divergences are unchanged and reconciled by content.** The
+register is what the PDFs print: `pdftotext` quotes for the three
+bibitem-vs-register entries (Elser pages, Duke pages, McKay year) are in
+CIT-002 §5, and the delivered wording survives nowhere outside the two
+reports that recorded it.
 
 **Self-citation regions.** The `badge` and `citation` regions of
 `README.md`, and the `version` / `received` regions of the artifact
