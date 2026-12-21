@@ -9,6 +9,7 @@ docs/
 ├── README.md          # This file
 ├── architecture.md    # Release system architecture
 ├── citations.md       # two-raw-file citation pipeline and witness contract
+├── handover.md        # this repository's gaps: one row per unverifiable P mark
 ├── installation.md    # Prerequisites and setup
 ├── style-guide.md     # Family style guide v2.2: editorial (§1–§12), code quality D1–D7 (§13), tex/proofreading (§14)
 ├── style/             # Portable extracts of the style guide
@@ -37,6 +38,12 @@ inventories, decision logs, verdict tables — goes to `docs/reports/`.
 
 - **architecture.md**: Tech stack, execution flow, reproducibility measures, scripts structure.
 - **citations.md**: How `package.json` and `citation.csl.json` drive the bibliography, CITATION.cff and .zenodo.json; §8 is an index: it points to the family standard in `witness-contract.md` §6 (the quantified inline / line-of-its-own criterion is §6.10) and to this repository's applied state in `reports/`; §9 records this repository's citation layer itself — its 37 records, their registry verification, the `\nocite{*}` bridge and the gates that protect them.
+- **handover.md**: The gaps of this repository's witness apparatus — one row per `P`
+  mark of the two manuscripts that carries no declaration id, with the claim, why no
+  declaration of the Lean corpus carries it and what would close it, plus the rows left
+  to the author. The one document at this level that is tied to a repository state (the
+  wave that created it asked for it here, next to the reports that evidence each row);
+  `docs/reports/` holds the per-site evidence, `witness-contract.md` §6 the rules.
 - **installation.md**: Prerequisites and setup instructions.
 - **style-guide.md**: The family style guide (v2.2): editorial rules (§1–§12), including the rigorous IMRAD structure of §7 (section roles, antecedent before use, discourse thread, and the principal author's exclusive decision on moving content between sections), the software-quality doctrine D1–D7 (§13) and the tex/proofreading pipeline with its cited sources (§14). Generic across the family: this repository's own conventions are linked, never copied — the standard and its rationale in `witness-contract.md`, grammar rules in `style/grammar.md`.
 - **style/grammar.md**: The grammar and usage rules extracted from `style-guide.md` §1.5 — language-neutral (complete structure, agreement, clear reference, voice, punctuation, economy), worked in Spanish, English, French and Italian, with the RAE-checked Spanish `se` verbs and their sources.
