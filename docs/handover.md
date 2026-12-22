@@ -80,26 +80,36 @@ covers both files, exactly as WIT-002 §3 counted them.
 ## Rows left to the author
 
 1. **The external Lean names of `p:seisraiz` are converted (CIT-002,
-   GO executed).** Item (1) now carries
-   `\witness[M8\_epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}`
+   GO executed; name-verified by NAME-001).** Item (1) now carries
+   `\witness[epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}`
    beside the claim CW6 carries, the names are out of the citation
    parenthesis, and the sentence's mathematics is unchanged. What remains
    of row 19: the proposition's own mark (800 / 798) stays class-pure,
    because items (2)–(4) still have no declaration.
-   **Name-verification note (open):** of the two names,
+   **Name-verification note (NAME-001, resolved):** of the two names,
    `M_PCF_eq_pi_div_eps0` does exist in
    `03-crystalline-worldsheet/lean/CW6_complete_v2.lean` (line 1638,
-   inside `namespace PaperS2`); `M8_epsilon0_from_projection` does **not**
-   exist under that name in any tracked file of the family — the `[M8]`
-   theorem there is `epsilon0_from_projection` (lines 257–258), while
+   inside `namespace PaperS2`) and was left exactly as delivered;
+   `M8_epsilon0_from_projection` did **not** exist under that name in any
+   tracked file of the family — the `[M8]` theorem there is
+   `epsilon0_from_projection` (lines 257–259, same namespace), while
    03's own `tmp/ledger_mapping.json` records the qualified form
-   `PaperS2.M8_epsilon0_from_projection`. The delivered names are
-   preserved verbatim (statement-guarded: CIT-002 did not rename a
-   sibling's declaration); which form the tag should print is the
-   author's call. The same two names are why `witness-inventory` now
-   reports **4 non-standard id parts** (an initial capital each, ×2
+   `PaperS2.M8_epsilon0_from_projection`. NAME-001 confirmed the identity
+   on content, not on plausibility: the tag's claim quotes
+   $\varepsilon_0=\pi_{\mathrm{PCF}}(\sin\frac\pi6,\log\gold,\pi)$ and
+   the declaration states
+   `projection_PCF (Real.sin (π/6)) (Real.log φ) π = epsilon_0`, and 03's
+   own tags print the bare name (`src/chapters/02-methods.tex` lines 346
+   and 457), so both manuscripts now print `epsilon0_from_projection`
+   with the tag's sentence, its `\cite` and its mark class byte-identical.
+   The surviving name is why `witness-inventory` reports **2
+   non-standard id parts** (`M_PCF_eq_pi_div_eps0` ×2
    files): the family lint wants snake_case or a namespace-qualified
-   declaration. Not a gate — `inventory:check` only measures drift.
+   declaration, and the only standard alternative — the `PaperS2.`
+   prefix — appears in no sibling tag (0 qualified ids measured across
+   the nine sibling manuscripts), so the raw name of the carrying
+   repository is kept. Not a gate — `inventory:check` only measures
+   drift.
 2. **LEAN-002 open row O3 — the `lean_espejo_puente.py` mentions.** Two
    remain after WIT-003 removed the manuscript glosses:
    `lean/holographic_bridge.lean` L11 (the module header claim *Every
