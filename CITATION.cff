@@ -367,10 +367,10 @@ references:
         given-names: Jorge Armando
       - family-names: González García
         given-names: Víctor Manuel
-      - family-names: Dressler Pérez
-        given-names: Itzel Marion
       - family-names: García Ordóñez
         given-names: Luz María
+      - family-names: Dressler Pérez
+        given-names: Itzel Marion
     doi: 10.5281/zenodo.21343602
     identifiers:
       - type: doi
@@ -383,7 +383,7 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Zenodo
-    notes: "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+    notes: "Preprint. Registry check: DataCite, 2026-12-22; fields match."
     type: article
   - authors:
       - family-names: Conway

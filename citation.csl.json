@@ -497,12 +497,12 @@
         "family": "González García"
       },
       {
-        "given": "Itzel Marion",
-        "family": "Dressler Pérez"
-      },
-      {
         "given": "Luz María",
         "family": "García Ordóñez"
+      },
+      {
+        "given": "Itzel Marion",
+        "family": "Dressler Pérez"
       }
     ],
     "issued": {
@@ -514,7 +514,7 @@
     },
     "DOI": "10.5281/zenodo.21343602",
     "URL": "https://doi.org/10.5281/zenodo.21343602",
-    "note": "Preprint. Registry check: DataCite, 2026-12-20; fields match."
+    "note": "Preprint. Registry check: DataCite, 2026-12-22; fields match."
   },
   {
     "id": "conwaysmith2003",
