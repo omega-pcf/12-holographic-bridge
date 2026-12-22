@@ -1,6 +1,6 @@
 {
   "name": "@omega-pcf/12-holographic-bridge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo",
   "metadata": {
     "citationKey": "Gonzalez2026HolographicBridge",
@@ -34,7 +34,7 @@
         "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
       }
     ],
-    "dateReleased": "2026-12-20",
+    "dateReleased": "2026-12-22",
     "receivedDate": ""
   },
   "artifacts": [
