@@ -121,15 +121,13 @@ marks is unchanged at 46 per file (45 gap rows + the gloss mark of the
    stay structurally identical (the EN's legacy `\allowbreak{}` inside
    that id went with it, which the preamble's own `\brk@us`
    line-breaking comment already asks for).
-2. **LEAN-002 open row O3 — the `lean_espejo_puente.py` mentions.** Two
-   remain after WIT-003 removed the manuscript glosses:
-   `lean/holographic_bridge.lean` L11 (the module header claim *Every
-   statement is checked with exact arithmetic in `lean_espejo_puente.py`*)
-   and `docs/figures.md:144` (documentation, not a claim). O2 — the one
-   check only that script owned, `3.14159 < π < 3.14160` — is **closed**
-   by CIT-002's test in `tests/test_klein_sphere_densification.py`, so
-   the header claim can now be dropped or re-pointed at the suite:
-   author's call, with the duplication proof at LEAN-002 §4.
+2. **LEAN-002 open row O3 — the `lean_espejo_puente.py` mentions —
+   CLOSED by LEAN-003 (2026-12-22).** The operator ruled *drop*: the
+   module-header claim at `lean/holographic_bridge.lean` L11 is gone, and
+   `docs/figures.md:144` now records the script only as *superseded and
+   not carried* (provenance, not a claim). O2 had already closed through
+   CIT-002's test in `tests/test_klein_sphere_densification.py`; the
+   duplication proof stays at LEAN-002 §4. Nothing is left open here.
 3. **Citation rows (CIT-002 §3 carries the full read; the context is
    here).** Three records stay uncited in both manuscripts while
    remaining in `citation.csl.json` and in both printed bibliographies:
