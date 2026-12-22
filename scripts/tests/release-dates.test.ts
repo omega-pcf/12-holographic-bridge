@@ -54,7 +54,7 @@ function regionOf(text: string): string {
  * prints no `Received:` at all (DEC-002). */
 const FIRST_DEPOSIT_DAY = '';
 /** The declared release date: the value `metadata.dateReleased` must carry. */
-const DATE_RELEASED_DAY = '2026-12-20';
+const DATE_RELEASED_DAY = '2026-12-22';
 
 /** The record store of a repository that has none yet (scaffold wave): the
  * wall-clock claim needs a renderable CFF, and citation.ts cannot render one
