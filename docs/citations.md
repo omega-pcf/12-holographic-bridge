@@ -308,6 +308,26 @@ bibitem-vs-register entries (Elser pages, Duke pages, McKay year) are in
 CIT-002 §5, and the delivered wording survives nowhere outside the two
 reports that recorded it.
 
+**Identity language (IDENT-001, 2026-12-22).** The work-level identity
+of the two raw files is English-canonical: `package.json` `description`,
+top-level `keywords`, `metadata.abstract` and `metadata.language` (`eng`,
+ISO 639) carry the text of `main_en.tex` — root title, abstract with
+`\gold`/`\Z` resolved to φ/ℤ, and the printed keyword line split on `"; "`
+(TeX markup stripped as the Spanish catalog already stripped it).
+`CITATION.cff`, `.zenodo.json` and the README citation region are
+projections of those values through `pnpm run metadata` /
+`pnpm run selfcitations`; the shape of every keywords-bearing field is
+unchanged (array of 11 unique strings). The per-artifact
+`artifacts[].keywordsPrinted` stays per language: the ES PDF still
+prints `cuerda; puente $K$; …` from `artifacts[bridge-es]` and the EN
+PDF prints its own line, so Spanish lives exactly where the family
+design puts it. The minted record behind concept DOI
+`10.5281/zenodo.25540422` (v0.2.0) keeps its Spanish title, abstract,
+keywords and `language`: a published deposit is immutable, and the
+next release/deposit renders English from the same IR. The audit, the
+schema-shape proof and the keyword/MSC proposals are
+[`IDENT-001`](reports/20261222_IDENT-001_identity_en_switch_schema_parity_and_classification.md).
+
 **Self-citation regions.** The `badge` and `citation` regions of
 `README.md`, and the `version` / `received` regions of the artifact
 sources, are written by `scripts/tasks/selfcitations.ts` from
