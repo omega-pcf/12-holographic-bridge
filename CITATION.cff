@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: For the manuscript, cite the preferred-citation entry below; for this
   software, cite the metadata in this file.
-title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
-  unidimensional hasta el grupo monstruo"
+title: "The Holographic Bridge K, a dimension of dimensions: From the
+  one-dimensional vector to the Monster group"
 type: software
 version: 0.2.0
 date-released: 2026-12-22
@@ -27,36 +27,37 @@ authors:
 repository-code: https://github.com/omega-pcf/12-holographic-bridge
 license: CC-BY-4.0
 keywords:
-  - cuerda
-  - puente K
-  - razón áurea
-  - anillos
-  - órbitas periódicas
-  - garganta dorada
-  - foliación densa
-  - estado de Poisson
+  - string
+  - bridge K
+  - golden ratio
+  - rings
+  - periodic orbits
+  - golden throat
+  - dense foliation
+  - Poisson state
   - E8
   - Leech
-  - grupo monstruo
-abstract: "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda
-  sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo
-  llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la
-  frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la
-  recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un
-  retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En
-  cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una
-  órbita periódica, un nudo torico, un retículo); al subir de nivel los cierres
-  tienden a un límite que no cierra, una foliación densa con álgebra no
-  conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del
-  término k en el nivel σ: suma log φ por nivel, la traslación de la garganta
-  dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de
-  Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es
-  una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la
-  cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en
-  rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el
-  factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y
-  ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus
-  grupos son finitos y el paso viene de la unidad φ."
+  - Monster group
+abstract: "A single equation, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), measures how a string
+  over ℤ[φ] passes from the commutative to the noncommutative. We call this
+  passage the bridge K. The passage occurs on going up a level, which multiplies
+  the frequency by φ, and it is read in every dimension: the same string runs
+  through the line, the circle, the sphere, S³ and the throat H⁵, and in
+  dimension d it is a lattice of rank d−1 over ℤ[φ] whose roots live on the
+  sphere S^(d−2). In each dimension the string closes in a commutative object (a
+  ring, a periodic orbit, a torus knot, a lattice); as the level rises, the
+  closures tend to a limit that does not close, a dense foliation with a
+  noncommutative algebra. The bridge between the two is the path, and it is
+  measured by K_k(σ) = −log of the term k at level σ: it adds log φ per level,
+  the translation of the golden throat H^(m+1), and log(k+1) per point. K is the
+  modular operator of a Poisson state, and its mode, the typical dimension,
+  grows by φ at each level: this is why it is a dimension of dimensions. The
+  construction runs from the line to 5D, where the string is E₈ and the chain
+  returns to the line through 𝔽₅, and continues to Leech in rank 12 and,
+  through the literature, to the Monster. The step log φ, the factor φ and the ½
+  are preserved; the symmetry and the arithmetic change at breaking points; and
+  no lattice, from E₈ to the Monster, recovers K from its symmetry, because
+  their groups are finite and the step comes from the unit φ."
 references:
   - type: article
     title: "The holographic celestial palace: Between Palatial Twistor Theory,
@@ -667,8 +668,8 @@ references:
 doi: 10.5281/zenodo.25540422
 preferred-citation:
   type: article
-  title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
-    unidimensional hasta el grupo monstruo"
+  title: "The Holographic Bridge K, a dimension of dimensions: From the
+    one-dimensional vector to the Monster group"
   authors:
     - family-names: González García
       given-names: Jorge Armando
