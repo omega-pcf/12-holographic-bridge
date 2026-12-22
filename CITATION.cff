@@ -664,6 +664,7 @@ references:
     publisher:
       name: Springer
     type: book
+doi: 10.5281/zenodo.25540422
 preferred-citation:
   type: article
   title: "El puente holográfico K, una dimensión de dimensiones: Desde el vector
@@ -687,4 +688,4 @@ preferred-citation:
       affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
         Division, Naucalpan de Juárez, State of Mexico, Mexico
   year: 2026
-  url: https://github.com/omega-pcf/12-holographic-bridge
+  doi: 10.5281/zenodo.25540422

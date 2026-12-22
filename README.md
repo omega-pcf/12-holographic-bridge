@@ -1,6 +1,7 @@
 # El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo
 
 <!-- selfcite:begin id="badge" -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25540422.svg)](https://doi.org/10.5281/zenodo.25540422)
 <!-- selfcite:end id="badge" -->
 
 ## Authors
@@ -21,7 +22,7 @@ Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda so
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo*. Preprint. Repository: [omega-pcf/12-holographic-bridge](https://github.com/omega-pcf/12-holographic-bridge).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo*. Preprint. DOI: [10.5281/zenodo.25540422](https://doi.org/10.5281/zenodo.25540422).
 
 ```bibtex
 @article{Gonzalez2026HolographicBridge,
@@ -29,7 +30,8 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
   title   = {El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo},
   journal = {Preprint},
   year    = {2026},
-  url     = {https://github.com/omega-pcf/12-holographic-bridge}
+  doi     = {10.5281/zenodo.25540422},
+  url     = {https://doi.org/10.5281/zenodo.25540422}
 }
 ```
 <!-- selfcite:end id="citation" -->

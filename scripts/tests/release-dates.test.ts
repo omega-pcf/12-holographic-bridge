@@ -50,9 +50,9 @@ function regionOf(text: string): string {
   return text.slice(start, text.lastIndexOf('\n', end)).trim();
 }
 
-/** Blank on purpose: this repository has no Zenodo deposit yet, so page 1
- * prints no `Received:` at all (DEC-002). */
-const FIRST_DEPOSIT_DAY = '';
+/** The first Zenodo deposit's date, static by design (DEC-002): page 1
+ * prints `Received:` with it and it never moves with later releases. */
+const FIRST_DEPOSIT_DAY = '2026-12-22';
 /** The declared release date: the value `metadata.dateReleased` must carry. */
 const DATE_RELEASED_DAY = '2026-12-22';
 
