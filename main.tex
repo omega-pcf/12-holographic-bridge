@@ -32,6 +32,11 @@
 \AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}}}
 \usepackage{hyperref}
 \hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
+% TYP-001: the Spanish manuscript is the one delivered WITHOUT the emergency
+% stretch its English counterpart already carries (main_en.tex, same line):
+% line breaking there accepts a loose line instead of an overfull one. Same
+% length, same position, no text touched.
+\setlength{\emergencystretch}{3em}
 
 \renewcommand{\proofname}{Demostraci\'on}
 \newtheorem{teorema}{Teorema}[section]
@@ -786,7 +791,12 @@ $k$ por $\gold$ (es la ley (D9)(v) con $d=2$); en un ambiente de dimensi\'on $n$
 
 \begin{proposicion}[El factor $6\sqrt3$ es el tri\'angulo del bit]\label{p:seisraiz}
 \begin{enumerate}
-\item CW6 deriva $\varepsilon_0=\pi_{\mathrm{PCF}}(\sin\tfrac\pi6,\log\gold,\pi)=\mu\lVert P\rVert\log\gold/3$ y, por la condici\'on de cierre
+% TYP-001: a break hint, zero width, no symbol changed — the first line of this
+% item carries the proposition head and the whole of
+% $\varepsilon_0=\pi_{\mathrm{PCF}}(\sin\tfrac\pi6,\log\gold,\pi)$, which measured
+% 30.97pt past the margin; the comma after $\tfrac\pi6$ is the only earlier
+% break whose line still fits.
+\item CW6 deriva $\varepsilon_0=\pi_{\mathrm{PCF}}(\sin\tfrac\pi6,\allowbreak\log\gold,\pi)=\mu\lVert P\rVert\log\gold/3$ y, por la condici\'on de cierre
 $\varepsilon_0M=\pi$, $M=d^2\pi/(\lVert v\rVert\log\gold)$, con $d=3$ la aridad, $\mu=\tfrac12$ el m\'odulo, $\lVert P\rVert=1/\sqrt3$ la norma de
 proyecci\'on y $\lVert v\rVert=\sqrt3/2$ la norma de la divisi\'on isom\'etrica de la tr\'iada (CW6, Teorema de derivaci\'on de $\varepsilon_0$ y
 Proposici\'on ``$M_{\mathrm{PCF}}$ is fixed by the ring'') \witness[epsilon0\_from\_projection, PaperS2.M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}
