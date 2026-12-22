@@ -8,7 +8,7 @@
   for π the cited bounds 3.14159 < π < 3.14160 are used.
   Check with:  lean holographic_bridge.lean
 
-  Every statement is checked with exact arithmetic in `lean_espejo_puente.py`.
+  Every statement is checked by the Lean kernel when this file is built.
 
   Trust note (LEAN-002, 2026-12-21): of the 24 `native_decide` proofs, 22 were
   re-proved with the kernel's `decide`; `corners_unit_only_235` and
