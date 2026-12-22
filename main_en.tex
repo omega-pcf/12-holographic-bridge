@@ -572,7 +572,7 @@ For a segment of length $z$, $\operatorname{vol}\Sym^k([0,z])=z^k/k!$. At $\sigm
 \sum_{k\ge0}\operatorname{vol}\Sym^k=e^{1/\gold},\qquad K_k=\kappa_0-\log\operatorname{vol}\Sym^k .
 \]
 If the segment is closed into the ring, $\Sym^k(S^1)\to S^1$, $\{x_i\}\mapsto\sum x_i$, is a bundle with fiber the simplex $\Delta^{k-1}$
-whose monodromy cyclically permutes its $k$ vertices (Morton 1967~\cite{morton1967}). \witness{P}, checked numerically \witness[\testref{test\_log\_factorial\_is\_the\_monte\_carlo\_volume}]{N} (Monte Carlo $k=2,3,4$).
+whose monodromy cyclically permutes its $k$ vertices (Morton 1967). \witness{P}~in~\cite{morton1967}, checked numerically \witness[\testref{test\_log\_factorial\_is\_the\_monte\_carlo\_volume}]{N} (Monte Carlo $k=2,3,4$).
 \end{proposicion}
 \begin{proof}
 $[0,z]^k$ has volume $z^k$ and $S_k$ divides it into $k!$ congruent chambers; $\Sym^k$ is one of them. The sum is the
@@ -630,7 +630,7 @@ hyperbolic if $\lvert\operatorname{tr}\rvert>2$ ($\Cat$, the string), and $\Cat=
 with two cone points, of orders $2$ and $3$, and one cusp, of area $\pi/3$. An elliptic element has finite order and fixes a point of $H^2$, around which it rotates:
 it is the bit that is preserved; a hyperbolic one fixes no point of $H^2$ and translates along the geodesic between its two fixed points on the boundary,
 stretching by its eigenvalue ($\Cat$ by $\gold^2$): it is the string. For an optical system with an $ABCD$ matrix of determinant $1$ this is the
-stability condition, $\lvert A+D\rvert<2$ (Kogelnik--Li): the square and hexagonal systems of (D9)(ii) are stable and that of $\Cat$ is not (Serre~\cite{serre1980}; Gauss--Bonnet; Kogelnik--Li~\cite{kogelnik1966}). \witness{P}, checked numerically \witness[\testref{test\_the\_cusp\_orbifold\_relations}, \testref{test\_the\_three\_generators\_by\_trace}]{N}
+stability condition, $\lvert A+D\rvert<2$ (Kogelnik--Li): the square and hexagonal systems of (D9)(ii) are stable and that of $\Cat$ is not (Serre~\cite{serre1980}; Gauss--Bonnet; Kogelnik--Li). \witness{P}~in~\cite{kogelnik1966}, checked numerically \witness[\testref{test\_the\_cusp\_orbifold\_relations}, \testref{test\_the\_three\_generators\_by\_trace}]{N}
 \end{proposicion}
 \begin{proof}
 $S^2=-I$ and $(ST)^3=-I$ (computed); the free-product decomposition is that of the Serre tree~\cite{serre1980} of (D9)(ii). The characteristic polynomial is
@@ -787,7 +787,7 @@ $k$ is multiplied by $\gold$ (this is the law (D9)(v) with $d=2$); in an ambient
 \item The value of $\varepsilon_0$ is derived in CW6 as $\pi_{\mathrm{PCF}}(\sin\tfrac\pi6,\log\gold,\pi)=\mu\lVert P\rVert\log\gold/3$, and, by the closure condition
 $\varepsilon_0M=\pi$, $M=d^2\pi/(\lVert v\rVert\log\gold)$, with $d=3$ the arity, $\mu=\tfrac12$ the modulus, $\lVert P\rVert=1/\sqrt3$ the
 projection norm and $\lVert v\rVert=\sqrt3/2$ the norm of the isometric division of the triad (CW6, Theorem deriving $\varepsilon_0$ and
-Proposition ``$M_{\mathrm{PCF}}$ is fixed by the ring'') \witness[epsilon0\_from\_projection, M\_\allowbreak{}PCF\_\allowbreak{}eq\_\allowbreak{}pi\_\allowbreak{}div\_\allowbreak{}eps0]{P}~in~\cite{gonzalez26cw}
+Proposition ``$M_{\mathrm{PCF}}$ is fixed by the ring'') \witness[epsilon0\_from\_projection, PaperS2.M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}
 \item The data of (1) are those of the triangular bit of Props.~\ref{p:orbifold} and~\ref{p:cristal}(2): $\lVert v\rVert=\sqrt3/2$ is the side of the triangle of the
 triad $\tfrac12\omega^k$ and the height $\operatorname{Im}\omega$ of the cone point of order $3$; $\pi/3$ is the angle of that triangle; $\lVert P\rVert=\tan(\pi/6)$,
 the tangent of its half-angle.
@@ -1405,8 +1405,7 @@ $\Z[\zeta_{20}]$ by Prop.~\ref{p:e8ciclo}.
 Let $h=\tfrac12(-\sqrt5+i+j+k)\in\mathcal I$, with $\nu(h)=2$, and
 $\Lambda=\{(x,y,z)\in\mathcal I^3: x\equiv y\equiv z\ (\mathrm{mod}\ \mathcal Ih),\ x+y+z\equiv0\ (\mathrm{mod}\ \mathcal I\bar h)\}$ with
 $Q_\Lambda=\operatorname{Tr}\bigl(\tfrac{\gold}{\sqrt5}(\nu(x)+\nu(y)+\nu(z))\bigr)$. Then $\Lambda$ is even, unimodular, of rank $24$, with no vectors of
-norm $2$ and with $196\,560$ of norm $4$: it is Leech. Multiplication by $\gold$ preserves it, with polynomial $(x^2-x-1)^{12}$ (Niemeier~\cite{niemeier1973}; Conway--Sloane~\cite{conwaysloane1999}).
-\witness{P}, checked numerically \witness[\testref{test\_the\_leech\_lattice\_is\_even\_unimodular\_of\_rank\_twenty\_four}, \testref{test\_the\_leech\_vector\_counts}]{N}
+norm $2$ \witness{P}, checked numerically \witness[\testref{test\_the\_leech\_lattice\_is\_even\_unimodular\_of\_rank\_twenty\_four}]{N}, and with $196\,560$ of norm $4$ \witness[\testref{test\_the\_leech\_vector\_counts}]{N}: it is Leech. Multiplication by $\gold$ preserves it, with polynomial $(x^2-x-1)^{12}$ (Niemeier~\cite{niemeier1973}; Conway--Sloane~\cite{conwaysloane1999}).
 \end{proposicion}
 \begin{proof}
 $h\bar h=2$ gives $2\mathcal I\subset\mathcal Ih,\mathcal I\bar h$; the congruences cut out $12$ dimensions of $\mathcal I^3/2\mathcal I^3\cong\mathbb F_2^{24}$, and
@@ -1472,8 +1471,8 @@ dimension admits a complex structure; on $\mathcal I\otimes\R=\mathbb H$ it is m
 \end{proof}
 
 \begin{proposicion}[The Fibonacci numbers are not structural]\label{p19}
-The dimensions with unit ratio are $\{d+1:d\mid4\}=\{2,3,5\}$; the $8$ is the rank over $\Z$ of the icosians, $2\cdot4$; the $13$ is the throat
-of Leech, $12+1$. These are three different rules and none produces the $21$. \witness{P}
+The dimensions with unit ratio are $\{d+1:d\mid4\}=\{2,3,5\}$ \witness[corners\_unit\_only\_235]{P}; the $8$ is the rank over $\Z$ of the icosians, $2\cdot4$; the $13$ is the throat
+of Leech, $12+1$ \witness{P}. These are three different rules and none produces the $21$.
 \end{proposicion}
 \begin{proof}
 Props.~\ref{p10}, \ref{p11}, \ref{p13b}.

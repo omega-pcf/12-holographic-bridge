@@ -574,7 +574,7 @@ Para un segmento de longitud $z$, $\operatorname{vol}\Sym^k([0,z])=z^k/k!$. En $
 \sum_{k\ge0}\operatorname{vol}\Sym^k=e^{1/\gold},\qquad K_k=\kappa_0-\log\operatorname{vol}\Sym^k .
 \]
 Si se cierra el segmento en el anillo, $\Sym^k(S^1)\to S^1$, $\{x_i\}\mapsto\sum x_i$, es un haz con fibra el s\'implice $\Delta^{k-1}$
-cuya monodrom\'ia permuta c\'iclicamente sus $k$ v\'ertices (Morton 1967~\cite{morton1967}). \witness{P}, verificado num\'ericamente \witness[\testref{test\_log\_factorial\_is\_the\_monte\_carlo\_volume}]{N} (Monte Carlo $k=2,3,4$).
+cuya monodrom\'ia permuta c\'iclicamente sus $k$ v\'ertices (Morton 1967). \witness{P}~in~\cite{morton1967}, verificado num\'ericamente \witness[\testref{test\_log\_factorial\_is\_the\_monte\_carlo\_volume}]{N} (Monte Carlo $k=2,3,4$).
 \end{proposicion}
 \begin{proof}
 $[0,z]^k$ tiene volumen $z^k$ y $S_k$ lo divide en $k!$ c\'amaras congruentes; $\Sym^k$ es una de ellas. La suma es la serie de la
@@ -632,7 +632,7 @@ hiperb\'olico si $\lvert\operatorname{tr}\rvert>2$ ($\Cat$, la cuerda), y $\Cat=
 con dos puntos c\'onicos, de \'ordenes $2$ y $3$, y una c\'uspide, de \'area $\pi/3$. Un el\'iptico tiene orden finito y fija un punto de $H^2$, alrededor del cual gira:
 es el bit que se conserva; uno hiperb\'olico no fija ning\'un punto de $H^2$ y traslada a lo largo de la geod\'esica entre sus dos puntos fijos del borde,
 estirando por su valor propio ($\Cat$ por $\gold^2$): es la cuerda. Para un sistema \'optico de matriz $ABCD$ de determinante $1$ \'esta es la condici\'on de
-estabilidad, $\lvert A+D\rvert<2$ (Kogelnik--Li): los sistemas cuadrado y hexagonal de (D9)(ii) son estables y el de $\Cat$ no (Serre~\cite{serre1980}; Gauss--Bonnet; Kogelnik--Li~\cite{kogelnik1966}). \witness{P}, verificado num\'ericamente \witness[\testref{test\_the\_cusp\_orbifold\_relations}, \testref{test\_the\_three\_generators\_by\_trace}]{N}
+estabilidad, $\lvert A+D\rvert<2$ (Kogelnik--Li): los sistemas cuadrado y hexagonal de (D9)(ii) son estables y el de $\Cat$ no (Serre~\cite{serre1980}; Gauss--Bonnet; Kogelnik--Li). \witness{P}~in~\cite{kogelnik1966}, verificado num\'ericamente \witness[\testref{test\_the\_cusp\_orbifold\_relations}, \testref{test\_the\_three\_generators\_by\_trace}]{N}
 \end{proposicion}
 \begin{proof}
 $S^2=-I$ y $(ST)^3=-I$ (calculado); la descomposici\'on en producto libre es la del \'arbol de Serre~\cite{serre1980} de (D9)(ii). El polinomio caracter\'istico es
@@ -789,7 +789,7 @@ $k$ por $\gold$ (es la ley (D9)(v) con $d=2$); en un ambiente de dimensi\'on $n$
 \item CW6 deriva $\varepsilon_0=\pi_{\mathrm{PCF}}(\sin\tfrac\pi6,\log\gold,\pi)=\mu\lVert P\rVert\log\gold/3$ y, por la condici\'on de cierre
 $\varepsilon_0M=\pi$, $M=d^2\pi/(\lVert v\rVert\log\gold)$, con $d=3$ la aridad, $\mu=\tfrac12$ el m\'odulo, $\lVert P\rVert=1/\sqrt3$ la norma de
 proyecci\'on y $\lVert v\rVert=\sqrt3/2$ la norma de la divisi\'on isom\'etrica de la tr\'iada (CW6, Teorema de derivaci\'on de $\varepsilon_0$ y
-Proposici\'on ``$M_{\mathrm{PCF}}$ is fixed by the ring'') \witness[epsilon0\_from\_projection, M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}
+Proposici\'on ``$M_{\mathrm{PCF}}$ is fixed by the ring'') \witness[epsilon0\_from\_projection, PaperS2.M\_PCF\_eq\_pi\_div\_eps0]{P}~in~\cite{gonzalez26cw}
 \item Los datos de (1) son los del bit triangular de las Props.~\ref{p:orbifold} y~\ref{p:cristal}(2): $\lVert v\rVert=\sqrt3/2$ es el lado del tri\'angulo de la
 tr\'iada $\tfrac12\omega^k$ y la altura $\operatorname{Im}\omega$ del punto c\'onico de orden $3$; $\pi/3$ es el \'angulo de ese tri\'angulo; $\lVert P\rVert=\tan(\pi/6)$,
 la tangente de su semi\'angulo.
@@ -1406,8 +1406,7 @@ $\Z[\zeta_{20}]$ por la Prop.~\ref{p:e8ciclo}.
 Sea $h=\tfrac12(-\sqrt5+i+j+k)\in\mathcal I$, con $\nu(h)=2$, y
 $\Lambda=\{(x,y,z)\in\mathcal I^3: x\equiv y\equiv z\ (\mathrm{mod}\ \mathcal Ih),\ x+y+z\equiv0\ (\mathrm{mod}\ \mathcal I\bar h)\}$ con
 $Q_\Lambda=\operatorname{Tr}\bigl(\tfrac{\gold}{\sqrt5}(\nu(x)+\nu(y)+\nu(z))\bigr)$. Entonces $\Lambda$ es par, unimodular, de rango $24$, sin vectores de
-norma $2$ y con $196\,560$ de norma $4$: es Leech. La multiplicaci\'on por $\gold$ lo preserva, con polinomio $(x^2-x-1)^{12}$ (Niemeier~\cite{niemeier1973}; Conway--Sloane~\cite{conwaysloane1999}).
-\witness{P}, verificado num\'ericamente \witness[\testref{test\_the\_leech\_lattice\_is\_even\_unimodular\_of\_rank\_twenty\_four}, \testref{test\_the\_leech\_vector\_counts}]{N}
+norma $2$ \witness{P}, verificado num\'ericamente \witness[\testref{test\_the\_leech\_lattice\_is\_even\_unimodular\_of\_rank\_twenty\_four}]{N}, y con $196\,560$ de norma $4$ \witness[\testref{test\_the\_leech\_vector\_counts}]{N}: es Leech. La multiplicaci\'on por $\gold$ lo preserva, con polinomio $(x^2-x-1)^{12}$ (Niemeier~\cite{niemeier1973}; Conway--Sloane~\cite{conwaysloane1999}).
 \end{proposicion}
 \begin{proof}
 $h\bar h=2$ da $2\mathcal I\subset\mathcal Ih,\mathcal I\bar h$; las congruencias cortan $12$ dimensiones de $\mathcal I^3/2\mathcal I^3\cong\mathbb F_2^{24}$, y
@@ -1473,8 +1472,8 @@ par admite estructura compleja; en $\mathcal I\otimes\R=\mathbb H$ es la multipl
 \end{proof}
 
 \begin{proposicion}[Los n\'umeros de Fibonacci no son estructurales]\label{p19}
-Las dimensiones con raz\'on unidad son $\{d+1:d\mid4\}=\{2,3,5\}$; el $8$ es el rango sobre $\Z$ de los icosianos, $2\cdot4$; el $13$ es la garganta
-de Leech, $12+1$. Son tres reglas distintas y ninguna produce el $21$. \witness{P}
+Las dimensiones con raz\'on unidad son $\{d+1:d\mid4\}=\{2,3,5\}$ \witness[corners\_unit\_only\_235]{P}; el $8$ es el rango sobre $\Z$ de los icosianos, $2\cdot4$; el $13$ es la garganta
+de Leech, $12+1$ \witness{P}. Son tres reglas distintas y ninguna produce el $21$.
 \end{proposicion}
 \begin{proof}
 Props.~\ref{p10}, \ref{p11}, \ref{p13b}.
