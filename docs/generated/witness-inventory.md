@@ -44,13 +44,11 @@ Ids carried by `N` marks: **118 ids over 53 distinct**.
 | stars (`\LeanStar` body uses) | **0** |
 | `Tier` column in a table | **0** |
 | `pending(D7)` markers | **0** |
-| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **4** |
+| `\witness[…]` id parts that are neither a `\testref`, a snake_case id nor a qualified declaration | **2** |
 | open sites (`(open;`) | **0** |
 
-`\witness[…]` ids that are neither a `\testref`, a snake_case id nor a namespace-qualified declaration (4 occurrences, 4 distinct):
+`\witness[…]` ids that are neither a `\testref`, a snake_case id nor a namespace-qualified declaration (2 occurrences, 2 distinct):
 
-- `M8\_\allowbreak{}epsilon0\_\allowbreak{}from\_\allowbreak{}projection` ×1
-- `M8\_epsilon0\_from\_projection` ×1
 - `M\_PCF\_eq\_pi\_div\_eps0` ×1
 - `M\_\allowbreak{}PCF\_\allowbreak{}eq\_\allowbreak{}pi\_\allowbreak{}div\_\allowbreak{}eps0` ×1
 
