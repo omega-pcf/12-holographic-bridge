@@ -141,7 +141,10 @@ environment variable set (the gate). The family manifest does not move:
 
 The round's zip also carries its verification scripts (`python/`:
 13 files — the 11 round verification scripts plus `icos_core.py` and
-`lean_espejo_puente.py`) and the Palacio source beside its plates. Those
+`lean_espejo_puente.py`, the latter superseded and not carried: the Lean
+corpus and the test suite own those checks
+[VER-001](20261220_VER-001_verification_scripts_ported_to_pytest.md))
+and the Palacio source beside its plates. Those
 belong to wave 6 (`tests/`) and were not touched here beyond being listed
 for the plate comparison; the zip itself is extracted to the scratch
 directory only and never enters the tree.

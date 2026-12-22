@@ -3,18 +3,19 @@
   The single Lean file of the article.
 
   The whole file is Lean 4 core, without Mathlib and without `sorry`: every statement is an equality or a
-  decidable count over ℕ, ℤ, ℤ[φ], ℤ[√5] or 𝔽₅, and is proved with `decide`, `native_decide` or `omega`.
+  decidable count over ℕ, ℤ, ℤ[φ], ℤ[√5] or 𝔽₅, and is proved with `decide` or `omega`.
   PART II: what needed ℝ (the Poisson mode, the height of the ring with π) becomes exact in ℤ[√5];
   for π the cited bounds 3.14159 < π < 3.14160 are used.
   Check with:  lean holographic_bridge.lean
 
-  Every statement is checked with exact arithmetic in `lean_espejo_puente.py`.
+  Every statement is checked by the Lean kernel when this file is built.
 
-  Trust note (LEAN-002, 2026-12-21): of the 24 `native_decide` proofs, 22 were
-  re-proved with the kernel's `decide`; `corners_unit_only_235` and
-  `corners_glued_235` keep `native_decide`, because kernel reduction of their
-  sweeps exceeds `maxRecDepth`/`maxHeartbeats` at the default limits and `omega`
-  cannot close a list goal — those two rest on trusted code generation.
+  Trust note (LEAN-003, 2026-12-22): the last two `native_decide` proofs left by
+  LEAN-002 now close with the kernel's `decide` at the default limits —
+  `corners_unit_only_235` through the arithmetic of `(n−1) ∣ 4` and a truncation
+  of the sweep at n = 6, `corners_glued_235` after `smooth235` became the fuel
+  recursion `strip` (equal to the original range-40 fold, proved in
+  `smooth235_eq`). No statement here rests on trusted code generation.
 -/
 
 /-! ## PART I.1 — ℤ[φ]: the ring of the line (1D) -/
@@ -53,22 +54,128 @@ end z_phi
 def trace_integral (n : Nat) : Bool := (4 % (n - 1) == 0)
 def is_square (n : Nat) : Bool := (List.range (n + 1)).any (fun m => m * m == n)
 
+/-- with n ≥ 2, `trace_integral n` means (n−1) ∣ 4 and so n ≤ 5: only n = 2, 3, 5 -/
+theorem trace_integral_only_235 {n : Nat} (h2 : 2 ≤ n) (h : trace_integral n = true) :
+    n = 2 ∨ n = 3 ∨ n = 5 := by
+  have hdvd : (n - 1) ∣ 4 := Nat.dvd_of_mod_eq_zero (by simp [trace_integral] at h; exact h)
+  have hle : n - 1 ≤ 4 := Nat.le_of_dvd (by omega) hdvd
+  have hc : n = 2 ∨ n = 3 ∨ n = 4 ∨ n = 5 := by omega
+  rcases hc with rfl | rfl | rfl | rfl
+  · exact Or.inl rfl
+  · exact Or.inr (Or.inl rfl)
+  · simp [trace_integral] at h
+  · exact Or.inr (Or.inr rfl)
+
+/-- the sweep predicate of `corners_unit_only_235` cannot hold at n ≥ 6 -/
+theorem corners_pred_lt_six (n : Nat) (h : (n ≥ 2 && !is_square n && trace_integral n) = true) :
+    n < 6 := by
+  have h1 : (n ≥ 2 && !is_square n) = true := (Bool.and_eq_true_iff.mp h).1
+  have ht : trace_integral n = true := (Bool.and_eq_true_iff.mp h).2
+  have h2 : 2 ≤ n := by simpa using (Bool.and_eq_true_iff.mp h1).1
+  have := trace_integral_only_235 h2 ht
+  omega
+
+/-- the sweep up to 2000 only matters below 6: `range 2000` splits at the `take`,
+    the tail carries no member (every n ≥ 6 fails the predicate, by
+    `corners_pred_lt_six`), and the head `range 6` is a kernel computation -/
 theorem corners_unit_only_235 :
     ((List.range 2000).filter (fun n => n ≥ 2 && !is_square n && trace_integral n))
       = [2, 3, 5] := by
-  native_decide
+  rw [← List.take_append_drop 6 (List.range 2000)]
+  simp only [List.take_range]
+  rw [show min 6 2000 = 6 from by decide]
+  simp only [List.range_eq_range', List.drop_range', List.filter_append]
+  rw [show (0 + 6 * 1) = 6 from by decide, show (2000 - 6) = 1994 from by decide]
+  have hsmall : List.filter (fun n => n ≥ 2 && !is_square n && trace_integral n)
+      (List.range' 6 1994) = [] := by
+    rw [List.filter_eq_nil_iff]
+    intro a ha hpa
+    simp only [List.mem_range'] at ha
+    obtain ⟨i, hi, rfl⟩ := ha
+    have hlt : 6 + 1 * i < 6 := corners_pred_lt_six _ (by simpa using hpa)
+    have h6 : 6 ≤ 6 + 1 * i := by omega
+    omega
+  rw [hsmall, List.append_nil]
+  decide
 
 /-- dₙ = (n−1)/gcd(4, n−1); the primes of the solenoid (Prop. of the corners in every dimension) -/
 def dn (n : Nat) : Nat := (n - 1) / Nat.gcd 4 (n - 1)
+
+/-- strip the factor `k` out of `x` at most `fuel` times, stopping as soon as k ∤ x -/
+def strip (k fuel : Nat) (x : Nat) : Nat :=
+  match fuel with
+  | 0 => x
+  | fuel + 1 => if x % k == 0 then strip k fuel (x / k) else x
+
+theorem strip_of_not_div (k s m : Nat) (h : (m % k == 0) = false) : strip k s m = m := by
+  induction s with
+  | zero => rfl
+  | succ s _ => simp [strip, h]
+
+/-- a `foldl` with `fun x _ => g x` only sees the length of the list -/
+theorem foldl_ignore (g : Nat → Nat) (m : Nat) :
+    ∀ (l l' : List Nat), l.length = l'.length →
+      l.foldl (fun x _ => g x) m = l'.foldl (fun x _ => g x) m := by
+  intro l l' h
+  induction l generalizing l' m with
+  | nil =>
+    cases l' with
+    | nil => rfl
+    | cons y ys => simp at h
+  | cons x xs ih =>
+    have h1 : xs.length + 1 = l'.length := by simpa using h
+    obtain ⟨y, ys, hy⟩ := List.exists_cons_of_length_eq_add_one (l := l') (n := xs.length)
+      (by omega)
+    subst hy
+    simp only [List.foldl_cons, List.length_cons] at h1 ⊢
+    exact ih (g m) ys (by omega)
+
+theorem foldl_range_succ (g : Nat → Nat) (m s : Nat) :
+    (List.range (s + 1)).foldl (fun x _ => g x) m =
+      (List.range s).foldl (fun x _ => g x) (g m) := by
+  rw [List.range_eq_range', List.range_eq_range', List.range'_succ]
+  simp [List.foldl_cons]
+  exact foldl_ignore g (g m) _ _ (by simp)
+
+/-- `strip k s` is the s-fold division loop it replaced -/
+theorem strip_eq_foldl (k s m : Nat) :
+    strip k s m =
+      (List.range s).foldl (fun x _ => if x % k == 0 then x / k else x) m := by
+  induction s generalizing m with
+  | zero => rfl
+  | succ s ih =>
+    unfold strip
+    rw [foldl_range_succ]
+    cases h : (m % k == 0) with
+    | true => exact ih (m / k)
+    | false => exact (strip_of_not_div k s m h).symm.trans (ih m)
+
+/-- the solenoid of the corners is glued exactly at the {2,3,5}-smooth conductors
+    (Prop. of the corners in every dimension): divide out 2, 3 and 5 at most 40
+    times each. This fuel recursion is what `smooth235_eq` proves equal to the
+    original three range-40 folds; its shallow kernel reduction is what lets the
+    kernel close `corners_glued_235` with plain `decide` (LEAN-003). -/
 def smooth235 (m : Nat) : Bool :=
-  let r := (List.range 40).foldl (fun x _ => if x % 2 == 0 then x / 2 else x) m
-  let r := (List.range 40).foldl (fun x _ => if x % 3 == 0 then x / 3 else x) r
-  let r := (List.range 40).foldl (fun x _ => if x % 5 == 0 then x / 5 else x) r
+  let r := strip 2 40 m
+  let r := strip 3 40 r
+  let r := strip 5 40 r
   r == 1
+
+/-- the specification `smooth235` was refactored from: three range-40 folds
+    dividing out 2, then 3, then 5 -/
+theorem smooth235_eq (m : Nat) :
+    smooth235 m =
+      let r := (List.range 40).foldl (fun x _ => if x % 2 == 0 then x / 2 else x) m
+      let r := (List.range 40).foldl (fun x _ => if x % 3 == 0 then x / 3 else x) r
+      let r := (List.range 40).foldl (fun x _ => if x % 5 == 0 then x / 5 else x) r
+      r == 1 := by
+  unfold smooth235
+  simp only []
+  rw [strip_eq_foldl, strip_eq_foldl, strip_eq_foldl]
+
 theorem corners_glued_235 :
     ((List.range 27).filter (fun n => n ≥ 2 && !is_square n && smooth235 (dn n)))
-      = [2, 3, 5, 6, 7, 10, 11, 13, 17, 19, 21, 26] := by
-  native_decide
+      = [2, 3, 5, 6, 7, 10, 11, 13, 17, 19, 21, 26] := by decide
 
 /-! ## PART I.3 — 𝔽₅: the chain closes (Prop. of the closing in 𝔽₅) -/
 
