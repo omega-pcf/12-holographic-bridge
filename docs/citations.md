@@ -211,6 +211,21 @@ stops listing records it does not cite.
   `fix(citations): correct Shou2023 author list and publication year`,
   `feat(pipeline): adopt biblatex bibliography from CSL`.
 - Never push without an explicit instruction from the author.
+- **JHEP records keep Crossref's shape**: `volume` = year, `issue` =
+  month-number, `page` = article number — Crossref deposits
+  `10.1007/JHEP11(2021)072` as `volume "2021"`, `issue "11"`,
+  `article-number "72"` (no `page`), and `09-hcp`'s `PPT2021` reproduces
+  it field for field. The competing issue-in-volume form (`volume "11"`)
+  encodes the *printed* citation style `JHEP 11 (2021) 072`, which no
+  register calls volume 11; the family census (SIB-001, 2026-12-22) counts
+  96 JHEP records over the 14 repositories, **62** Crossref-shaped vs
+  **34** issue-in-volume, with each form called "the family convention"
+  by a different sibling report. This rule settles it once: new and
+  amended JHEP records take the Crossref shape (`pasterski2021` and
+  `costello2022` of this repository were aligned to it under RUL-001,
+  2026-12-22); the article number keeps the journal's zero-padded form
+  (`072`) in `page`, the rendering of Crossref's `article-number "72"`
+  that `09`'s AUD-001 confirmed as the same article.
 
 ## 7. Settled style decisions
 
