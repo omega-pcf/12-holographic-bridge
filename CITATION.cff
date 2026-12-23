@@ -38,6 +38,8 @@ keywords:
   - E8
   - Leech
   - Monster group
+  - lattices
+  - quadratic field
 abstract: "A single equation, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), measures how a string
   over ℤ[φ] passes from the commutative to the noncommutative. We call this
   passage the bridge K. The passage occurs on going up a level, which multiplies

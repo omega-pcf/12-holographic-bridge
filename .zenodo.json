@@ -34,7 +34,9 @@
     "Poisson state",
     "E8",
     "Leech",
-    "Monster group"
+    "Monster group",
+    "lattices",
+    "quadratic field"
   ],
   "upload_type": "publication",
   "publication_type": "preprint",

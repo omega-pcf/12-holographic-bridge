@@ -184,7 +184,9 @@
     "Poisson state",
     "E8",
     "Leech",
-    "Monster group"
+    "Monster group",
+    "lattices",
+    "quadratic field"
   ],
   "license": "CC-BY-4.0"
 }
