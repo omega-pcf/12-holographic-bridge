@@ -1,3 +1,3 @@
-d1e33b9353fdd28d14556cf1be4525db09eeb4841f9b2ef7adb8e407ee494b9f  build/bridge-v0.2.0.pdf
-581c55c9f41c1937eec6d97b53acb22463f9a3f18a2e4348b0e8086c432a3956  build/bridge_en-v0.2.0.pdf
-edbd68216f27f670cbbe0664740af34031c0e6c687a06d802cce8ce1ae7dc617  build/merged-v0.2.0.pdf
+b94a100047051e6ee0558abccddb60e6bf9ba0e71ef037ef10ff4384bc666634  build/bridge-v0.2.0.pdf
+079512017bd9ffd51bcddcc6386a44ab486eae92d67b2906d55c84c92db2ea5a  build/bridge_en-v0.2.0.pdf
+782aacc8241f6d1e91699bfb1a253c6ed43097f10c910f6540999c46ddc005de  build/merged-v0.2.0.pdf
