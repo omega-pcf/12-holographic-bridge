@@ -535,11 +535,12 @@ references:
     title: "Celestial diamonds: conformal multiplets in celestial CFT"
     date-published: 2021-01-01
     year: 2021
+    issue: "11"
     journal: Journal of High Energy Physics
-    notes: "arXiv:2105.03516. Registry check: Crossref, 2026-12-20; fields match."
+    notes: "arXiv:2105.03516. Registry check: Crossref, 2026-12-22; fields match."
     start: "072"
     type: article
-    volume: "11"
+    volume: "2021"
   - authors:
       - family-names: Costello
         given-names: K.
@@ -553,11 +554,12 @@ references:
       correlators"
     date-published: 2022-01-01
     year: 2022
+    issue: "10"
     journal: Journal of High Energy Physics
-    notes: "arXiv:2201.02595. Registry check: Crossref, 2026-12-20; fields match."
+    notes: "arXiv:2201.02595. Registry check: Crossref, 2026-12-22; fields match."
     start: "193"
     type: article
-    volume: "10"
+    volume: "2022"
   - authors:
       - family-names: Pratt
         given-names: H.

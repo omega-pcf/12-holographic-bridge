@@ -742,10 +742,11 @@
       ]
     },
     "container-title": "Journal of High Energy Physics",
-    "volume": "11",
+    "volume": "2021",
+    "issue": "11",
     "page": "072",
     "DOI": "10.1007/JHEP11(2021)072",
-    "note": "arXiv:2105.03516. Registry check: Crossref, 2026-12-20; fields match."
+    "note": "arXiv:2105.03516. Registry check: Crossref, 2026-12-22; fields match."
   },
   {
     "id": "costello2022",
@@ -769,10 +770,11 @@
       ]
     },
     "container-title": "Journal of High Energy Physics",
-    "volume": "10",
+    "volume": "2022",
+    "issue": "10",
     "page": "193",
     "DOI": "10.1007/JHEP10(2022)193",
-    "note": "arXiv:2201.02595. Registry check: Crossref, 2026-12-20; fields match."
+    "note": "arXiv:2201.02595. Registry check: Crossref, 2026-12-22; fields match."
   },
   {
     "id": "pratt1966",
