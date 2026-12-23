@@ -44,6 +44,11 @@
       "source": "main.tex",
       "output": "bridge",
       "keywordsPrinted": "cuerda; puente $K$; raz\\'on \\'aurea; anillos; \\'orbitas peri\\'odicas; garganta dorada; foliaci\\'on densa; estado de Poisson; $E_8$; Leech; grupo monstruo",
+      "identity": {
+        "language": "spa",
+        "title": "El puente holográfico K, una dimensión de dimensiones: Desde el vector unidimensional hasta el grupo monstruo",
+        "abstract": "Una sola ecuación, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), mide cómo una cuerda sobre ℤ[φ] pasa de lo conmutativo a lo no conmutativo. A ese tránsito lo llamamos el puente K. El paso ocurre al subir de nivel, multiplicando la frecuencia por φ, y se lee en cada dimensión: la misma cuerda recorre la recta, el círculo, la esfera, S³ y la garganta H⁵, y en la dimensión d es un retículo de rango d−1 sobre ℤ[φ] cuyas raíces viven en la esfera S^(d−2). En cada dimensión la cuerda cierra en un objeto conmutativo (un anillo, una órbita periódica, un nudo tórico, un retículo); al subir de nivel los cierres tienden a un límite que no cierra, una foliación densa con álgebra no conmutativa. El puente entre ambos es el camino, y lo mide K_k(σ) = −log del término k en el nivel σ: suma log φ por nivel, la traslación de la garganta dorada H^(m+1), y log(k+1) por punto. K es el operador modular de un estado de Poisson, y su moda, la dimensión típica, crece por φ en cada nivel: por eso es una dimensión de dimensiones. Se construye desde la recta hasta 5D, donde la cuerda es E₈ y la cadena vuelve a la recta por 𝔽₅, y se sigue hasta Leech en rango 12 y, por la literatura, el monstruo. Se conservan el paso log φ, el factor φ y el ½; cambian la simetría y la aritmética en puntos de quiebre; y ningún retículo, de E₈ al monstruo, recupera K desde su simetría, porque sus grupos son finitos y el paso viene de la unidad φ."
+      },
       "figures": [
         "images/epilogo_pantera.png",
         "images/fig00b_miniaturas.png",
@@ -77,6 +82,11 @@
       "source": "main_en.tex",
       "output": "bridge_en",
       "keywordsPrinted": "string; bridge $K$; golden ratio; rings; periodic orbits; golden throat; dense foliation; Poisson state; $E_8$; Leech; Monster group",
+      "identity": {
+        "language": "eng",
+        "title": "The Holographic Bridge K, a dimension of dimensions: From the one-dimensional vector to the Monster group",
+        "abstract": "A single equation, Σ_{k≥0} φ^(−k)/k! = e^(1/φ), measures how a string over ℤ[φ] passes from the commutative to the noncommutative. We call this passage the bridge K. The passage occurs on going up a level, which multiplies the frequency by φ, and it is read in every dimension: the same string runs through the line, the circle, the sphere, S³ and the throat H⁵, and in dimension d it is a lattice of rank d−1 over ℤ[φ] whose roots live on the sphere S^(d−2). In each dimension the string closes in a commutative object (a ring, a periodic orbit, a torus knot, a lattice); as the level rises, the closures tend to a limit that does not close, a dense foliation with a noncommutative algebra. The bridge between the two is the path, and it is measured by K_k(σ) = −log of the term k at level σ: it adds log φ per level, the translation of the golden throat H^(m+1), and log(k+1) per point. K is the modular operator of a Poisson state, and its mode, the typical dimension, grows by φ at each level: this is why it is a dimension of dimensions. The construction runs from the line to 5D, where the string is E₈ and the chain returns to the line through 𝔽₅, and continues to Leech in rank 12 and, through the literature, to the Monster. The step log φ, the factor φ and the ½ are preserved; the symmetry and the arithmetic change at breaking points; and no lattice, from E₈ to the Monster, recovers K from its symmetry, because their groups are finite and the step comes from the unit φ."
+      },
       "figures": [
         "images_en/epilogo_pantera.png",
         "images_en/fig00b_miniaturas.png",
@@ -106,6 +116,9 @@
       ]
     }
   ],
+  "deposit": {
+    "identityArtifact": "bridge-en"
+  },
   "type": "module",
   "scripts": {
     "type-check": "tsc --noEmit",
@@ -117,7 +130,7 @@
     "verify:py": "uv run pytest tests/ -q -m 'not slow'",
     "verify:lean": "cd lean && lake build holographic_bridge",
     "test": "uv run pytest tests/ -q",
-    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/release-dates.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/deposit-identity.test.ts scripts/tests/release-config.test.ts scripts/tests/bibliography-fidelity.test.ts",
     "metadata": "pnpm exec tsx scripts/metadata.ts",
     "deposit": "pnpm exec tsx scripts/deposit/index.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
